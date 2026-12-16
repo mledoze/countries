@@ -3903,7 +3903,7 @@
         "currencies": {
             "BHD": {
                 "name": "Bahraini dinar",
-                "symbol": ".\u062f.\u0628"
+                "symbol": "\u062f.\u0628"
             }
         },
         "idd": {
@@ -18670,7 +18670,7 @@
         "currencies": {
             "IQD": {
                 "name": "Iraqi dinar",
-                "symbol": "\u0639.\u062f"
+                "symbol": "\u062f.\u0639"
             }
         },
         "idd": {
@@ -22095,7 +22095,7 @@
         "currencies": {
             "LYD": {
                 "name": "Libyan dinar",
-                "symbol": "\u0644.\u062f"
+                "symbol": "\u062f.\u0644"
             }
         },
         "idd": {
