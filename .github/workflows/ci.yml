@@ -1,6 +1,15 @@
 name: CI
 on:
   push:
+    branches:
+      - master
+    paths-ignore:
+      - "*.md"
+      - .gitignore
+      - index.cjs
+      - index.d.ts
+      - index.mjs
+  pull_request:
     paths-ignore:
       - "*.md"
       - .gitignore
