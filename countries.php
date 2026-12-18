@@ -12,7 +12,7 @@ use MLD\Console\Command\ExportCommand;
 use Symfony\Component\Console\Application;
 
 $application = new Application();
-$application->add(new ExportCommand(
+$application->addCommand(new ExportCommand(
 	__DIR__ . DIRECTORY_SEPARATOR . 'countries.json',
 	__DIR__ . DIRECTORY_SEPARATOR . 'dist'
 ));
