@@ -13432,7 +13432,12 @@
         "status": "officially-assigned",
         "unMember": true,
         "unRegionalGroup": "Asia and the Pacific Group",
-        "currencies": {},
+        "currencies": {
+            "USD": {
+                "name": "United States dollar",
+                "symbol": "$"
+            }
+        },
         "idd": {
             "root": "+6",
             "suffixes": [
@@ -39868,9 +39873,9 @@
             }
         },
         "idd": {
-            "root": "+2",
+            "root": "+1",
             "suffixes": [
-                "68"
+                "808"
             ]
         },
         "capital": [],
