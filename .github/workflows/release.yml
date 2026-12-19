@@ -1,9 +1,7 @@
 name: Release
 on:
-  push:
-    tags:
-      - "v*"
-      - "[0-9]+.[0-9]+.[0-9]+"
+  release:
+    types: [created]
 
 permissions:
   contents: read
@@ -13,7 +11,7 @@ jobs:
     uses: ./.github/workflows/tests.yml
 
   release:
-    name: Create release
+    name: Update release
     needs: tests
     runs-on: ubuntu-latest
     permissions:
@@ -39,7 +37,7 @@ jobs:
 
       - name: Generate changelog from commits
         env:
-          TAG: ${{ github.ref_name }}
+          TAG: ${{ github.event.release.tag_name }}
         run: |
           prev="$(git describe --tags --abbrev=0 "${TAG}^" 2>/dev/null || true)"
           if [ -n "$prev" ]; then
@@ -58,13 +56,11 @@ jobs:
             fi
           } > release-notes.md
 
-      - name: Create GitHub release
+      - name: Update release notes and upload assets
         env:
           GH_TOKEN: ${{ github.token }}
-          TAG: ${{ github.ref_name }}
+          TAG: ${{ github.event.release.tag_name }}
         run: |
-          gh release create "$TAG" \
-            --repo "$GITHUB_REPOSITORY" \
-            --title "$TAG" \
-            --notes-file release-notes.md \
+          gh release edit "$TAG" --repo "$GITHUB_REPOSITORY" --notes-file release-notes.md
+          gh release upload "$TAG" --repo "$GITHUB_REPOSITORY" --clobber \
             dist/countries.json dist/countries-unescaped.json dist/countries.csv dist/countries.xml dist/countries.yml
