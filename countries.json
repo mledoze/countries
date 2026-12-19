@@ -1780,8 +1780,8 @@
                 "common": "Ameri\u010dka Samoa"
             },
             "hun": {
-                "official": "Szamoa",
-                "common": "Szamoa"
+                "official": "Amerikai Szamoa",
+                "common": "Amerikai Szamoa"
             },
             "ita": {
                 "official": "Samoa americane",
@@ -8216,7 +8216,7 @@
             },
             "slk": {
                 "official": "Kon\u017esk\u00e1 demokratick\u00e1 republika",
-                "common": "Kongo"
+                "common": "Kon\u017esk\u00e1 demokratick\u00e1 republika"
             },
             "spa": {
                 "official": "Rep\u00fablica Democr\u00e1tica del Congo",
@@ -8400,7 +8400,7 @@
             },
             "slk": {
                 "official": "Kon\u017esk\u00e1 republika",
-                "common": "Kongo"
+                "common": "Kon\u017esk\u00e1 republika"
             },
             "spa": {
                 "official": "Rep\u00fablica del Congo",
@@ -16214,7 +16214,7 @@
             },
             "slk": {
                 "official": "Franc\u00fazska Guyana",
-                "common": "Guyana"
+                "common": "Franc\u00fazska Guyana"
             },
             "spa": {
                 "official": "Guayana",
@@ -23670,7 +23670,7 @@
                 "common": "Saint-Martin"
             },
             "ces": {
-                "official": "Svat\u00fd Martin",
+                "official": "Svat\u00fd Martin (Francie)",
                 "common": "Svat\u00fd Martin (Francie)"
             },
             "deu": {
@@ -23738,8 +23738,8 @@
                 "common": "Saint Martin"
             },
             "srp": {
-              "official": "Sveti Martin",
-              "common": "Sveti Martin"
+              "official": "Sveti Martin (Francuska)",
+              "common": "Sveti Martin (Francuska)"
             },
             "swe": {
                 "official": "F\u00f6rvaltningsomr\u00e5det Saint-Martin",
@@ -36475,7 +36475,7 @@
                 "common": "Sint Maarten"
             },
             "ces": {
-                "official": "Svat\u00fd Martin",
+                "official": "Svat\u00fd Martin (Nizozemsko)",
                 "common": "Svat\u00fd Martin (Nizozemsko)"
             },
             "deu": {
@@ -36492,11 +36492,11 @@
             },
             "fra": {
                 "official": "Sint Maarten",
-                "common": "Saint-Martin"
+                "common": "Saint-Martin (partie n\u00e9erlandaise)"
             },
             "hrv": {
-                "official": "Sveti Martin",
-                "common": "Sveti Martin"
+                "official": "Sint Maarten",
+                "common": "Sint Maarten"
             },
             "hun": {
                 "official": "Sint Maarten",
@@ -36519,8 +36519,8 @@
                 "common": "Sint Maarten"
             },
             "per": {
-                "official": "\u0633\u0646 \u0645\u0627\u0631\u062a\u0646",
-                "common": "\u0633\u0646 \u0645\u0627\u0631\u062a\u0646"
+                "official": "\u0633\u0646\u062a \u0645\u0627\u0631\u062a\u0646",
+                "common": "\u0633\u0646\u062a \u0645\u0627\u0631\u062a\u0646"
             },
             "pol": {
                 "official": "Sint Maarten",
@@ -36528,7 +36528,7 @@
             },
             "por": {
                 "official": "Sint Maarten",
-                "common": "S\u00e3o Martinho"
+                "common": "Sint Maarten"
             },
             "rus": {
                 "official": "\u0421\u0438\u043d\u0442-\u041c\u0430\u0430\u0440\u0442\u0435\u043d",
@@ -36543,8 +36543,8 @@
                 "common": "Sint Maarten"
             },
             "srp": {
-              "official": "Sveti Martin",
-              "common": "Sveti Martin"
+              "official": "Sveti Martin (Holandija)",
+              "common": "Sveti Martin (Holandija)"
             },
             "swe": {
                 "official": "Sint Maarten",
@@ -39405,8 +39405,8 @@
                 "common": "Tanzanija"
             },
             "hun": {
-                "official": "T\u00e1dzsik K\u00f6zt\u00e1rsas\u00e1g",
-                "common": "T\u00e1dzsikiszt\u00e1n"
+                "official": "Tanz\u00e1niai Egyes\u00fclt K\u00f6zt\u00e1rsas\u00e1g",
+                "common": "Tanz\u00e1nia"
             },
             "ita": {
                 "official": "Repubblica Unita di Tanzania",
@@ -41467,7 +41467,7 @@
             },
             "fin": {
                 "official": "Brittil\u00e4iset Neitsytsaaret",
-                "common": "Neitsytsaaret"
+                "common": "Brittil\u00e4iset Neitsytsaaret"
             },
             "fra": {
                 "official": "\u00eeles Vierges",
@@ -41630,7 +41630,7 @@
             },
             "fin": {
                 "official": "Yhdysvaltain Neitsytsaaret",
-                "common": "Neitsytsaaret"
+                "common": "Yhdysvaltain Neitsytsaaret"
             },
             "fra": {
                 "official": "\u00celes Vierges des \u00c9tats-Unis",
