@@ -21,7 +21,6 @@ jobs:
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           persist-credentials: false
-          fetch-depth: 0
 
       - name: Install PHP
         uses: shivammathur/setup-php@c91f2a269170e088f7ac26baf75b2ed61772ce8a # v2
@@ -35,32 +34,10 @@ jobs:
       - name: Generate dist files
         run: php countries.php convert
 
-      - name: Generate changelog from commits
-        env:
-          TAG: ${{ github.event.release.tag_name }}
-        run: |
-          prev="$(git describe --tags --abbrev=0 "${TAG}^" 2>/dev/null || true)"
-          if [ -n "$prev" ]; then
-            range="${prev}..${TAG}"
-          else
-            range="${TAG}"
-          fi
-          {
-            echo "## Changes"
-            echo
-            git log "$range" --no-merges --pretty=format:'- %s (%h)'
-            echo
-            if [ -n "$prev" ]; then
-              echo
-              echo "**Full Changelog**: https://github.com/${GITHUB_REPOSITORY}/compare/${prev}...${TAG}"
-            fi
-          } > release-notes.md
-
-      - name: Update release notes and upload assets
+      - name: Upload assets
         env:
           GH_TOKEN: ${{ github.token }}
           TAG: ${{ github.event.release.tag_name }}
         run: |
-          gh release edit "$TAG" --repo "$GITHUB_REPOSITORY" --notes-file release-notes.md
           gh release upload "$TAG" --repo "$GITHUB_REPOSITORY" --clobber \
             dist/countries.json dist/countries-unescaped.json dist/countries.csv dist/countries.xml dist/countries.yml
