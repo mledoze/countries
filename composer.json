@@ -29,7 +29,6 @@
   },
   "require-dev": {
     "ext-dom": "*",
-    "ext-gettext": "*",
     "roave/security-advisories": "dev-latest"
   },
   "autoload": {
