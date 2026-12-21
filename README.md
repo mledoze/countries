@@ -166,7 +166,7 @@ See an example for Germany: [GeoJSON](https://github.com/mledoze/countries/blob/
 ```
 
 ## Customising the output
-The data files provided in the `dist` directory include all available fields, but is also possible to build a custom version of the data with certain fields excluded.
+The data files provided in the [release assets](https://github.com/mledoze/countries/releases/latest) include all available fields, but is also possible to build a custom version of the data with certain fields excluded.
 
 To do this, you will first need a working PHP installation, [composer](https://getcomposer.org) and a local copy of this repository. Once you have these, open a terminal in your local version of this project's root directory and run this command to install the necessary dependencies:
 

@@ -1,8 +1,9 @@
 # Contributing
 You can contribute to this project by simply adding or fixing data in
 [countries.json](https://github.com/mledoze/countries/blob/master/countries.json). Before sending your pull request you
-can optionally rebuild the files in the `dist` folder using the
-[countries.php](https://github.com/mledoze/countries/blob/master/countries.php) script.
+can optionally check that the converted files build correctly using the
+[countries.php](https://github.com/mledoze/countries/blob/master/countries.php) script. The generated `dist` files are
+git-ignored and published as assets of each release.
 
 # Contributions rules
 1. contributions should contain **top-level**, **static** data
@@ -65,7 +66,7 @@ Countries data is made available in multiple formats (JSON, CSV, XML, etc.) that
 format to it or write it in another language.
 
 ### Generate `dist` files
-To (re)generate the `dist` files, execute the following commands in the root directory:
+To generate the `dist` files locally (they are not committed), execute the following commands in the root directory:
 ```
 composer install
 php countries.php convert

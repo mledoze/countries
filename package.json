@@ -28,6 +28,9 @@
         }
     ],
     "homepage": "https://mledoze.github.io/countries/",
+    "scripts": {
+        "prepack": "composer install --no-dev --no-interaction && php countries.php convert"
+    },
     "files": [
         "countries.json",
         "data/*",
