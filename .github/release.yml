@@ -1,0 +1,14 @@
+changelog:
+  categories:
+    - title: Breaking Changes 🛠
+      labels:
+        - breaking-change
+    - title: Bug Fixes 🐛
+      labels:
+        - bug
+    - title: Dependencies Update 📦
+      labels:
+        - dependencies
+    - title: Other Changes
+      labels:
+        - "*"
