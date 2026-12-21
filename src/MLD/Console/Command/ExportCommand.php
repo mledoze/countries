@@ -219,13 +219,10 @@ class ExportCommand extends Command
         $formatsCount = count($formats);
         $output->writeln(
             sprintf(
-                ngettext(
-                    'Converted data for <info>%d</info> countries into <info>%d</info> format.',
-                    'Converted data for <info>%d</info> countries into <info>%d</info> formats.',
-                    $formatsCount
-                ),
+                'Converted data for <info>%d</info> countries into <info>%d</info> %s.',
                 count($countries),
-                $formatsCount
+                $formatsCount,
+                $formatsCount === 1 ? 'format' : 'formats'
             )
         );
     }
