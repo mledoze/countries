@@ -4903,7 +4903,7 @@
             "common": "Belize",
             "official": "Belize",
             "native": {
-                "bjz": {
+                "bzj": {
                     "official": "Belize",
                     "common": "Belize"
                 },
@@ -4949,7 +4949,7 @@
         "region": "Americas",
         "subregion": "Central America",
         "languages": {
-            "bjz": "Belizean Creole",
+            "bzj": "Belizean Creole",
             "eng": "English",
             "spa": "Spanish"
         },
@@ -14089,9 +14089,9 @@
                     "official": "Bailliage de Guernesey",
                     "common": "Guernesey"
                 },
-                "nfr": {
-                    "official": "Dg\u00e8rn\u00e9siais",
-                    "common": "Dg\u00e8rn\u00e9siais"
+                "nrf": {
+                    "official": "Bailliage d\u00e9 Guern\u00e9si",
+                    "common": "Guern\u00e9si"
                 }
             }
         },
@@ -14135,7 +14135,7 @@
         "languages": {
             "eng": "English",
             "fra": "French",
-            "nfr": "Guern\u00e9siais"
+            "nrf": "Guern\u00e9siais"
         },
         "translations": {
             "ara": {
@@ -18651,13 +18651,13 @@
                     "official": "\u062c\u0645\u0647\u0648\u0631\u064a\u0629 \u0627\u0644\u0639\u0631\u0627\u0642",
                     "common": "\u0627\u0644\u0639\u0631\u0627\u0642"
                 },
-                "arc": {
-                    "official": "\u0729\u0718\u073c\u071b\u0722\u0735\u0710 \u0710\u071d\u073c\u072a\u0732\u0729",
-                    "common": "\u0729\u0718\u073c\u071b\u0722\u0735\u0710"
-                },
                 "ckb": {
                     "official": "\u06a9\u06c6\u0645\u0627\u0631\u06cc \u0639\u06ce\u0631\u0627\u0642",
                     "common": "\u0639\u06ce\u0631\u0627\u0642"
+                },
+                "syr": {
+                    "official": "\u0729\u0718\u073c\u071b\u0722\u0735\u0710 \u0710\u071d\u073c\u072a\u0732\u0729",
+                    "common": "\u0710\u071d\u073c\u072a\u0732\u0729"
                 }
             }
         },
@@ -18696,8 +18696,8 @@
         "subregion": "Western Asia",
         "languages": {
             "ara": "Arabic",
-            "arc": "Aramaic",
-            "ckb": "Sorani"
+            "ckb": "Sorani",
+            "syr": "Syriac"
         },
         "translations": {
             "ara": {
@@ -27519,15 +27519,15 @@
                     "official": "Republic of Namibia",
                     "common": "Namibia"
                 },
-                "hgm": {
-                    "official": "Republic of Namibia",
-                    "common": "Namibia"
-                },
                 "kwn": {
                     "official": "Republic of Namibia",
                     "common": "Namibia"
                 },
                 "loz": {
+                    "official": "Republic of Namibia",
+                    "common": "Namibia"
+                },
+                "naq": {
                     "official": "Republic of Namibia",
                     "common": "Namibia"
                 },
@@ -27583,9 +27583,9 @@
             "deu": "German",
             "eng": "English",
             "her": "Herero",
-            "hgm": "Khoekhoe",
             "kwn": "Kwangali",
             "loz": "Lozi",
+            "naq": "Khoekhoe",
             "ndo": "Ndonga",
             "tsn": "Tswana"
         },
