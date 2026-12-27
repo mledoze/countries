@@ -40917,7 +40917,7 @@
         "cioc": "",
         "independent": true,
         "status": "officially-assigned",
-        "unMember": true,
+        "unMember": false,
         "unRegionalGroup": "",
         "currencies": {
             "EUR": {
