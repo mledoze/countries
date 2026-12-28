@@ -5435,6 +5435,10 @@
             "common": "Caribbean Netherlands",
             "official": "Bonaire, Sint Eustatius and Saba",
             "native": {
+                "eng": {
+                    "official": "Bonaire, Sint Eustatius and Saba",
+                    "common": "Caribbean Netherlands"
+                },
                 "nld": {
                     "official": "Bonaire, Sint Eustatius en Saba",
                     "common": "Caribisch Nederland"
@@ -5590,7 +5594,7 @@
         "landlocked": false,
         "borders": [],
         "area": 328,
-        "flag": "",
+        "flag": "\ud83c\udde7\ud83c\uddf6",
         "demonyms": {
             "eng": {
                 "f": "Dutch",
