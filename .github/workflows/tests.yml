@@ -57,7 +57,7 @@ jobs:
           persist-credentials: false
 
       - name: Install packages
-        run: sudo apt-get install -y jsonlint
+        run: sudo apt-get install -y python3-demjson
 
       - name: Lint JSON files
-        run: find . -type f -name "*.json" | xargs jsonlint-php
+        run: find . -type f -name "*.json" | xargs jsonlint -S
