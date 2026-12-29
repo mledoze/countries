@@ -28,17 +28,20 @@ enum Fields: string
     case LANDLOCKED = 'landlocked';
     case LANGUAGES = 'languages';
     case LAT_LNG = 'latlng';
+    case MEMBERSHIP = 'membership';
     case NAME = 'name';
     case REGION = 'region';
     case STATUS = 'status';
     case SUBREGION = 'subregion';
     case TLD = 'tld';
     case TRANSLATIONS = 'translations';
-    case UN_MEMBER = 'unMember';
 
     // Subfields
     case NAME_NATIVE = 'native';
     case IDD_ROOT = 'root';
     case IDD_SUFFIXES = 'suffixes';
+    case MEMBERSHIP_EEA = 'eea';
+    case MEMBERSHIP_EU = 'eu';
+    case MEMBERSHIP_UN = 'un';
 
 }

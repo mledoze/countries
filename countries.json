@@ -23,8 +23,12 @@
         "cioc": "ARU",
         "independent": false,
         "status": "officially-assigned",
-        "unMember": false,
         "unRegionalGroup": "",
+        "membership": {
+            "eea": false,
+            "eu": false,
+            "un": false
+        },
         "currencies": {
             "AWG": {
                 "name": "Aruban florin",
@@ -194,8 +198,12 @@
         "cioc": "AFG",
         "independent": true,
         "status": "officially-assigned",
-        "unMember": true,
         "unRegionalGroup": "Asia and the Pacific Group",
+        "membership": {
+            "eea": false,
+            "eu": false,
+            "un": true
+        },
         "currencies": {
             "AFN": {
                 "name": "Afghan afghani",
@@ -366,8 +374,12 @@
         "cioc": "ANG",
         "independent": true,
         "status": "officially-assigned",
-        "unMember": true,
         "unRegionalGroup": "African Group",
+        "membership": {
+            "eea": false,
+            "eu": false,
+            "un": true
+        },
         "currencies": {
             "AOA": {
                 "name": "Angolan kwanza",
@@ -536,8 +548,12 @@
         "cioc": "",
         "independent": false,
         "status": "officially-assigned",
-        "unMember": false,
         "unRegionalGroup": "",
+        "membership": {
+            "eea": false,
+            "eu": false,
+            "un": false
+        },
         "currencies": {
             "XCD": {
                 "name": "Eastern Caribbean dollar",
@@ -698,8 +714,12 @@
         "cioc": "",
         "independent": false,
         "status": "officially-assigned",
-        "unMember": false,
         "unRegionalGroup": "",
+        "membership": {
+            "eea": false,
+            "eu": false,
+            "un": false
+        },
         "currencies": {
             "EUR": {
                 "name": "Euro",
@@ -863,8 +883,12 @@
         "cioc": "ALB",
         "independent": true,
         "status": "officially-assigned",
-        "unMember": true,
         "unRegionalGroup": "Eastern European Group",
+        "membership": {
+            "eea": false,
+            "eu": false,
+            "un": true
+        },
         "currencies": {
             "ALL": {
                 "name": "Albanian lek",
@@ -1033,8 +1057,12 @@
         "cioc": "AND",
         "independent": true,
         "status": "officially-assigned",
-        "unMember": true,
         "unRegionalGroup": "Western European and Others Group",
+        "membership": {
+            "eea": false,
+            "eu": false,
+            "un": true
+        },
         "currencies": {
             "EUR": {
                 "name": "Euro",
@@ -1201,8 +1229,12 @@
         "cioc": "UAE",
         "independent": true,
         "status": "officially-assigned",
-        "unMember": true,
         "unRegionalGroup": "Asia and the Pacific Group",
+        "membership": {
+            "eea": false,
+            "eu": false,
+            "un": true
+        },
         "currencies": {
             "AED": {
                 "name": "United Arab Emirates dirham",
@@ -1372,8 +1404,12 @@
         "cioc": "ARG",
         "independent": true,
         "status": "officially-assigned",
-        "unMember": true,
         "unRegionalGroup": "Latin American and Caribbean Group",
+        "membership": {
+            "eea": false,
+            "eu": false,
+            "un": true
+        },
         "currencies": {
             "ARS": {
                 "name": "Argentine peso",
@@ -1543,8 +1579,12 @@
         "cioc": "ARM",
         "independent": true,
         "status": "officially-assigned",
-        "unMember": true,
         "unRegionalGroup": "Eastern European Group",
+        "membership": {
+            "eea": false,
+            "eu": false,
+            "un": true
+        },
         "currencies": {
             "AMD": {
                 "name": "Armenian dram",
@@ -1717,8 +1757,12 @@
         "cioc": "ASA",
         "independent": false,
         "status": "officially-assigned",
-        "unMember": false,
         "unRegionalGroup": "",
+        "membership": {
+            "eea": false,
+            "eu": false,
+            "un": false
+        },
         "currencies": {
             "USD": {
                 "name": "United States dollar",
@@ -1878,8 +1922,12 @@
         "cioc": "",
         "independent": false,
         "status": "officially-assigned",
-        "unMember": false,
         "unRegionalGroup": "",
+        "membership": {
+            "eea": false,
+            "eu": false,
+            "un": false
+        },
         "currencies": {},
         "idd": {
             "root": "",
@@ -2029,8 +2077,12 @@
         "cioc": "",
         "independent": false,
         "status": "officially-assigned",
-        "unMember": false,
         "unRegionalGroup": "",
+        "membership": {
+            "eea": false,
+            "eu": false,
+            "un": false
+        },
         "currencies": {
             "EUR": {
                 "name": "Euro",
@@ -2192,8 +2244,12 @@
         "cioc": "ANT",
         "independent": true,
         "status": "officially-assigned",
-        "unMember": true,
         "unRegionalGroup": "Latin American and Caribbean Group",
+        "membership": {
+            "eea": false,
+            "eu": false,
+            "un": true
+        },
         "currencies": {
             "XCD": {
                 "name": "Eastern Caribbean dollar",
@@ -2354,8 +2410,12 @@
         "cioc": "AUS",
         "independent": true,
         "status": "officially-assigned",
-        "unMember": true,
         "unRegionalGroup": "Western European and Others Group",
+        "membership": {
+            "eea": false,
+            "eu": false,
+            "un": true
+        },
         "currencies": {
             "AUD": {
                 "name": "Australian dollar",
@@ -2516,8 +2576,12 @@
         "cioc": "AUT",
         "independent": true,
         "status": "officially-assigned",
-        "unMember": true,
         "unRegionalGroup": "Western European and Others Group",
+        "membership": {
+            "eea": true,
+            "eu": true,
+            "un": true
+        },
         "currencies": {
             "EUR": {
                 "name": "Euro",
@@ -2693,8 +2757,12 @@
         "cioc": "AZE",
         "independent": true,
         "status": "officially-assigned",
-        "unMember": true,
         "unRegionalGroup": "Eastern European Group",
+        "membership": {
+            "eea": false,
+            "eu": false,
+            "un": true
+        },
         "currencies": {
             "AZN": {
                 "name": "Azerbaijani manat",
@@ -2868,8 +2936,12 @@
         "cioc": "BDI",
         "independent": true,
         "status": "officially-assigned",
-        "unMember": true,
         "unRegionalGroup": "African Group",
+        "membership": {
+            "eea": false,
+            "eu": false,
+            "un": true
+        },
         "currencies": {
             "BIF": {
                 "name": "Burundian franc",
@@ -3046,8 +3118,12 @@
         "cioc": "BEL",
         "independent": true,
         "status": "officially-assigned",
-        "unMember": true,
         "unRegionalGroup": "Western European and Others Group",
+        "membership": {
+            "eea": true,
+            "eu": true,
+            "un": true
+        },
         "currencies": {
             "EUR": {
                 "name": "Euro",
@@ -3223,8 +3299,12 @@
         "cioc": "BEN",
         "independent": true,
         "status": "officially-assigned",
-        "unMember": true,
         "unRegionalGroup": "African Group",
+        "membership": {
+            "eea": false,
+            "eu": false,
+            "un": true
+        },
         "currencies": {
             "XOF": {
                 "name": "West African CFA franc",
@@ -3392,8 +3472,12 @@
         "cioc": "BUR",
         "independent": true,
         "status": "officially-assigned",
-        "unMember": true,
         "unRegionalGroup": "African Group",
+        "membership": {
+            "eea": false,
+            "eu": false,
+            "un": true
+        },
         "currencies": {
             "XOF": {
                 "name": "West African CFA franc",
@@ -3561,8 +3645,12 @@
         "cioc": "BAN",
         "independent": true,
         "status": "officially-assigned",
-        "unMember": true,
         "unRegionalGroup": "Asia and the Pacific Group",
+        "membership": {
+            "eea": false,
+            "eu": false,
+            "un": true
+        },
         "currencies": {
             "BDT": {
                 "name": "Bangladeshi taka",
@@ -3728,8 +3816,12 @@
         "cioc": "BUL",
         "independent": true,
         "status": "officially-assigned",
-        "unMember": true,
         "unRegionalGroup": "Eastern European Group",
+        "membership": {
+            "eea": true,
+            "eu": true,
+            "un": true
+        },
         "currencies": {
             "EUR": {
                 "name": "Euro",
@@ -3899,8 +3991,12 @@
         "cioc": "BRN",
         "independent": true,
         "status": "officially-assigned",
-        "unMember": true,
         "unRegionalGroup": "Asia and the Pacific Group",
+        "membership": {
+            "eea": false,
+            "eu": false,
+            "un": true
+        },
         "currencies": {
             "BHD": {
                 "name": "Bahraini dinar",
@@ -4063,8 +4159,12 @@
         "cioc": "BAH",
         "independent": true,
         "status": "officially-assigned",
-        "unMember": true,
         "unRegionalGroup": "Latin American and Caribbean Group",
+        "membership": {
+            "eea": false,
+            "eu": false,
+            "un": true
+        },
         "currencies": {
             "BSD": {
                 "name": "Bahamian dollar",
@@ -4238,8 +4338,12 @@
         "cioc": "BIH",
         "independent": true,
         "status": "officially-assigned",
-        "unMember": true,
         "unRegionalGroup": "Eastern European Group",
+        "membership": {
+            "eea": false,
+            "eu": false,
+            "un": true
+        },
         "currencies": {
             "BAM": {
                 "name": "Bosnia and Herzegovina convertible mark",
@@ -4408,8 +4512,12 @@
         "cioc": "",
         "independent": false,
         "status": "officially-assigned",
-        "unMember": false,
         "unRegionalGroup": "",
+        "membership": {
+            "eea": false,
+            "eu": false,
+            "un": false
+        },
         "currencies": {
             "EUR": {
                 "name": "Euro",
@@ -4574,8 +4682,12 @@
         "cioc": "",
         "independent": false,
         "status": "officially-assigned",
-        "unMember": false,
         "unRegionalGroup": "",
+        "membership": {
+            "eea": false,
+            "eu": false,
+            "un": false
+        },
         "currencies": {
             "GBP": {
                 "name": "Pound sterling",
@@ -4746,8 +4858,12 @@
         "cioc": "BLR",
         "independent": true,
         "status": "officially-assigned",
-        "unMember": true,
         "unRegionalGroup": "Eastern European Group",
+        "membership": {
+            "eea": false,
+            "eu": false,
+            "un": true
+        },
         "currencies": {
             "BYN": {
                 "name": "Belarusian ruble",
@@ -4927,8 +5043,12 @@
         "cioc": "BIZ",
         "independent": true,
         "status": "officially-assigned",
-        "unMember": true,
         "unRegionalGroup": "Latin American and Caribbean Group",
+        "membership": {
+            "eea": false,
+            "eu": false,
+            "un": true
+        },
         "currencies": {
             "BZD": {
                 "name": "Belize dollar",
@@ -5094,8 +5214,12 @@
         "cioc": "BER",
         "independent": false,
         "status": "officially-assigned",
-        "unMember": false,
         "unRegionalGroup": "",
+        "membership": {
+            "eea": false,
+            "eu": false,
+            "un": false
+        },
         "currencies": {
             "BMD": {
                 "name": "Bermudian dollar",
@@ -5271,8 +5395,12 @@
         "cioc": "BOL",
         "independent": true,
         "status": "officially-assigned",
-        "unMember": true,
         "unRegionalGroup": "Latin American and Caribbean Group",
+        "membership": {
+            "eea": false,
+            "eu": false,
+            "un": true
+        },
         "currencies": {
             "BOB": {
                 "name": "Bolivian boliviano",
@@ -5459,8 +5587,12 @@
         "cioc": "",
         "independent": false,
         "status": "officially-assigned",
-        "unMember": false,
         "unRegionalGroup": "",
+        "membership": {
+            "eea": false,
+            "eu": false,
+            "un": false
+        },
         "currencies": {
             "USD": {
                 "name": "United States dollar",
@@ -5626,8 +5758,12 @@
         "cioc": "BRA",
         "independent": true,
         "status": "officially-assigned",
-        "unMember": true,
         "unRegionalGroup": "Latin American and Caribbean Group",
+        "membership": {
+            "eea": false,
+            "eu": false,
+            "un": true
+        },
         "currencies": {
             "BRL": {
                 "name": "Brazilian real",
@@ -5802,8 +5938,12 @@
         "cioc": "BAR",
         "independent": true,
         "status": "officially-assigned",
-        "unMember": true,
         "unRegionalGroup": "Latin American and Caribbean Group",
+        "membership": {
+            "eea": false,
+            "eu": false,
+            "un": true
+        },
         "currencies": {
             "BBD": {
                 "name": "Barbadian dollar",
@@ -5964,8 +6104,12 @@
         "cioc": "BRU",
         "independent": true,
         "status": "officially-assigned",
-        "unMember": true,
         "unRegionalGroup": "Asia and the Pacific Group",
+        "membership": {
+            "eea": false,
+            "eu": false,
+            "un": true
+        },
         "currencies": {
             "BND": {
                 "name": "Brunei dollar",
@@ -6135,8 +6279,12 @@
         "cioc": "BHU",
         "independent": true,
         "status": "officially-assigned",
-        "unMember": true,
         "unRegionalGroup": "Asia and the Pacific Group",
+        "membership": {
+            "eea": false,
+            "eu": false,
+            "un": true
+        },
         "currencies": {
             "BTN": {
                 "name": "Bhutanese ngultrum",
@@ -6305,8 +6453,12 @@
         "cioc": "",
         "independent": false,
         "status": "officially-assigned",
-        "unMember": false,
         "unRegionalGroup": "",
+        "membership": {
+            "eea": false,
+            "eu": false,
+            "un": false
+        },
         "currencies": {},
         "idd": {
             "root": "+4",
@@ -6466,8 +6618,12 @@
         "cioc": "BOT",
         "independent": true,
         "status": "officially-assigned",
-        "unMember": true,
         "unRegionalGroup": "African Group",
+        "membership": {
+            "eea": false,
+            "eu": false,
+            "un": true
+        },
         "currencies": {
             "BWP": {
                 "name": "Botswana pula",
@@ -6640,8 +6796,12 @@
         "cioc": "CAF",
         "independent": true,
         "status": "officially-assigned",
-        "unMember": true,
         "unRegionalGroup": "African Group",
+        "membership": {
+            "eea": false,
+            "eu": false,
+            "un": true
+        },
         "currencies": {
             "XAF": {
                 "name": "Central African CFA franc",
@@ -6816,8 +6976,12 @@
         "cioc": "CAN",
         "independent": true,
         "status": "officially-assigned",
-        "unMember": true,
         "unRegionalGroup": "Western European and Others Group",
+        "membership": {
+            "eea": false,
+            "eu": false,
+            "un": true
+        },
         "currencies": {
             "CAD": {
                 "name": "Canadian dollar",
@@ -7043,8 +7207,12 @@
         "cioc": "",
         "independent": false,
         "status": "officially-assigned",
-        "unMember": false,
         "unRegionalGroup": "",
+        "membership": {
+            "eea": false,
+            "eu": false,
+            "un": false
+        },
         "currencies": {
             "AUD": {
                 "name": "Australian dollar",
@@ -7219,8 +7387,12 @@
         "cioc": "SUI",
         "independent": true,
         "status": "officially-assigned",
-        "unMember": true,
         "unRegionalGroup": "Western European and Others Group",
+        "membership": {
+            "eea": false,
+            "eu": false,
+            "un": true
+        },
         "currencies": {
             "CHF": {
                 "name": "Swiss franc",
@@ -7395,8 +7567,12 @@
         "cioc": "CHI",
         "independent": true,
         "status": "officially-assigned",
-        "unMember": true,
         "unRegionalGroup": "Latin American and Caribbean Group",
+        "membership": {
+            "eea": false,
+            "eu": false,
+            "un": true
+        },
         "currencies": {
             "CLP": {
                 "name": "Chilean peso",
@@ -7567,8 +7743,12 @@
         "cioc": "CHN",
         "independent": true,
         "status": "officially-assigned",
-        "unMember": true,
         "unRegionalGroup": "Asia and the Pacific Group",
+        "membership": {
+            "eea": false,
+            "eu": false,
+            "un": true
+        },
         "currencies": {
             "CNY": {
                 "name": "Chinese yuan",
@@ -7752,8 +7932,12 @@
         "cioc": "CIV",
         "independent": true,
         "status": "officially-assigned",
-        "unMember": true,
         "unRegionalGroup": "African Group",
+        "membership": {
+            "eea": false,
+            "eu": false,
+            "un": true
+        },
         "currencies": {
             "XOF": {
                 "name": "West African CFA franc",
@@ -7929,8 +8113,12 @@
         "cioc": "CMR",
         "independent": true,
         "status": "officially-assigned",
-        "unMember": true,
         "unRegionalGroup": "African Group",
+        "membership": {
+            "eea": false,
+            "eu": false,
+            "un": true
+        },
         "currencies": {
             "XAF": {
                 "name": "Central African CFA franc",
@@ -8117,8 +8305,12 @@
         "cioc": "COD",
         "independent": true,
         "status": "officially-assigned",
-        "unMember": true,
         "unRegionalGroup": "African Group",
+        "membership": {
+            "eea": false,
+            "eu": false,
+            "un": true
+        },
         "currencies": {
             "CDF": {
                 "name": "Congolese franc",
@@ -8306,8 +8498,12 @@
         "cioc": "CGO",
         "independent": true,
         "status": "officially-assigned",
-        "unMember": true,
         "unRegionalGroup": "African Group",
+        "membership": {
+            "eea": false,
+            "eu": false,
+            "un": true
+        },
         "currencies": {
             "XAF": {
                 "name": "Central African CFA franc",
@@ -8482,8 +8678,12 @@
         "cioc": "COK",
         "independent": false,
         "status": "officially-assigned",
-        "unMember": false,
         "unRegionalGroup": "",
+        "membership": {
+            "eea": false,
+            "eu": false,
+            "un": false
+        },
         "currencies": {
             "CKD": {
                 "name": "Cook Islands dollar",
@@ -8650,8 +8850,12 @@
         "cioc": "COL",
         "independent": true,
         "status": "officially-assigned",
-        "unMember": true,
         "unRegionalGroup": "Latin American and Caribbean Group",
+        "membership": {
+            "eea": false,
+            "eu": false,
+            "un": true
+        },
         "currencies": {
             "COP": {
                 "name": "Colombian peso",
@@ -8828,8 +9032,12 @@
         "cioc": "COM",
         "independent": true,
         "status": "officially-assigned",
-        "unMember": true,
         "unRegionalGroup": "African Group",
+        "membership": {
+            "eea": false,
+            "eu": false,
+            "un": true
+        },
         "currencies": {
             "KMF": {
                 "name": "Comorian franc",
@@ -8996,8 +9204,12 @@
         "cioc": "CPV",
         "independent": true,
         "status": "officially-assigned",
-        "unMember": true,
         "unRegionalGroup": "African Group",
+        "membership": {
+            "eea": false,
+            "eu": false,
+            "un": true
+        },
         "currencies": {
             "CVE": {
                 "name": "Cape Verdean escudo",
@@ -9160,8 +9372,12 @@
         "cioc": "CRC",
         "independent": true,
         "status": "officially-assigned",
-        "unMember": true,
         "unRegionalGroup": "Latin American and Caribbean Group",
+        "membership": {
+            "eea": false,
+            "eu": false,
+            "un": true
+        },
         "currencies": {
             "CRC": {
                 "name": "Costa Rican col\u00f3n",
@@ -9327,8 +9543,12 @@
         "cioc": "CUB",
         "independent": true,
         "status": "officially-assigned",
-        "unMember": true,
         "unRegionalGroup": "Latin American and Caribbean Group",
+        "membership": {
+            "eea": false,
+            "eu": false,
+            "un": true
+        },
         "currencies": {
             "CUP": {
                 "name": "Cuban peso",
@@ -9499,8 +9719,12 @@
         "cioc": "",
         "independent": false,
         "status": "officially-assigned",
-        "unMember": false,
         "unRegionalGroup": "",
+        "membership": {
+            "eea": false,
+            "eu": false,
+            "un": false
+        },
         "currencies": {
             "XCG": {
                 "name": "Caribbean guilder",
@@ -9668,8 +9892,12 @@
         "cioc": "",
         "independent": false,
         "status": "officially-assigned",
-        "unMember": false,
         "unRegionalGroup": "",
+        "membership": {
+            "eea": false,
+            "eu": false,
+            "un": false
+        },
         "currencies": {
             "AUD": {
                 "name": "Australian dollar",
@@ -9831,8 +10059,12 @@
         "cioc": "CAY",
         "independent": false,
         "status": "officially-assigned",
-        "unMember": false,
         "unRegionalGroup": "",
+        "membership": {
+            "eea": false,
+            "eu": false,
+            "un": false
+        },
         "currencies": {
             "KYD": {
                 "name": "Cayman Islands dollar",
@@ -9997,8 +10229,12 @@
         "cioc": "CYP",
         "independent": true,
         "status": "officially-assigned",
-        "unMember": true,
         "unRegionalGroup": "Asia and the Pacific Group",
+        "membership": {
+            "eea": true,
+            "eu": true,
+            "un": true
+        },
         "currencies": {
             "EUR": {
                 "name": "Euro",
@@ -10169,8 +10405,12 @@
         "cioc": "CZE",
         "independent": true,
         "status": "officially-assigned",
-        "unMember": true,
         "unRegionalGroup": "Eastern European Group",
+        "membership": {
+            "eea": true,
+            "eu": true,
+            "un": true
+        },
         "currencies": {
             "CZK": {
                 "name": "Czech koruna",
@@ -10339,8 +10579,12 @@
         "cioc": "GER",
         "independent": true,
         "status": "officially-assigned",
-        "unMember": true,
         "unRegionalGroup": "Western European and Others Group",
+        "membership": {
+            "eea": true,
+            "eu": true,
+            "un": true
+        },
         "currencies": {
             "EUR": {
                 "name": "Euro",
@@ -10517,8 +10761,12 @@
         "cioc": "DJI",
         "independent": true,
         "status": "officially-assigned",
-        "unMember": true,
         "unRegionalGroup": "African Group",
+        "membership": {
+            "eea": false,
+            "eu": false,
+            "un": true
+        },
         "currencies": {
             "DJF": {
                 "name": "Djiboutian franc",
@@ -10690,8 +10938,12 @@
         "cioc": "DMA",
         "independent": true,
         "status": "officially-assigned",
-        "unMember": true,
         "unRegionalGroup": "Latin American and Caribbean Group",
+        "membership": {
+            "eea": false,
+            "eu": false,
+            "un": true
+        },
         "currencies": {
             "XCD": {
                 "name": "Eastern Caribbean dollar",
@@ -10855,8 +11107,12 @@
         "cioc": "DEN",
         "independent": true,
         "status": "officially-assigned",
-        "unMember": true,
         "unRegionalGroup": "Western European and Others Group",
+        "membership": {
+            "eea": true,
+            "eu": true,
+            "un": true
+        },
         "currencies": {
             "DKK": {
                 "name": "Danish krone",
@@ -11022,8 +11278,12 @@
         "cioc": "DOM",
         "independent": true,
         "status": "officially-assigned",
-        "unMember": true,
         "unRegionalGroup": "Latin American and Caribbean Group",
+        "membership": {
+            "eea": false,
+            "eu": false,
+            "un": true
+        },
         "currencies": {
             "DOP": {
                 "name": "Dominican peso",
@@ -11189,8 +11449,12 @@
         "cioc": "ALG",
         "independent": true,
         "status": "officially-assigned",
-        "unMember": true,
         "unRegionalGroup": "African Group",
+        "membership": {
+            "eea": false,
+            "eu": false,
+            "un": true
+        },
         "currencies": {
             "DZD": {
                 "name": "Algerian dinar",
@@ -11361,8 +11625,12 @@
         "cioc": "ECU",
         "independent": true,
         "status": "officially-assigned",
-        "unMember": true,
         "unRegionalGroup": "Latin American and Caribbean Group",
+        "membership": {
+            "eea": false,
+            "eu": false,
+            "un": true
+        },
         "currencies": {
             "USD": {
                 "name": "United States dollar",
@@ -11529,8 +11797,12 @@
         "cioc": "EGY",
         "independent": true,
         "status": "officially-assigned",
-        "unMember": true,
         "unRegionalGroup": "African Group",
+        "membership": {
+            "eea": false,
+            "eu": false,
+            "un": true
+        },
         "currencies": {
             "EGP": {
                 "name": "Egyptian pound",
@@ -11705,8 +11977,12 @@
         "cioc": "ERI",
         "independent": true,
         "status": "officially-assigned",
-        "unMember": true,
         "unRegionalGroup": "African Group",
+        "membership": {
+            "eea": false,
+            "eu": false,
+            "un": true
+        },
         "currencies": {
             "ERN": {
                 "name": "Eritrean nakfa",
@@ -11886,8 +12162,12 @@
         "cioc": "",
         "independent": false,
         "status": "officially-assigned",
-        "unMember": false,
         "unRegionalGroup": "",
+        "membership": {
+            "eea": false,
+            "eu": false,
+            "un": false
+        },
         "currencies": {
             "DZD": {
                 "name": "Algerian dinar",
@@ -12064,8 +12344,12 @@
         "cioc": "ESP",
         "independent": true,
         "status": "officially-assigned",
-        "unMember": true,
         "unRegionalGroup": "Western European and Others Group",
+        "membership": {
+            "eea": true,
+            "eu": true,
+            "un": true
+        },
         "currencies": {
             "EUR": {
                 "name": "Euro",
@@ -12234,8 +12518,12 @@
         "cioc": "EST",
         "independent": true,
         "status": "officially-assigned",
-        "unMember": true,
         "unRegionalGroup": "Eastern European Group",
+        "membership": {
+            "eea": true,
+            "eu": true,
+            "un": true
+        },
         "currencies": {
             "EUR": {
                 "name": "Euro",
@@ -12402,8 +12690,12 @@
         "cioc": "ETH",
         "independent": true,
         "status": "officially-assigned",
-        "unMember": true,
         "unRegionalGroup": "African Group",
+        "membership": {
+            "eea": false,
+            "eu": false,
+            "un": true
+        },
         "currencies": {
             "ETB": {
                 "name": "Ethiopian birr",
@@ -12578,8 +12870,12 @@
         "cioc": "FIN",
         "independent": true,
         "status": "officially-assigned",
-        "unMember": true,
         "unRegionalGroup": "Western European and Others Group",
+        "membership": {
+            "eea": true,
+            "eu": true,
+            "un": true
+        },
         "currencies": {
             "EUR": {
                 "name": "Euro",
@@ -12757,8 +13053,12 @@
         "cioc": "FIJ",
         "independent": true,
         "status": "officially-assigned",
-        "unMember": true,
         "unRegionalGroup": "Asia and the Pacific Group",
+        "membership": {
+            "eea": false,
+            "eu": false,
+            "un": true
+        },
         "currencies": {
             "FJD": {
                 "name": "Fijian dollar",
@@ -12925,8 +13225,12 @@
         "cioc": "",
         "independent": false,
         "status": "officially-assigned",
-        "unMember": false,
         "unRegionalGroup": "",
+        "membership": {
+            "eea": false,
+            "eu": false,
+            "un": false
+        },
         "currencies": {
             "FKP": {
                 "name": "Falkland Islands pound",
@@ -13089,8 +13393,12 @@
         "cioc": "FRA",
         "independent": true,
         "status": "officially-assigned",
-        "unMember": true,
         "unRegionalGroup": "Western European and Others Group",
+        "membership": {
+            "eea": true,
+            "eu": true,
+            "un": true
+        },
         "currencies": {
             "EUR": {
                 "name": "Euro",
@@ -13266,8 +13574,12 @@
         "cioc": "",
         "independent": false,
         "status": "officially-assigned",
-        "unMember": false,
         "unRegionalGroup": "",
+        "membership": {
+            "eea": false,
+            "eu": false,
+            "un": false
+        },
         "currencies": {
             "DKK": {
                 "name": "Danish krone",
@@ -13436,8 +13748,12 @@
         "cioc": "FSM",
         "independent": true,
         "status": "officially-assigned",
-        "unMember": true,
         "unRegionalGroup": "Asia and the Pacific Group",
+        "membership": {
+            "eea": false,
+            "eu": false,
+            "un": true
+        },
         "currencies": {
             "USD": {
                 "name": "United States dollar",
@@ -13600,8 +13916,12 @@
         "cioc": "GAB",
         "independent": true,
         "status": "officially-assigned",
-        "unMember": true,
         "unRegionalGroup": "African Group",
+        "membership": {
+            "eea": false,
+            "eu": false,
+            "un": true
+        },
         "currencies": {
             "XAF": {
                 "name": "Central African CFA franc",
@@ -13768,8 +14088,12 @@
         "cioc": "GBR",
         "independent": true,
         "status": "officially-assigned",
-        "unMember": true,
         "unRegionalGroup": "Western European and Others Group",
+        "membership": {
+            "eea": false,
+            "eu": false,
+            "un": true
+        },
         "currencies": {
             "GBP": {
                 "name": "British pound",
@@ -13934,8 +14258,12 @@
         "cioc": "GEO",
         "independent": true,
         "status": "officially-assigned",
-        "unMember": true,
         "unRegionalGroup": "Eastern European Group",
+        "membership": {
+            "eea": false,
+            "eu": false,
+            "un": true
+        },
         "currencies": {
             "GEL": {
                 "name": "lari",
@@ -14110,8 +14438,12 @@
         "cioc": "",
         "independent": false,
         "status": "officially-assigned",
-        "unMember": false,
         "unRegionalGroup": "",
+        "membership": {
+            "eea": false,
+            "eu": false,
+            "un": false
+        },
         "currencies": {
             "GBP": {
                 "name": "British pound",
@@ -14280,8 +14612,12 @@
         "cioc": "GHA",
         "independent": true,
         "status": "officially-assigned",
-        "unMember": true,
         "unRegionalGroup": "African Group",
+        "membership": {
+            "eea": false,
+            "eu": false,
+            "un": true
+        },
         "currencies": {
             "GHS": {
                 "name": "Ghanaian cedi",
@@ -14446,8 +14782,12 @@
         "cioc": "",
         "independent": false,
         "status": "officially-assigned",
-        "unMember": false,
         "unRegionalGroup": "",
+        "membership": {
+            "eea": false,
+            "eu": false,
+            "un": false
+        },
         "currencies": {
             "GIP": {
                 "name": "Gibraltar pound",
@@ -14610,8 +14950,12 @@
         "cioc": "GUI",
         "independent": true,
         "status": "officially-assigned",
-        "unMember": true,
         "unRegionalGroup": "African Group",
+        "membership": {
+            "eea": false,
+            "eu": false,
+            "un": true
+        },
         "currencies": {
             "GNF": {
                 "name": "Guinean franc",
@@ -14781,8 +15125,12 @@
         "cioc": "",
         "independent": false,
         "status": "officially-assigned",
-        "unMember": false,
         "unRegionalGroup": "",
+        "membership": {
+            "eea": false,
+            "eu": false,
+            "un": false
+        },
         "currencies": {
             "EUR": {
                 "name": "Euro",
@@ -14944,8 +15292,12 @@
         "cioc": "GAM",
         "independent": true,
         "status": "officially-assigned",
-        "unMember": true,
         "unRegionalGroup": "African Group",
+        "membership": {
+            "eea": false,
+            "eu": false,
+            "un": true
+        },
         "currencies": {
             "GMD": {
                 "name": "dalasi",
@@ -15113,8 +15465,12 @@
         "cioc": "GBS",
         "independent": true,
         "status": "officially-assigned",
-        "unMember": true,
         "unRegionalGroup": "African Group",
+        "membership": {
+            "eea": false,
+            "eu": false,
+            "un": true
+        },
         "currencies": {
             "XOF": {
                 "name": "West African CFA franc",
@@ -15289,8 +15645,12 @@
         "cioc": "GEQ",
         "independent": true,
         "status": "officially-assigned",
-        "unMember": true,
         "unRegionalGroup": "African Group",
+        "membership": {
+            "eea": false,
+            "eu": false,
+            "un": true
+        },
         "currencies": {
             "XAF": {
                 "name": "Central African CFA franc",
@@ -15460,8 +15820,12 @@
         "cioc": "GRE",
         "independent": true,
         "status": "officially-assigned",
-        "unMember": true,
         "unRegionalGroup": "Western European and Others Group",
+        "membership": {
+            "eea": true,
+            "eu": true,
+            "un": true
+        },
         "currencies": {
             "EUR": {
                 "name": "Euro",
@@ -15630,8 +15994,12 @@
         "cioc": "GRN",
         "independent": true,
         "status": "officially-assigned",
-        "unMember": true,
         "unRegionalGroup": "Latin American and Caribbean Group",
+        "membership": {
+            "eea": false,
+            "eu": false,
+            "un": true
+        },
         "currencies": {
             "XCD": {
                 "name": "Eastern Caribbean dollar",
@@ -15792,8 +16160,12 @@
         "cioc": "",
         "independent": false,
         "status": "officially-assigned",
-        "unMember": false,
         "unRegionalGroup": "",
+        "membership": {
+            "eea": false,
+            "eu": false,
+            "un": false
+        },
         "currencies": {
             "DKK": {
                 "name": "krone",
@@ -15955,8 +16327,12 @@
         "cioc": "GUA",
         "independent": true,
         "status": "officially-assigned",
-        "unMember": true,
         "unRegionalGroup": "Latin American and Caribbean Group",
+        "membership": {
+            "eea": false,
+            "eu": false,
+            "un": true
+        },
         "currencies": {
             "GTQ": {
                 "name": "Guatemalan quetzal",
@@ -16122,8 +16498,12 @@
         "cioc": "",
         "independent": false,
         "status": "officially-assigned",
-        "unMember": false,
         "unRegionalGroup": "",
+        "membership": {
+            "eea": false,
+            "eu": false,
+            "un": false
+        },
         "currencies": {
             "EUR": {
                 "name": "Euro",
@@ -16297,8 +16677,12 @@
         "cioc": "GUM",
         "independent": false,
         "status": "officially-assigned",
-        "unMember": false,
         "unRegionalGroup": "",
+        "membership": {
+            "eea": false,
+            "eu": false,
+            "un": false
+        },
         "currencies": {
             "USD": {
                 "name": "United States dollar",
@@ -16462,8 +16846,12 @@
         "cioc": "GUY",
         "independent": true,
         "status": "officially-assigned",
-        "unMember": true,
         "unRegionalGroup": "Latin American and Caribbean Group",
+        "membership": {
+            "eea": false,
+            "eu": false,
+            "un": true
+        },
         "currencies": {
             "GYD": {
                 "name": "Guyanese dollar",
@@ -16634,8 +17022,12 @@
         "cioc": "HKG",
         "independent": false,
         "status": "officially-assigned",
-        "unMember": false,
         "unRegionalGroup": "",
+        "membership": {
+            "eea": false,
+            "eu": false,
+            "un": false
+        },
         "currencies": {
             "HKD": {
                 "name": "Hong Kong dollar",
@@ -16800,8 +17192,12 @@
         "cioc": "",
         "independent": false,
         "status": "officially-assigned",
-        "unMember": false,
         "unRegionalGroup": "",
+        "membership": {
+            "eea": false,
+            "eu": false,
+            "un": false
+        },
         "currencies": {},
         "idd": {
             "root": "",
@@ -16954,8 +17350,12 @@
         "cioc": "HON",
         "independent": true,
         "status": "officially-assigned",
-        "unMember": true,
         "unRegionalGroup": "Latin American and Caribbean Group",
+        "membership": {
+            "eea": false,
+            "eu": false,
+            "un": true
+        },
         "currencies": {
             "HNL": {
                 "name": "Honduran lempira",
@@ -17122,8 +17522,12 @@
         "cioc": "CRO",
         "independent": true,
         "status": "officially-assigned",
-        "unMember": true,
         "unRegionalGroup": "Eastern European Group",
+        "membership": {
+            "eea": true,
+            "eu": true,
+            "un": true
+        },
         "currencies": {
             "EUR": {
                 "name": "Euro",
@@ -17297,8 +17701,12 @@
         "cioc": "HAI",
         "independent": true,
         "status": "officially-assigned",
-        "unMember": true,
         "unRegionalGroup": "Latin American and Caribbean Group",
+        "membership": {
+            "eea": false,
+            "eu": false,
+            "un": true
+        },
         "currencies": {
             "HTG": {
                 "name": "Haitian gourde",
@@ -17465,8 +17873,12 @@
         "cioc": "HUN",
         "independent": true,
         "status": "officially-assigned",
-        "unMember": true,
         "unRegionalGroup": "Eastern European Group",
+        "membership": {
+            "eea": true,
+            "eu": true,
+            "un": true
+        },
         "currencies": {
             "HUF": {
                 "name": "Hungarian forint",
@@ -17635,8 +18047,12 @@
         "cioc": "INA",
         "independent": true,
         "status": "officially-assigned",
-        "unMember": true,
         "unRegionalGroup": "Asia and the Pacific Group",
+        "membership": {
+            "eea": false,
+            "eu": false,
+            "un": true
+        },
         "currencies": {
             "IDR": {
                 "name": "Indonesian rupiah",
@@ -17807,8 +18223,12 @@
         "cioc": "",
         "independent": false,
         "status": "officially-assigned",
-        "unMember": false,
         "unRegionalGroup": "",
+        "membership": {
+            "eea": false,
+            "eu": false,
+            "un": false
+        },
         "currencies": {
             "GBP": {
                 "name": "British pound",
@@ -17985,8 +18405,12 @@
         "cioc": "IND",
         "independent": true,
         "status": "officially-assigned",
-        "unMember": true,
         "unRegionalGroup": "Asia and the Pacific Group",
+        "membership": {
+            "eea": false,
+            "eu": false,
+            "un": true
+        },
         "currencies": {
             "INR": {
                 "name": "Indian rupee",
@@ -18160,8 +18584,12 @@
         "cioc": "",
         "independent": false,
         "status": "officially-assigned",
-        "unMember": false,
         "unRegionalGroup": "",
+        "membership": {
+            "eea": false,
+            "eu": false,
+            "un": false
+        },
         "currencies": {
             "USD": {
                 "name": "United States dollar",
@@ -18326,8 +18754,12 @@
         "cioc": "IRL",
         "independent": true,
         "status": "officially-assigned",
-        "unMember": true,
         "unRegionalGroup": "Western European and Others Group",
+        "membership": {
+            "eea": true,
+            "eu": true,
+            "un": true
+        },
         "currencies": {
             "EUR": {
                 "name": "Euro",
@@ -18495,8 +18927,12 @@
         "cioc": "IRI",
         "independent": true,
         "status": "officially-assigned",
-        "unMember": true,
         "unRegionalGroup": "Asia and the Pacific Group",
+        "membership": {
+            "eea": false,
+            "eu": false,
+            "un": true
+        },
         "currencies": {
             "IRR": {
                 "name": "Iranian rial",
@@ -18677,8 +19113,12 @@
         "cioc": "IRQ",
         "independent": true,
         "status": "officially-assigned",
-        "unMember": true,
         "unRegionalGroup": "Asia and the Pacific Group",
+        "membership": {
+            "eea": false,
+            "eu": false,
+            "un": true
+        },
         "currencies": {
             "IQD": {
                 "name": "Iraqi dinar",
@@ -18850,8 +19290,12 @@
         "cioc": "ISL",
         "independent": true,
         "status": "officially-assigned",
-        "unMember": true,
         "unRegionalGroup": "Western European and Others Group",
+        "membership": {
+            "eea": true,
+            "eu": false,
+            "un": true
+        },
         "currencies": {
             "ISK": {
                 "name": "Icelandic kr\u00f3na",
@@ -19019,8 +19463,12 @@
         "cioc": "ISR",
         "independent": true,
         "status": "officially-assigned",
-        "unMember": true,
         "unRegionalGroup": "Western European and Others Group",
+        "membership": {
+            "eea": false,
+            "eu": false,
+            "un": true
+        },
         "currencies": {
             "ILS": {
                 "name": "Israeli new shekel",
@@ -19190,8 +19638,12 @@
         "cioc": "ITA",
         "independent": true,
         "status": "officially-assigned",
-        "unMember": true,
         "unRegionalGroup": "Western European and Others Group",
+        "membership": {
+            "eea": true,
+            "eu": true,
+            "un": true
+        },
         "currencies": {
             "EUR": {
                 "name": "Euro",
@@ -19365,8 +19817,12 @@
         "cioc": "JAM",
         "independent": true,
         "status": "officially-assigned",
-        "unMember": true,
         "unRegionalGroup": "Latin American and Caribbean Group",
+        "membership": {
+            "eea": false,
+            "eu": false,
+            "un": true
+        },
         "currencies": {
             "JMD": {
                 "name": "Jamaican dollar",
@@ -19537,8 +19993,12 @@
         "cioc": "",
         "independent": false,
         "status": "officially-assigned",
-        "unMember": false,
         "unRegionalGroup": "",
+        "membership": {
+            "eea": false,
+            "eu": false,
+            "un": false
+        },
         "currencies": {
             "GBP": {
                 "name": "British pound",
@@ -19709,8 +20169,12 @@
         "cioc": "JOR",
         "independent": true,
         "status": "officially-assigned",
-        "unMember": true,
         "unRegionalGroup": "Asia and the Pacific Group",
+        "membership": {
+            "eea": false,
+            "eu": false,
+            "un": true
+        },
         "currencies": {
             "JOD": {
                 "name": "Jordanian dinar",
@@ -19880,8 +20344,12 @@
         "cioc": "JPN",
         "independent": true,
         "status": "officially-assigned",
-        "unMember": true,
         "unRegionalGroup": "Asia and the Pacific Group",
+        "membership": {
+            "eea": false,
+            "eu": false,
+            "un": true
+        },
         "currencies": {
             "JPY": {
                 "name": "Japanese yen",
@@ -20049,8 +20517,12 @@
         "cioc": "KAZ",
         "independent": true,
         "status": "officially-assigned",
-        "unMember": true,
         "unRegionalGroup": "Asia and the Pacific Group",
+        "membership": {
+            "eea": false,
+            "eu": false,
+            "un": true
+        },
         "currencies": {
             "KZT": {
                 "name": "Kazakhstani tenge",
@@ -20230,8 +20702,12 @@
         "cioc": "KEN",
         "independent": true,
         "status": "officially-assigned",
-        "unMember": true,
         "unRegionalGroup": "African Group",
+        "membership": {
+            "eea": false,
+            "eu": false,
+            "un": true
+        },
         "currencies": {
             "KES": {
                 "name": "Kenyan shilling",
@@ -20405,8 +20881,12 @@
         "cioc": "KGZ",
         "independent": true,
         "status": "officially-assigned",
-        "unMember": true,
         "unRegionalGroup": "Asia and the Pacific Group",
+        "membership": {
+            "eea": false,
+            "eu": false,
+            "un": true
+        },
         "currencies": {
             "KGS": {
                 "name": "Kyrgyzstani som",
@@ -20577,8 +21057,12 @@
         "cioc": "CAM",
         "independent": true,
         "status": "officially-assigned",
-        "unMember": true,
         "unRegionalGroup": "Asia and the Pacific Group",
+        "membership": {
+            "eea": false,
+            "eu": false,
+            "un": true
+        },
         "currencies": {
             "KHR": {
                 "name": "Cambodian riel",
@@ -20752,8 +21236,12 @@
         "cioc": "KIR",
         "independent": true,
         "status": "officially-assigned",
-        "unMember": true,
         "unRegionalGroup": "Asia and the Pacific Group",
+        "membership": {
+            "eea": false,
+            "eu": false,
+            "un": true
+        },
         "currencies": {
             "AUD": {
                 "name": "Australian dollar",
@@ -20921,8 +21409,12 @@
         "cioc": "SKN",
         "independent": true,
         "status": "officially-assigned",
-        "unMember": true,
         "unRegionalGroup": "Latin American and Caribbean Group",
+        "membership": {
+            "eea": false,
+            "eu": false,
+            "un": true
+        },
         "currencies": {
             "XCD": {
                 "name": "Eastern Caribbean dollar",
@@ -21085,8 +21577,12 @@
         "cioc": "KOR",
         "independent": true,
         "status": "officially-assigned",
-        "unMember": true,
         "unRegionalGroup": "Asia and the Pacific Group",
+        "membership": {
+            "eea": false,
+            "eu": false,
+            "un": true
+        },
         "currencies": {
             "KRW": {
                 "name": "South Korean won",
@@ -21257,8 +21753,12 @@
         "cioc": "KOS",
         "independent": null,
         "status": "user-assigned",
-        "unMember": false,
         "unRegionalGroup": "",
+        "membership": {
+            "eea": false,
+            "eu": false,
+            "un": false
+        },
         "currencies": {
             "EUR": {
                 "name": "Euro",
@@ -21426,8 +21926,12 @@
         "cioc": "KUW",
         "independent": true,
         "status": "officially-assigned",
-        "unMember": true,
         "unRegionalGroup": "Asia and the Pacific Group",
+        "membership": {
+            "eea": false,
+            "eu": false,
+            "un": true
+        },
         "currencies": {
             "KWD": {
                 "name": "Kuwaiti dinar",
@@ -21593,8 +22097,12 @@
         "cioc": "LAO",
         "independent": true,
         "status": "officially-assigned",
-        "unMember": true,
         "unRegionalGroup": "Asia and the Pacific Group",
+        "membership": {
+            "eea": false,
+            "eu": false,
+            "un": true
+        },
         "currencies": {
             "LAK": {
                 "name": "Lao kip",
@@ -21768,8 +22276,12 @@
         "cioc": "LBN",
         "independent": true,
         "status": "officially-assigned",
-        "unMember": true,
         "unRegionalGroup": "Asia and the Pacific Group",
+        "membership": {
+            "eea": false,
+            "eu": false,
+            "un": true
+        },
         "currencies": {
             "LBP": {
                 "name": "Lebanese pound",
@@ -21936,8 +22448,12 @@
         "cioc": "LBR",
         "independent": true,
         "status": "officially-assigned",
-        "unMember": true,
         "unRegionalGroup": "African Group",
+        "membership": {
+            "eea": false,
+            "eu": false,
+            "un": true
+        },
         "currencies": {
             "LRD": {
                 "name": "Liberian dollar",
@@ -22103,8 +22619,12 @@
         "cioc": "LBA",
         "independent": true,
         "status": "officially-assigned",
-        "unMember": true,
         "unRegionalGroup": "African Group",
+        "membership": {
+            "eea": false,
+            "eu": false,
+            "un": true
+        },
         "currencies": {
             "LYD": {
                 "name": "Libyan dinar",
@@ -22274,8 +22794,12 @@
         "cioc": "LCA",
         "independent": true,
         "status": "officially-assigned",
-        "unMember": true,
         "unRegionalGroup": "Latin American and Caribbean Group",
+        "membership": {
+            "eea": false,
+            "eu": false,
+            "un": true
+        },
         "currencies": {
             "XCD": {
                 "name": "Eastern Caribbean dollar",
@@ -22436,8 +22960,12 @@
         "cioc": "LIE",
         "independent": true,
         "status": "officially-assigned",
-        "unMember": true,
         "unRegionalGroup": "Western European and Others Group",
+        "membership": {
+            "eea": true,
+            "eu": false,
+            "un": true
+        },
         "currencies": {
             "CHF": {
                 "name": "Swiss franc",
@@ -22609,8 +23137,12 @@
         "cioc": "SRI",
         "independent": true,
         "status": "officially-assigned",
-        "unMember": true,
         "unRegionalGroup": "Asia and the Pacific Group",
+        "membership": {
+            "eea": false,
+            "eu": false,
+            "un": true
+        },
         "currencies": {
             "LKR": {
                 "name": "Sri Lankan rupee",
@@ -22778,8 +23310,12 @@
         "cioc": "LES",
         "independent": true,
         "status": "officially-assigned",
-        "unMember": true,
         "unRegionalGroup": "African Group",
+        "membership": {
+            "eea": false,
+            "eu": false,
+            "un": true
+        },
         "currencies": {
             "LSL": {
                 "name": "Lesotho loti",
@@ -22949,8 +23485,12 @@
         "cioc": "LTU",
         "independent": true,
         "status": "officially-assigned",
-        "unMember": true,
         "unRegionalGroup": "Eastern European Group",
+        "membership": {
+            "eea": true,
+            "eu": true,
+            "un": true
+        },
         "currencies": {
             "EUR": {
                 "name": "Euro",
@@ -23126,8 +23666,12 @@
         "cioc": "LUX",
         "independent": true,
         "status": "officially-assigned",
-        "unMember": true,
         "unRegionalGroup": "Western European and Others Group",
+        "membership": {
+            "eea": true,
+            "eu": true,
+            "un": true
+        },
         "currencies": {
             "EUR": {
                 "name": "Euro",
@@ -23298,8 +23842,12 @@
         "cioc": "LAT",
         "independent": true,
         "status": "officially-assigned",
-        "unMember": true,
         "unRegionalGroup": "Eastern European Group",
+        "membership": {
+            "eea": true,
+            "eu": true,
+            "un": true
+        },
         "currencies": {
             "EUR": {
                 "name": "Euro",
@@ -23471,8 +24019,12 @@
         "cioc": "",
         "independent": false,
         "status": "officially-assigned",
-        "unMember": false,
         "unRegionalGroup": "",
+        "membership": {
+            "eea": false,
+            "eu": false,
+            "un": false
+        },
         "currencies": {
             "MOP": {
                 "name": "Macanese pataca",
@@ -23640,8 +24192,12 @@
         "cioc": "",
         "independent": false,
         "status": "officially-assigned",
-        "unMember": false,
         "unRegionalGroup": "",
+        "membership": {
+            "eea": false,
+            "eu": false,
+            "un": false
+        },
         "currencies": {
             "EUR": {
                 "name": "Euro",
@@ -23812,8 +24368,12 @@
         "cioc": "MAR",
         "independent": true,
         "status": "officially-assigned",
-        "unMember": true,
         "unRegionalGroup": "African Group",
+        "membership": {
+            "eea": false,
+            "eu": false,
+            "un": true
+        },
         "currencies": {
             "MAD": {
                 "name": "Moroccan dirham",
@@ -23981,8 +24541,12 @@
         "cioc": "MON",
         "independent": true,
         "status": "officially-assigned",
-        "unMember": true,
         "unRegionalGroup": "Western European and Others Group",
+        "membership": {
+            "eea": false,
+            "eu": false,
+            "un": true
+        },
         "currencies": {
             "EUR": {
                 "name": "Euro",
@@ -24147,8 +24711,12 @@
         "cioc": "MDA",
         "independent": true,
         "status": "officially-assigned",
-        "unMember": true,
         "unRegionalGroup": "Eastern European Group",
+        "membership": {
+            "eea": false,
+            "eu": false,
+            "un": true
+        },
         "currencies": {
             "MDL": {
                 "name": "Moldovan leu",
@@ -24319,8 +24887,12 @@
         "cioc": "MAD",
         "independent": true,
         "status": "officially-assigned",
-        "unMember": true,
         "unRegionalGroup": "African Group",
+        "membership": {
+            "eea": false,
+            "eu": false,
+            "un": true
+        },
         "currencies": {
             "MGA": {
                 "name": "Malagasy ariary",
@@ -24485,8 +25057,12 @@
         "cioc": "MDV",
         "independent": true,
         "status": "officially-assigned",
-        "unMember": true,
         "unRegionalGroup": "Asia and the Pacific Group",
+        "membership": {
+            "eea": false,
+            "eu": false,
+            "un": true
+        },
         "currencies": {
             "MVR": {
                 "name": "Maldivian rufiyaa",
@@ -24650,8 +25226,12 @@
         "cioc": "MEX",
         "independent": true,
         "status": "officially-assigned",
-        "unMember": true,
         "unRegionalGroup": "Latin American and Caribbean Group",
+        "membership": {
+            "eea": false,
+            "eu": false,
+            "un": true
+        },
         "currencies": {
             "MXN": {
                 "name": "Mexican peso",
@@ -24823,8 +25403,12 @@
         "cioc": "MHL",
         "independent": true,
         "status": "officially-assigned",
-        "unMember": true,
         "unRegionalGroup": "Asia and the Pacific Group",
+        "membership": {
+            "eea": false,
+            "eu": false,
+            "un": true
+        },
         "currencies": {
             "USD": {
                 "name": "United States dollar",
@@ -24988,8 +25572,12 @@
         "cioc": "MKD",
         "independent": true,
         "status": "officially-assigned",
-        "unMember": true,
         "unRegionalGroup": "Eastern European Group",
+        "membership": {
+            "eea": false,
+            "eu": false,
+            "un": true
+        },
         "currencies": {
             "MKD": {
                 "name": "denar",
@@ -25161,8 +25749,12 @@
         "cioc": "MLI",
         "independent": true,
         "status": "officially-assigned",
-        "unMember": true,
         "unRegionalGroup": "African Group",
+        "membership": {
+            "eea": false,
+            "eu": false,
+            "un": true
+        },
         "currencies": {
             "XOF": {
                 "name": "West African CFA franc",
@@ -25337,8 +25929,12 @@
         "cioc": "MLT",
         "independent": true,
         "status": "officially-assigned",
-        "unMember": true,
         "unRegionalGroup": "Western European and Others Group",
+        "membership": {
+            "eea": true,
+            "eu": true,
+            "un": true
+        },
         "currencies": {
             "EUR": {
                 "name": "Euro",
@@ -25502,8 +26098,12 @@
         "cioc": "MYA",
         "independent": true,
         "status": "officially-assigned",
-        "unMember": true,
         "unRegionalGroup": "Asia and the Pacific Group",
+        "membership": {
+            "eea": false,
+            "eu": false,
+            "un": true
+        },
         "currencies": {
             "MMK": {
                 "name": "Burmese kyat",
@@ -25673,8 +26273,12 @@
         "cioc": "MNE",
         "independent": true,
         "status": "officially-assigned",
-        "unMember": true,
         "unRegionalGroup": "Eastern European Group",
+        "membership": {
+            "eea": false,
+            "eu": false,
+            "un": true
+        },
         "currencies": {
             "EUR": {
                 "name": "Euro",
@@ -25842,8 +26446,12 @@
         "cioc": "MGL",
         "independent": true,
         "status": "officially-assigned",
-        "unMember": true,
         "unRegionalGroup": "Asia and the Pacific Group",
+        "membership": {
+            "eea": false,
+            "eu": false,
+            "un": true
+        },
         "currencies": {
             "MNT": {
                 "name": "Mongolian t\u00f6gr\u00f6g",
@@ -26015,8 +26623,12 @@
         "cioc": "",
         "independent": false,
         "status": "officially-assigned",
-        "unMember": false,
         "unRegionalGroup": "",
+        "membership": {
+            "eea": false,
+            "eu": false,
+            "un": false
+        },
         "currencies": {
             "USD": {
                 "name": "United States dollar",
@@ -26181,8 +26793,12 @@
         "cioc": "MOZ",
         "independent": true,
         "status": "officially-assigned",
-        "unMember": true,
         "unRegionalGroup": "African Group",
+        "membership": {
+            "eea": false,
+            "eu": false,
+            "un": true
+        },
         "currencies": {
             "MZN": {
                 "name": "Mozambican metical",
@@ -26353,8 +26969,12 @@
         "cioc": "MTN",
         "independent": true,
         "status": "officially-assigned",
-        "unMember": true,
         "unRegionalGroup": "African Group",
+        "membership": {
+            "eea": false,
+            "eu": false,
+            "un": true
+        },
         "currencies": {
             "MRU": {
                 "name": "Mauritanian ouguiya",
@@ -26522,8 +27142,12 @@
         "cioc": "",
         "independent": false,
         "status": "officially-assigned",
-        "unMember": false,
         "unRegionalGroup": "",
+        "membership": {
+            "eea": false,
+            "eu": false,
+            "un": false
+        },
         "currencies": {
             "XCD": {
                 "name": "Eastern Caribbean dollar",
@@ -26684,8 +27308,12 @@
         "cioc": "",
         "independent": false,
         "status": "officially-assigned",
-        "unMember": false,
         "unRegionalGroup": "",
+        "membership": {
+            "eea": false,
+            "eu": false,
+            "un": false
+        },
         "currencies": {
             "EUR": {
                 "name": "Euro",
@@ -26854,8 +27482,12 @@
         "cioc": "MRI",
         "independent": true,
         "status": "officially-assigned",
-        "unMember": true,
         "unRegionalGroup": "African Group",
+        "membership": {
+            "eea": false,
+            "eu": false,
+            "un": true
+        },
         "currencies": {
             "MUR": {
                 "name": "Mauritian rupee",
@@ -27024,8 +27656,12 @@
         "cioc": "MAW",
         "independent": true,
         "status": "officially-assigned",
-        "unMember": true,
         "unRegionalGroup": "African Group",
+        "membership": {
+            "eea": false,
+            "eu": false,
+            "un": true
+        },
         "currencies": {
             "MWK": {
                 "name": "Malawian kwacha",
@@ -27196,8 +27832,12 @@
         "cioc": "MAS",
         "independent": true,
         "status": "officially-assigned",
-        "unMember": true,
         "unRegionalGroup": "Asia and the Pacific Group",
+        "membership": {
+            "eea": false,
+            "eu": false,
+            "un": true
+        },
         "currencies": {
             "MYR": {
                 "name": "Malaysian ringgit",
@@ -27363,8 +28003,12 @@
         "cioc": "",
         "independent": false,
         "status": "officially-assigned",
-        "unMember": false,
         "unRegionalGroup": "",
+        "membership": {
+            "eea": false,
+            "eu": false,
+            "un": false
+        },
         "currencies": {
             "EUR": {
                 "name": "Euro",
@@ -27559,8 +28203,12 @@
         "cioc": "NAM",
         "independent": true,
         "status": "officially-assigned",
-        "unMember": true,
         "unRegionalGroup": "African Group",
+        "membership": {
+            "eea": false,
+            "eu": false,
+            "un": true
+        },
         "currencies": {
             "NAD": {
                 "name": "Namibian dollar",
@@ -27740,8 +28388,12 @@
         "cioc": "",
         "independent": false,
         "status": "officially-assigned",
-        "unMember": false,
         "unRegionalGroup": "",
+        "membership": {
+            "eea": false,
+            "eu": false,
+            "un": false
+        },
         "currencies": {
             "XPF": {
                 "name": "CFP franc",
@@ -27902,8 +28554,12 @@
         "cioc": "NIG",
         "independent": true,
         "status": "officially-assigned",
-        "unMember": true,
         "unRegionalGroup": "African Group",
+        "membership": {
+            "eea": false,
+            "eu": false,
+            "un": true
+        },
         "currencies": {
             "XOF": {
                 "name": "West African CFA franc",
@@ -28077,8 +28733,12 @@
         "cioc": "",
         "independent": false,
         "status": "officially-assigned",
-        "unMember": false,
         "unRegionalGroup": "",
+        "membership": {
+            "eea": false,
+            "eu": false,
+            "un": false
+        },
         "currencies": {
             "AUD": {
                 "name": "Australian dollar",
@@ -28242,8 +28902,12 @@
         "cioc": "NGR",
         "independent": true,
         "status": "officially-assigned",
-        "unMember": true,
         "unRegionalGroup": "African Group",
+        "membership": {
+            "eea": false,
+            "eu": false,
+            "un": true
+        },
         "currencies": {
             "NGN": {
                 "name": "Nigerian naira",
@@ -28412,8 +29076,12 @@
         "cioc": "NCA",
         "independent": true,
         "status": "officially-assigned",
-        "unMember": true,
         "unRegionalGroup": "Latin American and Caribbean Group",
+        "membership": {
+            "eea": false,
+            "eu": false,
+            "un": true
+        },
         "currencies": {
             "NIO": {
                 "name": "Nicaraguan c\u00f3rdoba",
@@ -28583,8 +29251,12 @@
         "cioc": "",
         "independent": false,
         "status": "officially-assigned",
-        "unMember": false,
         "unRegionalGroup": "",
+        "membership": {
+            "eea": false,
+            "eu": false,
+            "un": false
+        },
         "currencies": {
             "NZD": {
                 "name": "New Zealand dollar",
@@ -28746,8 +29418,12 @@
         "cioc": "NED",
         "independent": true,
         "status": "officially-assigned",
-        "unMember": true,
         "unRegionalGroup": "Western European and Others Group",
+        "membership": {
+            "eea": true,
+            "eu": true,
+            "un": true
+        },
         "currencies": {
             "EUR": {
                 "name": "Euro",
@@ -28922,8 +29598,12 @@
         "cioc": "NOR",
         "independent": true,
         "status": "officially-assigned",
-        "unMember": true,
         "unRegionalGroup": "Western European and Others Group",
+        "membership": {
+            "eea": true,
+            "eu": false,
+            "un": true
+        },
         "currencies": {
             "NOK": {
                 "name": "Norwegian krone",
@@ -29095,8 +29775,12 @@
         "cioc": "NEP",
         "independent": true,
         "status": "officially-assigned",
-        "unMember": true,
         "unRegionalGroup": "Asia and the Pacific Group",
+        "membership": {
+            "eea": false,
+            "eu": false,
+            "un": true
+        },
         "currencies": {
             "NPR": {
                 "name": "Nepalese rupee",
@@ -29266,8 +29950,12 @@
         "cioc": "NRU",
         "independent": true,
         "status": "officially-assigned",
-        "unMember": true,
         "unRegionalGroup": "Asia and the Pacific Group",
+        "membership": {
+            "eea": false,
+            "eu": false,
+            "un": true
+        },
         "currencies": {
             "AUD": {
                 "name": "Australian dollar",
@@ -29441,8 +30129,12 @@
         "cioc": "NZL",
         "independent": true,
         "status": "officially-assigned",
-        "unMember": true,
         "unRegionalGroup": "Western European and Others Group",
+        "membership": {
+            "eea": false,
+            "eu": false,
+            "un": true
+        },
         "currencies": {
             "NZD": {
                 "name": "New Zealand dollar",
@@ -29607,8 +30299,12 @@
         "cioc": "OMA",
         "independent": true,
         "status": "officially-assigned",
-        "unMember": true,
         "unRegionalGroup": "Asia and the Pacific Group",
+        "membership": {
+            "eea": false,
+            "eu": false,
+            "un": true
+        },
         "currencies": {
             "OMR": {
                 "name": "Omani rial",
@@ -29779,8 +30475,12 @@
         "cioc": "PAK",
         "independent": true,
         "status": "officially-assigned",
-        "unMember": true,
         "unRegionalGroup": "Asia and the Pacific Group",
+        "membership": {
+            "eea": false,
+            "eu": false,
+            "un": true
+        },
         "currencies": {
             "PKR": {
                 "name": "Pakistani rupee",
@@ -29950,8 +30650,12 @@
         "cioc": "PAN",
         "independent": true,
         "status": "officially-assigned",
-        "unMember": true,
         "unRegionalGroup": "Latin American and Caribbean Group",
+        "membership": {
+            "eea": false,
+            "eu": false,
+            "un": true
+        },
         "currencies": {
             "PAB": {
                 "name": "Panamanian balboa",
@@ -30121,8 +30825,12 @@
         "cioc": "",
         "independent": false,
         "status": "officially-assigned",
-        "unMember": false,
         "unRegionalGroup": "",
+        "membership": {
+            "eea": false,
+            "eu": false,
+            "un": false
+        },
         "currencies": {
             "NZD": {
                 "name": "New Zealand dollar",
@@ -30293,8 +31001,12 @@
         "cioc": "PER",
         "independent": true,
         "status": "officially-assigned",
-        "unMember": true,
         "unRegionalGroup": "Latin American and Caribbean Group",
+        "membership": {
+            "eea": false,
+            "eu": false,
+            "un": true
+        },
         "currencies": {
             "PEN": {
                 "name": "Peruvian sol",
@@ -30469,8 +31181,12 @@
         "cioc": "PHI",
         "independent": true,
         "status": "officially-assigned",
-        "unMember": true,
         "unRegionalGroup": "Asia and the Pacific Group",
+        "membership": {
+            "eea": false,
+            "eu": false,
+            "un": true
+        },
         "currencies": {
             "PHP": {
                 "name": "Philippine peso",
@@ -30638,8 +31354,12 @@
         "cioc": "PLW",
         "independent": true,
         "status": "officially-assigned",
-        "unMember": true,
         "unRegionalGroup": "Asia and the Pacific Group",
+        "membership": {
+            "eea": false,
+            "eu": false,
+            "un": true
+        },
         "currencies": {
             "USD": {
                 "name": "United States dollar",
@@ -30811,8 +31531,12 @@
         "cioc": "PNG",
         "independent": true,
         "status": "officially-assigned",
-        "unMember": true,
         "unRegionalGroup": "Asia and the Pacific Group",
+        "membership": {
+            "eea": false,
+            "eu": false,
+            "un": true
+        },
         "currencies": {
             "PGK": {
                 "name": "Papua New Guinean kina",
@@ -30979,8 +31703,12 @@
         "cioc": "POL",
         "independent": true,
         "status": "officially-assigned",
-        "unMember": true,
         "unRegionalGroup": "Eastern European Group",
+        "membership": {
+            "eea": true,
+            "eu": true,
+            "un": true
+        },
         "currencies": {
             "PLN": {
                 "name": "Polish z\u0142oty",
@@ -31155,8 +31883,12 @@
         "cioc": "PUR",
         "independent": false,
         "status": "officially-assigned",
-        "unMember": false,
         "unRegionalGroup": "",
+        "membership": {
+            "eea": false,
+            "eu": false,
+            "un": false
+        },
         "currencies": {
             "USD": {
                 "name": "United States dollar",
@@ -31321,8 +32053,12 @@
         "cioc": "PRK",
         "independent": true,
         "status": "officially-assigned",
-        "unMember": true,
         "unRegionalGroup": "Asia and the Pacific Group",
+        "membership": {
+            "eea": false,
+            "eu": false,
+            "un": true
+        },
         "currencies": {
             "KPW": {
                 "name": "North Korean won",
@@ -31494,8 +32230,12 @@
         "cioc": "POR",
         "independent": true,
         "status": "officially-assigned",
-        "unMember": true,
         "unRegionalGroup": "Western European and Others Group",
+        "membership": {
+            "eea": true,
+            "eu": true,
+            "un": true
+        },
         "currencies": {
             "EUR": {
                 "name": "Euro",
@@ -31665,8 +32405,12 @@
         "cioc": "PAR",
         "independent": true,
         "status": "officially-assigned",
-        "unMember": true,
         "unRegionalGroup": "Latin American and Caribbean Group",
+        "membership": {
+            "eea": false,
+            "eu": false,
+            "un": true
+        },
         "currencies": {
             "PYG": {
                 "name": "Paraguayan guaran\u00ed",
@@ -31836,8 +32580,12 @@
         "cioc": "PLE",
         "independent": false,
         "status": "officially-assigned",
-        "unMember": false,
         "unRegionalGroup": "",
+        "membership": {
+            "eea": false,
+            "eu": false,
+            "un": false
+        },
         "currencies": {
             "EGP": {
                 "name": "Egyptian pound",
@@ -32013,8 +32761,12 @@
         "cioc": "",
         "independent": false,
         "status": "officially-assigned",
-        "unMember": false,
         "unRegionalGroup": "",
+        "membership": {
+            "eea": false,
+            "eu": false,
+            "un": false
+        },
         "currencies": {
             "XPF": {
                 "name": "CFP franc",
@@ -32179,8 +32931,12 @@
         "cioc": "QAT",
         "independent": true,
         "status": "officially-assigned",
-        "unMember": true,
         "unRegionalGroup": "Asia and the Pacific Group",
+        "membership": {
+            "eea": false,
+            "eu": false,
+            "un": true
+        },
         "currencies": {
             "QAR": {
                 "name": "Qatari riyal",
@@ -32345,8 +33101,12 @@
         "cioc": "",
         "independent": false,
         "status": "officially-assigned",
-        "unMember": false,
         "unRegionalGroup": "",
+        "membership": {
+            "eea": false,
+            "eu": false,
+            "un": false
+        },
         "currencies": {
             "EUR": {
                 "name": "Euro",
@@ -32508,8 +33268,12 @@
         "cioc": "ROU",
         "independent": true,
         "status": "officially-assigned",
-        "unMember": true,
         "unRegionalGroup": "Eastern European Group",
+        "membership": {
+            "eea": true,
+            "eu": true,
+            "un": true
+        },
         "currencies": {
             "RON": {
                 "name": "Romanian leu",
@@ -32681,8 +33445,12 @@
         "cioc": "RUS",
         "independent": true,
         "status": "officially-assigned",
-        "unMember": true,
         "unRegionalGroup": "Eastern European Group",
+        "membership": {
+            "eea": false,
+            "eu": false,
+            "un": true
+        },
         "currencies": {
             "RUB": {
                 "name": "Russian ruble",
@@ -32872,8 +33640,12 @@
         "cioc": "RWA",
         "independent": true,
         "status": "officially-assigned",
-        "unMember": true,
         "unRegionalGroup": "African Group",
+        "membership": {
+            "eea": false,
+            "eu": false,
+            "un": true
+        },
         "currencies": {
             "RWF": {
                 "name": "Rwandan franc",
@@ -33045,8 +33817,12 @@
         "cioc": "KSA",
         "independent": true,
         "status": "officially-assigned",
-        "unMember": true,
         "unRegionalGroup": "Asia and the Pacific Group",
+        "membership": {
+            "eea": false,
+            "eu": false,
+            "un": true
+        },
         "currencies": {
             "SAR": {
                 "name": "Saudi riyal",
@@ -33223,8 +33999,12 @@
         "cioc": "SUD",
         "independent": true,
         "status": "officially-assigned",
-        "unMember": true,
         "unRegionalGroup": "African Group",
+        "membership": {
+            "eea": false,
+            "eu": false,
+            "un": true
+        },
         "currencies": {
             "SDG": {
                 "name": "Sudanese pound",
@@ -33396,8 +34176,12 @@
         "cioc": "SEN",
         "independent": true,
         "status": "officially-assigned",
-        "unMember": true,
         "unRegionalGroup": "African Group",
+        "membership": {
+            "eea": false,
+            "eu": false,
+            "un": true
+        },
         "currencies": {
             "XOF": {
                 "name": "West African CFA franc",
@@ -33580,8 +34364,12 @@
         "cioc": "SGP",
         "independent": true,
         "status": "officially-assigned",
-        "unMember": true,
         "unRegionalGroup": "Asia and the Pacific Group",
+        "membership": {
+            "eea": false,
+            "eu": false,
+            "un": true
+        },
         "currencies": {
             "SGD": {
                 "name": "Singapore dollar",
@@ -33748,8 +34536,12 @@
         "cioc": "",
         "independent": false,
         "status": "officially-assigned",
-        "unMember": false,
         "unRegionalGroup": "",
+        "membership": {
+            "eea": false,
+            "eu": false,
+            "un": false
+        },
         "currencies": {
             "GBP": {
                 "name": "British pound",
@@ -33911,8 +34703,12 @@
         "cioc": "",
         "independent": false,
         "status": "officially-assigned",
-        "unMember": false,
         "unRegionalGroup": "",
+        "membership": {
+            "eea": false,
+            "eu": false,
+            "un": false
+        },
         "currencies": {
             "NOK": {
                 "name": "krone",
@@ -34074,8 +34870,12 @@
         "cioc": "SOL",
         "independent": true,
         "status": "officially-assigned",
-        "unMember": true,
         "unRegionalGroup": "Asia and the Pacific Group",
+        "membership": {
+            "eea": false,
+            "eu": false,
+            "un": true
+        },
         "currencies": {
             "SBD": {
                 "name": "Solomon Islands dollar",
@@ -34236,8 +35036,12 @@
         "cioc": "SLE",
         "independent": true,
         "status": "officially-assigned",
-        "unMember": true,
         "unRegionalGroup": "African Group",
+        "membership": {
+            "eea": false,
+            "eu": false,
+            "un": true
+        },
         "currencies": {
             "SLE": {
                 "name": "Sierra Leonean leone",
@@ -34402,8 +35206,12 @@
         "cioc": "ESA",
         "independent": true,
         "status": "officially-assigned",
-        "unMember": true,
         "unRegionalGroup": "Latin American and Caribbean Group",
+        "membership": {
+            "eea": false,
+            "eu": false,
+            "un": true
+        },
         "currencies": {
             "USD": {
                 "name": "United States dollar",
@@ -34569,8 +35377,12 @@
         "cioc": "SMR",
         "independent": true,
         "status": "officially-assigned",
-        "unMember": true,
         "unRegionalGroup": "Western European and Others Group",
+        "membership": {
+            "eea": false,
+            "eu": false,
+            "un": true
+        },
         "currencies": {
             "EUR": {
                 "name": "Euro",
@@ -34739,8 +35551,12 @@
         "cioc": "SOM",
         "independent": true,
         "status": "officially-assigned",
-        "unMember": true,
         "unRegionalGroup": "African Group",
+        "membership": {
+            "eea": false,
+            "eu": false,
+            "un": true
+        },
         "currencies": {
             "SOS": {
                 "name": "Somali shilling",
@@ -34910,8 +35726,12 @@
         "cioc": "",
         "independent": false,
         "status": "officially-assigned",
-        "unMember": false,
         "unRegionalGroup": "",
+        "membership": {
+            "eea": false,
+            "eu": false,
+            "un": false
+        },
         "currencies": {
             "EUR": {
                 "name": "Euro",
@@ -35074,8 +35894,12 @@
         "cioc": "SRB",
         "independent": true,
         "status": "officially-assigned",
-        "unMember": true,
         "unRegionalGroup": "Eastern European Group",
+        "membership": {
+            "eea": false,
+            "eu": false,
+            "un": true
+        },
         "currencies": {
             "RSD": {
                 "name": "Serbian dinar",
@@ -35250,8 +36074,12 @@
         "cioc": "",
         "independent": true,
         "status": "officially-assigned",
-        "unMember": true,
         "unRegionalGroup": "African Group",
+        "membership": {
+            "eea": false,
+            "eu": false,
+            "un": true
+        },
         "currencies": {
             "SSP": {
                 "name": "South Sudanese pound",
@@ -35419,8 +36247,12 @@
         "cioc": "STP",
         "independent": true,
         "status": "officially-assigned",
-        "unMember": true,
         "unRegionalGroup": "African Group",
+        "membership": {
+            "eea": false,
+            "eu": false,
+            "un": true
+        },
         "currencies": {
             "STN": {
                 "name": "S\u00e3o Tom\u00e9 and Pr\u00edncipe dobra",
@@ -35584,8 +36416,12 @@
         "cioc": "SUR",
         "independent": true,
         "status": "officially-assigned",
-        "unMember": true,
         "unRegionalGroup": "Latin American and Caribbean Group",
+        "membership": {
+            "eea": false,
+            "eu": false,
+            "un": true
+        },
         "currencies": {
             "SRD": {
                 "name": "Surinamese dollar",
@@ -35754,8 +36590,12 @@
         "cioc": "SVK",
         "independent": true,
         "status": "officially-assigned",
-        "unMember": true,
         "unRegionalGroup": "Eastern European Group",
+        "membership": {
+            "eea": true,
+            "eu": true,
+            "un": true
+        },
         "currencies": {
             "EUR": {
                 "name": "Euro",
@@ -35924,8 +36764,12 @@
         "cioc": "SLO",
         "independent": true,
         "status": "officially-assigned",
-        "unMember": true,
         "unRegionalGroup": "Eastern European Group",
+        "membership": {
+            "eea": true,
+            "eu": true,
+            "un": true
+        },
         "currencies": {
             "EUR": {
                 "name": "Euro",
@@ -36093,8 +36937,12 @@
         "cioc": "SWE",
         "independent": true,
         "status": "officially-assigned",
-        "unMember": true,
         "unRegionalGroup": "Western European and Others Group",
+        "membership": {
+            "eea": true,
+            "eu": true,
+            "un": true
+        },
         "currencies": {
             "SEK": {
                 "name": "Swedish krona",
@@ -36264,8 +37112,12 @@
         "cioc": "SWZ",
         "independent": true,
         "status": "officially-assigned",
-        "unMember": true,
         "unRegionalGroup": "African Group",
+        "membership": {
+            "eea": false,
+            "eu": false,
+            "un": true
+        },
         "currencies": {
             "SZL": {
                 "name": "Swazi lilangeni",
@@ -36448,8 +37300,12 @@
         "cioc": "",
         "independent": false,
         "status": "officially-assigned",
-        "unMember": false,
         "unRegionalGroup": "",
+        "membership": {
+            "eea": false,
+            "eu": false,
+            "un": false
+        },
         "currencies": {
             "XCG": {
                 "name": "Caribbean guilder",
@@ -36623,8 +37479,12 @@
         "cioc": "SEY",
         "independent": true,
         "status": "officially-assigned",
-        "unMember": true,
         "unRegionalGroup": "African Group",
+        "membership": {
+            "eea": false,
+            "eu": false,
+            "un": true
+        },
         "currencies": {
             "SCR": {
                 "name": "Seychellois rupee",
@@ -36791,8 +37651,12 @@
         "cioc": "SYR",
         "independent": true,
         "status": "officially-assigned",
-        "unMember": true,
         "unRegionalGroup": "Asia and the Pacific Group",
+        "membership": {
+            "eea": false,
+            "eu": false,
+            "un": true
+        },
         "currencies": {
             "SYP": {
                 "name": "Syrian pound",
@@ -36961,8 +37825,12 @@
         "cioc": "",
         "independent": false,
         "status": "officially-assigned",
-        "unMember": false,
         "unRegionalGroup": "",
+        "membership": {
+            "eea": false,
+            "eu": false,
+            "un": false
+        },
         "currencies": {
             "USD": {
                 "name": "United States dollar",
@@ -37127,8 +37995,12 @@
         "cioc": "CHA",
         "independent": true,
         "status": "officially-assigned",
-        "unMember": true,
         "unRegionalGroup": "African Group",
+        "membership": {
+            "eea": false,
+            "eu": false,
+            "un": true
+        },
         "currencies": {
             "XAF": {
                 "name": "Central African CFA franc",
@@ -37300,8 +38172,12 @@
         "cioc": "TOG",
         "independent": true,
         "status": "officially-assigned",
-        "unMember": true,
         "unRegionalGroup": "African Group",
+        "membership": {
+            "eea": false,
+            "eu": false,
+            "un": true
+        },
         "currencies": {
             "XOF": {
                 "name": "West African CFA franc",
@@ -37470,8 +38346,12 @@
         "cioc": "THA",
         "independent": true,
         "status": "officially-assigned",
-        "unMember": true,
         "unRegionalGroup": "Asia and the Pacific Group",
+        "membership": {
+            "eea": false,
+            "eu": false,
+            "un": true
+        },
         "currencies": {
             "THB": {
                 "name": "Thai baht",
@@ -37646,8 +38526,12 @@
         "cioc": "TJK",
         "independent": true,
         "status": "officially-assigned",
-        "unMember": true,
         "unRegionalGroup": "Asia and the Pacific Group",
+        "membership": {
+            "eea": false,
+            "eu": false,
+            "un": true
+        },
         "currencies": {
             "TJS": {
                 "name": "Tajikistani somoni",
@@ -37826,8 +38710,12 @@
         "cioc": "",
         "independent": false,
         "status": "officially-assigned",
-        "unMember": false,
         "unRegionalGroup": "",
+        "membership": {
+            "eea": false,
+            "eu": false,
+            "un": false
+        },
         "currencies": {
             "NZD": {
                 "name": "New Zealand dollar",
@@ -37994,8 +38882,12 @@
         "cioc": "TKM",
         "independent": true,
         "status": "officially-assigned",
-        "unMember": true,
         "unRegionalGroup": "Asia and the Pacific Group",
+        "membership": {
+            "eea": false,
+            "eu": false,
+            "un": true
+        },
         "currencies": {
             "TMT": {
                 "name": "Turkmenistan manat",
@@ -38166,8 +39058,12 @@
         "cioc": "TLS",
         "independent": true,
         "status": "officially-assigned",
-        "unMember": true,
         "unRegionalGroup": "Asia and the Pacific Group",
+        "membership": {
+            "eea": false,
+            "eu": false,
+            "un": true
+        },
         "currencies": {
             "USD": {
                 "name": "United States dollar",
@@ -38342,8 +39238,12 @@
         "cioc": "TGA",
         "independent": true,
         "status": "officially-assigned",
-        "unMember": true,
         "unRegionalGroup": "Asia and the Pacific Group",
+        "membership": {
+            "eea": false,
+            "eu": false,
+            "un": true
+        },
         "currencies": {
             "TOP": {
                 "name": "Tongan pa\u02bbanga",
@@ -38505,8 +39405,12 @@
         "cioc": "TTO",
         "independent": true,
         "status": "officially-assigned",
-        "unMember": true,
         "unRegionalGroup": "Latin American and Caribbean Group",
+        "membership": {
+            "eea": false,
+            "eu": false,
+            "un": true
+        },
         "currencies": {
             "TTD": {
                 "name": "Trinidad and Tobago dollar",
@@ -38669,8 +39573,12 @@
         "cioc": "TUN",
         "independent": true,
         "status": "officially-assigned",
-        "unMember": true,
         "unRegionalGroup": "African Group",
+        "membership": {
+            "eea": false,
+            "eu": false,
+            "un": true
+        },
         "currencies": {
             "TND": {
                 "name": "Tunisian dinar",
@@ -38836,8 +39744,12 @@
         "cioc": "TUR",
         "independent": true,
         "status": "officially-assigned",
-        "unMember": true,
         "unRegionalGroup": "Western European and Others Group",
+        "membership": {
+            "eea": false,
+            "eu": false,
+            "un": true
+        },
         "currencies": {
             "TRY": {
                 "name": "Turkish lira",
@@ -39014,8 +39926,12 @@
         "cioc": "TUV",
         "independent": true,
         "status": "officially-assigned",
-        "unMember": true,
         "unRegionalGroup": "Asia and the Pacific Group",
+        "membership": {
+            "eea": false,
+            "eu": false,
+            "un": true
+        },
         "currencies": {
             "AUD": {
                 "name": "Australian dollar",
@@ -39183,8 +40099,12 @@
         "cioc": "TPE",
         "independent": false,
         "status": "officially-assigned",
-        "unMember": false,
         "unRegionalGroup": "",
+        "membership": {
+            "eea": false,
+            "eu": false,
+            "un": false
+        },
         "currencies": {
             "TWD": {
                 "name": "New Taiwan dollar",
@@ -39354,8 +40274,12 @@
         "cioc": "TAN",
         "independent": true,
         "status": "officially-assigned",
-        "unMember": true,
         "unRegionalGroup": "African Group",
+        "membership": {
+            "eea": false,
+            "eu": false,
+            "un": true
+        },
         "currencies": {
             "TZS": {
                 "name": "Tanzanian shilling",
@@ -39533,8 +40457,12 @@
         "cioc": "UGA",
         "independent": true,
         "status": "officially-assigned",
-        "unMember": true,
         "unRegionalGroup": "African Group",
+        "membership": {
+            "eea": false,
+            "eu": false,
+            "un": true
+        },
         "currencies": {
             "UGX": {
                 "name": "Ugandan shilling",
@@ -39705,8 +40633,12 @@
         "cioc": "UKR",
         "independent": true,
         "status": "officially-assigned",
-        "unMember": true,
         "unRegionalGroup": "Eastern European Group",
+        "membership": {
+            "eea": false,
+            "eu": false,
+            "un": true
+        },
         "currencies": {
             "UAH": {
                 "name": "Ukrainian hryvnia",
@@ -39876,8 +40808,12 @@
         "cioc": "",
         "independent": false,
         "status": "officially-assigned",
-        "unMember": false,
         "unRegionalGroup": "",
+        "membership": {
+            "eea": false,
+            "eu": false,
+            "un": false
+        },
         "currencies": {
             "USD": {
                 "name": "United States dollar",
@@ -40036,8 +40972,12 @@
         "cioc": "URU",
         "independent": true,
         "status": "officially-assigned",
-        "unMember": true,
         "unRegionalGroup": "Latin American and Caribbean Group",
+        "membership": {
+            "eea": false,
+            "eu": false,
+            "un": true
+        },
         "currencies": {
             "UYU": {
                 "name": "Uruguayan peso",
@@ -40203,8 +41143,12 @@
         "cioc": "USA",
         "independent": true,
         "status": "officially-assigned",
-        "unMember": true,
         "unRegionalGroup": "Western European and Others Group",
+        "membership": {
+            "eea": false,
+            "eu": false,
+            "un": true
+        },
         "currencies": {
             "USD": {
                 "name": "United States dollar",
@@ -40780,8 +41724,12 @@
         "cioc": "UZB",
         "independent": true,
         "status": "officially-assigned",
-        "unMember": true,
         "unRegionalGroup": "Asia and the Pacific Group",
+        "membership": {
+            "eea": false,
+            "eu": false,
+            "un": true
+        },
         "currencies": {
             "UZS": {
                 "name": "Uzbekistani so\u02bbm",
@@ -40956,8 +41904,12 @@
         "cioc": "",
         "independent": true,
         "status": "officially-assigned",
-        "unMember": false,
         "unRegionalGroup": "",
+        "membership": {
+            "eea": false,
+            "eu": false,
+            "un": false
+        },
         "currencies": {
             "EUR": {
                 "name": "Euro",
@@ -41126,8 +42078,12 @@
         "cioc": "VIN",
         "independent": true,
         "status": "officially-assigned",
-        "unMember": true,
         "unRegionalGroup": "Latin American and Caribbean Group",
+        "membership": {
+            "eea": false,
+            "eu": false,
+            "un": true
+        },
         "currencies": {
             "XCD": {
                 "name": "Eastern Caribbean dollar",
@@ -41288,8 +42244,12 @@
         "cioc": "VEN",
         "independent": true,
         "status": "officially-assigned",
-        "unMember": true,
         "unRegionalGroup": "Latin American and Caribbean Group",
+        "membership": {
+            "eea": false,
+            "eu": false,
+            "un": true
+        },
         "currencies": {
             "VES": {
                 "name": "Venezuelan bol\u00edvar soberano",
@@ -41457,8 +42417,12 @@
         "cioc": "IVB",
         "independent": false,
         "status": "officially-assigned",
-        "unMember": false,
         "unRegionalGroup": "",
+        "membership": {
+            "eea": false,
+            "eu": false,
+            "un": false
+        },
         "currencies": {
             "USD": {
                 "name": "United States dollar",
@@ -41620,8 +42584,12 @@
         "cioc": "ISV",
         "independent": false,
         "status": "officially-assigned",
-        "unMember": false,
         "unRegionalGroup": "",
+        "membership": {
+            "eea": false,
+            "eu": false,
+            "un": false
+        },
         "currencies": {
             "USD": {
                 "name": "United States dollar",
@@ -41783,8 +42751,12 @@
         "cioc": "VIE",
         "independent": true,
         "status": "officially-assigned",
-        "unMember": true,
         "unRegionalGroup": "Asia and the Pacific Group",
+        "membership": {
+            "eea": false,
+            "eu": false,
+            "un": true
+        },
         "currencies": {
             "VND": {
                 "name": "Vietnamese \u0111\u1ed3ng",
@@ -41960,8 +42932,12 @@
         "cioc": "VAN",
         "independent": true,
         "status": "officially-assigned",
-        "unMember": true,
         "unRegionalGroup": "Asia and the Pacific Group",
+        "membership": {
+            "eea": false,
+            "eu": false,
+            "un": true
+        },
         "currencies": {
             "VUV": {
                 "name": "Vanuatu vatu",
@@ -42127,8 +43103,12 @@
         "cioc": "",
         "independent": false,
         "status": "officially-assigned",
-        "unMember": false,
         "unRegionalGroup": "",
+        "membership": {
+            "eea": false,
+            "eu": false,
+            "un": false
+        },
         "currencies": {
             "XPF": {
                 "name": "CFP franc",
@@ -42295,8 +43275,12 @@
         "cioc": "SAM",
         "independent": true,
         "status": "officially-assigned",
-        "unMember": true,
         "unRegionalGroup": "Asia and the Pacific Group",
+        "membership": {
+            "eea": false,
+            "eu": false,
+            "un": true
+        },
         "currencies": {
             "WST": {
                 "name": "Samoan t\u0101l\u0101",
@@ -42460,8 +43444,12 @@
         "cioc": "YEM",
         "independent": true,
         "status": "officially-assigned",
-        "unMember": true,
         "unRegionalGroup": "Asia and the Pacific Group",
+        "membership": {
+            "eea": false,
+            "eu": false,
+            "un": true
+        },
         "currencies": {
             "YER": {
                 "name": "Yemeni rial",
@@ -42667,8 +43655,12 @@
         "cioc": "RSA",
         "independent": true,
         "status": "officially-assigned",
-        "unMember": true,
         "unRegionalGroup": "African Group",
+        "membership": {
+            "eea": false,
+            "eu": false,
+            "un": true
+        },
         "currencies": {
             "ZAR": {
                 "name": "South African rand",
@@ -42851,8 +43843,12 @@
         "cioc": "ZAM",
         "independent": true,
         "status": "officially-assigned",
-        "unMember": true,
         "unRegionalGroup": "African Group",
+        "membership": {
+            "eea": false,
+            "eu": false,
+            "un": true
+        },
         "currencies": {
             "ZMW": {
                 "name": "Zambian kwacha",
@@ -43079,8 +44075,12 @@
         "cioc": "ZIM",
         "independent": true,
         "status": "officially-assigned",
-        "unMember": true,
         "unRegionalGroup": "African Group",
+        "membership": {
+            "eea": false,
+            "eu": false,
+            "un": true
+        },
         "currencies": {
             "BWP": {
                 "name": "Botswana pula",
