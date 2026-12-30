@@ -6,6 +6,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 ### Added
+- add Abkhazia, Northern Cyprus and South Ossetia with user-assigned codes (#375)
+- document the inclusion criteria in the README (#375)
 - add `membership.eea` and `membership.eu` fields for European Economic Area and European Union members (#517)
 ### Changed
 - **BREAKING**: move `unMember` field to `membership.un`

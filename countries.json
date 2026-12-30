@@ -43672,6 +43672,529 @@
     },
     {
         "name": {
+            "common": "Abkhazia",
+            "official": "Republic of Abkhazia",
+            "native": {
+                "abk": {
+                    "official": "\u0410\u04a7\u0441\u043d\u044b \u0410\u04b3\u04d9\u044b\u043d\u04ad\u049b\u0430\u0440\u0440\u0430",
+                    "common": "\u0410\u04a7\u0441\u043d\u044b"
+                },
+                "rus": {
+                    "official": "\u0420\u0435\u0441\u043f\u0443\u0431\u043b\u0438\u043a\u0430 \u0410\u0431\u0445\u0430\u0437\u0438\u044f",
+                    "common": "\u0410\u0431\u0445\u0430\u0437\u0438\u044f"
+                }
+            }
+        },
+        "tld": [],
+        "cca2": "XA",
+        "ccn3": "901",
+        "cca3": "XAB",
+        "cioc": "",
+        "independent": null,
+        "status": "user-assigned",
+        "unRegionalGroup": "",
+        "membership": {
+            "eea": false,
+            "eu": false,
+            "un": false
+        },
+        "currencies": {
+            "RUB": {
+                "name": "Russian ruble",
+                "symbol": "\u20bd"
+            }
+        },
+        "idd": {
+            "root": "+7",
+            "suffixes": [
+                "840",
+                "940"
+            ]
+        },
+        "capital": [
+            "Sukhumi"
+        ],
+        "altSpellings": [
+            "XA",
+            "Apsny",
+            "\u0410\u04a7\u0441\u043d\u044b",
+            "\u0410\u0431\u0445\u0430\u0437\u0438\u044f"
+        ],
+        "region": "Asia",
+        "subregion": "Western Asia",
+        "languages": {
+            "abk": "Abkhaz",
+            "rus": "Russian"
+        },
+        "locales": [],
+        "translations": {
+            "ara": {
+                "official": "\u062c\u0645\u0647\u0648\u0631\u064a\u0629 \u0623\u0628\u062e\u0627\u0632\u064a\u0627",
+                "common": "\u0623\u0628\u062e\u0627\u0632\u064a\u0627"
+            },
+            "bre": {
+                "official": "Republik Abkhazia",
+                "common": "Abkhazia"
+            },
+            "ces": {
+                "official": "Republika Abch\u00e1zie",
+                "common": "Abch\u00e1zie"
+            },
+            "deu": {
+                "official": "Republik Abchasien",
+                "common": "Abchasien"
+            },
+            "est": {
+                "official": "Abhaasia Vabariik",
+                "common": "Abhaasia"
+            },
+            "fin": {
+                "official": "Abhasian tasavalta",
+                "common": "Abhasia"
+            },
+            "fra": {
+                "official": "R\u00e9publique d'Abkhazie",
+                "common": "Abkhazie"
+            },
+            "hrv": {
+                "official": "Republika Abhazija",
+                "common": "Abhazija"
+            },
+            "hun": {
+                "official": "Abh\u00e1ziai K\u00f6zt\u00e1rsas\u00e1g",
+                "common": "Abh\u00e1zia"
+            },
+            "ita": {
+                "official": "Repubblica di Abcasia",
+                "common": "Abcasia"
+            },
+            "jpn": {
+                "official": "\u30a2\u30d6\u30cf\u30b8\u30a2\u5171\u548c\u56fd",
+                "common": "\u30a2\u30d6\u30cf\u30b8\u30a2"
+            },
+            "kor": {
+                "official": "\uc555\ud558\uc9c0\uc57c \uacf5\ud654\uad6d",
+                "common": "\uc555\ud558\uc9c0\uc57c"
+            },
+            "nld": {
+                "official": "Republiek Abchazi\u00eb",
+                "common": "Abchazi\u00eb"
+            },
+            "per": {
+                "official": "\u062c\u0645\u0647\u0648\u0631\u06cc \u0622\u0628\u062e\u0627\u0632\u06cc\u0627",
+                "common": "\u0622\u0628\u062e\u0627\u0632\u06cc\u0627"
+            },
+            "pol": {
+                "official": "Republika Abchazji",
+                "common": "Abchazja"
+            },
+            "por": {
+                "official": "Rep\u00fablica da Abec\u00e1sia",
+                "common": "Abec\u00e1sia"
+            },
+            "rus": {
+                "official": "\u0420\u0435\u0441\u043f\u0443\u0431\u043b\u0438\u043a\u0430 \u0410\u0431\u0445\u0430\u0437\u0438\u044f",
+                "common": "\u0410\u0431\u0445\u0430\u0437\u0438\u044f"
+            },
+            "slk": {
+                "official": "Abch\u00e1zska republika",
+                "common": "Abch\u00e1zsko"
+            },
+            "spa": {
+                "official": "Rep\u00fablica de Abjasia",
+                "common": "Abjasia"
+            },
+            "srp": {
+                "official": "Republika Abhazija",
+                "common": "Abhazija"
+            },
+            "swe": {
+                "official": "Republiken Abchazien",
+                "common": "Abchazien"
+            },
+            "tur": {
+                "official": "Abhazya Cumhuriyeti",
+                "common": "Abhazya"
+            },
+            "urd": {
+                "official": "\u062c\u0645\u06c1\u0648\u0631\u06cc\u06c1 \u0627\u0628\u062e\u0627\u0632\u06cc\u06c1",
+                "common": "\u0627\u0628\u062e\u0627\u0632\u06cc\u06c1"
+            },
+            "zho": {
+                "official": "\u963f\u5e03\u54c8\u5179\u5171\u548c\u56fd",
+                "common": "\u963f\u5e03\u54c8\u5179"
+            }
+        },
+        "latlng": [
+            43.0,
+            41.02
+        ],
+        "landlocked": false,
+        "borders": [
+            "GEO",
+            "RUS"
+        ],
+        "area": 8660,
+        "flag": "",
+        "demonyms": {
+            "eng": {
+                "f": "Abkhazian",
+                "m": "Abkhazian"
+            },
+            "fra": {
+                "f": "Abkhaze",
+                "m": "Abkhaze"
+            }
+        }
+    },
+    {
+        "name": {
+            "common": "Northern Cyprus",
+            "official": "Turkish Republic of Northern Cyprus",
+            "native": {
+                "tur": {
+                    "official": "Kuzey K\u0131br\u0131s T\u00fcrk Cumhuriyeti",
+                    "common": "Kuzey K\u0131br\u0131s"
+                }
+            }
+        },
+        "tld": [
+            ".nc.tr"
+        ],
+        "cca2": "XC",
+        "ccn3": "902",
+        "cca3": "XNC",
+        "cioc": "",
+        "independent": null,
+        "status": "user-assigned",
+        "unRegionalGroup": "",
+        "membership": {
+            "eea": false,
+            "eu": false,
+            "un": false
+        },
+        "currencies": {
+            "TRY": {
+                "name": "Turkish lira",
+                "symbol": "\u20ba"
+            }
+        },
+        "idd": {
+            "root": "+9",
+            "suffixes": [
+                "0392"
+            ]
+        },
+        "capital": [
+            "Nicosia"
+        ],
+        "altSpellings": [
+            "XC",
+            "TRNC",
+            "Kuzey K\u0131br\u0131s",
+            "Kuzey K\u0131br\u0131s T\u00fcrk Cumhuriyeti"
+        ],
+        "region": "Europe",
+        "subregion": "Southern Europe",
+        "languages": {
+            "tur": "Turkish"
+        },
+        "locales": ["tr-CY"],
+        "translations": {
+            "ara": {
+                "official": "\u062c\u0645\u0647\u0648\u0631\u064a\u0629 \u0634\u0645\u0627\u0644 \u0642\u0628\u0631\u0635 \u0627\u0644\u062a\u0631\u0643\u064a\u0629",
+                "common": "\u0634\u0645\u0627\u0644 \u0642\u0628\u0631\u0635"
+            },
+            "bre": {
+                "official": "Republik Turk Kiprenez an Norzh",
+                "common": "Kiprenez an Norzh"
+            },
+            "ces": {
+                "official": "Tureck\u00e1 republika Severn\u00ed Kypr",
+                "common": "Severn\u00ed Kypr"
+            },
+            "deu": {
+                "official": "T\u00fcrkische Republik Nordzypern",
+                "common": "Nordzypern"
+            },
+            "est": {
+                "official": "P\u00f5hja-K\u00fcprose T\u00fcrgi Vabariik",
+                "common": "P\u00f5hja-K\u00fcpros"
+            },
+            "fin": {
+                "official": "Pohjois-Kyproksen turkkilainen tasavalta",
+                "common": "Pohjois-Kypros"
+            },
+            "fra": {
+                "official": "R\u00e9publique turque de Chypre du Nord",
+                "common": "Chypre du Nord"
+            },
+            "hrv": {
+                "official": "Turska Republika Sjeverni Cipar",
+                "common": "Sjeverni Cipar"
+            },
+            "hun": {
+                "official": "\u00c9szak-ciprusi T\u00f6r\u00f6k K\u00f6zt\u00e1rsas\u00e1g",
+                "common": "\u00c9szak-Ciprus"
+            },
+            "ita": {
+                "official": "Repubblica Turca di Cipro del Nord",
+                "common": "Cipro del Nord"
+            },
+            "jpn": {
+                "official": "\u5317\u30ad\u30d7\u30ed\u30b9\u30fb\u30c8\u30eb\u30b3\u5171\u548c\u56fd",
+                "common": "\u5317\u30ad\u30d7\u30ed\u30b9"
+            },
+            "kor": {
+                "official": "\ubd81\ud0a4\ud504\ub85c\uc2a4 \ud130\ud0a4 \uacf5\ud654\uad6d",
+                "common": "\ubd81\ud0a4\ud504\ub85c\uc2a4"
+            },
+            "nld": {
+                "official": "Turkse Republiek Noord-Cyprus",
+                "common": "Noord-Cyprus"
+            },
+            "per": {
+                "official": "\u062c\u0645\u0647\u0648\u0631\u06cc \u062a\u0631\u06a9 \u0642\u0628\u0631\u0633 \u0634\u0645\u0627\u0644\u06cc",
+                "common": "\u0642\u0628\u0631\u0633 \u0634\u0645\u0627\u0644\u06cc"
+            },
+            "pol": {
+                "official": "Turecka Republika Cypru P\u00f3\u0142nocnego",
+                "common": "Cypr P\u00f3\u0142nocny"
+            },
+            "por": {
+                "official": "Rep\u00fablica Turca do Chipre do Norte",
+                "common": "Chipre do Norte"
+            },
+            "rus": {
+                "official": "\u0422\u0443\u0440\u0435\u0446\u043a\u0430\u044f \u0420\u0435\u0441\u043f\u0443\u0431\u043b\u0438\u043a\u0430 \u0421\u0435\u0432\u0435\u0440\u043d\u043e\u0433\u043e \u041a\u0438\u043f\u0440\u0430",
+                "common": "\u0421\u0435\u0432\u0435\u0440\u043d\u044b\u0439 \u041a\u0438\u043f\u0440"
+            },
+            "slk": {
+                "official": "Tureck\u00e1 republika Severn\u00e9ho Cypru",
+                "common": "Severn\u00fd Cyprus"
+            },
+            "spa": {
+                "official": "Rep\u00fablica Turca del Norte de Chipre",
+                "common": "Chipre del Norte"
+            },
+            "srp": {
+                "official": "Turska Republika Severni Kipar",
+                "common": "Severni Kipar"
+            },
+            "swe": {
+                "official": "Republiken Nordcypern",
+                "common": "Nordcypern"
+            },
+            "tur": {
+                "official": "Kuzey K\u0131br\u0131s T\u00fcrk Cumhuriyeti",
+                "common": "Kuzey K\u0131br\u0131s"
+            },
+            "urd": {
+                "official": "\u062a\u0631\u06a9 \u062c\u0645\u06c1\u0648\u0631\u06cc\u06c1 \u0634\u0645\u0627\u0644\u06cc \u0642\u0628\u0631\u0635",
+                "common": "\u0634\u0645\u0627\u0644\u06cc \u0642\u0628\u0631\u0635"
+            },
+            "zho": {
+                "official": "\u5317\u585e\u6d66\u8def\u65af\u571f\u8033\u5176\u5171\u548c\u56fd",
+                "common": "\u5317\u585e\u6d66\u8def\u65af"
+            }
+        },
+        "latlng": [
+            35.25,
+            33.5
+        ],
+        "landlocked": false,
+        "borders": [],
+        "area": 3355,
+        "flag": "",
+        "demonyms": {
+            "eng": {
+                "f": "Northern Cypriot",
+                "m": "Northern Cypriot"
+            },
+            "fra": {
+                "f": "Chypriote du Nord",
+                "m": "Chypriote du Nord"
+            }
+        }
+    },
+    {
+        "name": {
+            "common": "South Ossetia",
+            "official": "Republic of South Ossetia",
+            "native": {
+                "oss": {
+                    "official": "\u0420\u0435\u0441\u043f\u0443\u0431\u043b\u0438\u043a\u00e6 \u0425\u0443\u0441\u0441\u0430\u0440 \u0418\u0440\u044b\u0441\u0442\u043e\u043d",
+                    "common": "\u0425\u0443\u0441\u0441\u0430\u0440 \u0418\u0440\u044b\u0441\u0442\u043e\u043d"
+                },
+                "rus": {
+                    "official": "\u0420\u0435\u0441\u043f\u0443\u0431\u043b\u0438\u043a\u0430 \u042e\u0436\u043d\u0430\u044f \u041e\u0441\u0435\u0442\u0438\u044f",
+                    "common": "\u042e\u0436\u043d\u0430\u044f \u041e\u0441\u0435\u0442\u0438\u044f"
+                }
+            }
+        },
+        "tld": [],
+        "cca2": "XO",
+        "ccn3": "903",
+        "cca3": "XSO",
+        "cioc": "",
+        "independent": null,
+        "status": "user-assigned",
+        "unRegionalGroup": "",
+        "membership": {
+            "eea": false,
+            "eu": false,
+            "un": false
+        },
+        "currencies": {
+            "RUB": {
+                "name": "Russian ruble",
+                "symbol": "\u20bd"
+            }
+        },
+        "idd": {
+            "root": "+9",
+            "suffixes": [
+                "9534"
+            ]
+        },
+        "capital": [
+            "Tskhinvali"
+        ],
+        "altSpellings": [
+            "XO",
+            "Khussar Iryston",
+            "\u0425\u0443\u0441\u0441\u0430\u0440 \u0418\u0440\u044b\u0441\u0442\u043e\u043d",
+            "\u042e\u0436\u043d\u0430\u044f \u041e\u0441\u0435\u0442\u0438\u044f"
+        ],
+        "region": "Asia",
+        "subregion": "Western Asia",
+        "languages": {
+            "oss": "Ossetian",
+            "rus": "Russian"
+        },
+        "locales": [],
+        "translations": {
+            "ara": {
+                "official": "\u062c\u0645\u0647\u0648\u0631\u064a\u0629 \u0623\u0648\u0633\u064a\u062a\u064a\u0627 \u0627\u0644\u062c\u0646\u0648\u0628\u064a\u0629",
+                "common": "\u0623\u0648\u0633\u064a\u062a\u064a\u0627 \u0627\u0644\u062c\u0646\u0648\u0628\u064a\u0629"
+            },
+            "bre": {
+                "official": "Republik Ossetia ar Su",
+                "common": "Ossetia ar Su"
+            },
+            "ces": {
+                "official": "Republika Ji\u017en\u00ed Osetie",
+                "common": "Ji\u017en\u00ed Osetie"
+            },
+            "deu": {
+                "official": "Republik S\u00fcdossetien",
+                "common": "S\u00fcdossetien"
+            },
+            "est": {
+                "official": "L\u00f5una-Osseetia Vabariik",
+                "common": "L\u00f5una-Osseetia"
+            },
+            "fin": {
+                "official": "Etel\u00e4-Ossetian tasavalta",
+                "common": "Etel\u00e4-Ossetia"
+            },
+            "fra": {
+                "official": "R\u00e9publique d'Oss\u00e9tie du Sud",
+                "common": "Oss\u00e9tie du Sud"
+            },
+            "hrv": {
+                "official": "Republika Ju\u017ena Osetija",
+                "common": "Ju\u017ena Osetija"
+            },
+            "hun": {
+                "official": "D\u00e9l-Osz\u00e9tiai K\u00f6zt\u00e1rsas\u00e1g",
+                "common": "D\u00e9l-Osz\u00e9tia"
+            },
+            "ita": {
+                "official": "Repubblica dell'Ossezia del Sud",
+                "common": "Ossezia del Sud"
+            },
+            "jpn": {
+                "official": "\u5357\u30aa\u30bb\u30c1\u30a2\u5171\u548c\u56fd",
+                "common": "\u5357\u30aa\u30bb\u30c1\u30a2"
+            },
+            "kor": {
+                "official": "\ub0a8\uc624\uc138\ud2f0\uc57c \uacf5\ud654\uad6d",
+                "common": "\ub0a8\uc624\uc138\ud2f0\uc57c"
+            },
+            "nld": {
+                "official": "Republiek Zuid-Osseti\u00eb",
+                "common": "Zuid-Osseti\u00eb"
+            },
+            "per": {
+                "official": "\u062c\u0645\u0647\u0648\u0631\u06cc \u0627\u0648\u0633\u062a\u06cc\u0627\u06cc \u062c\u0646\u0648\u0628\u06cc",
+                "common": "\u0627\u0648\u0633\u062a\u06cc\u0627\u06cc \u062c\u0646\u0648\u0628\u06cc"
+            },
+            "pol": {
+                "official": "Republika Osetii Po\u0142udniowej",
+                "common": "Osetia Po\u0142udniowa"
+            },
+            "por": {
+                "official": "Rep\u00fablica da Oss\u00e9tia do Sul",
+                "common": "Oss\u00e9tia do Sul"
+            },
+            "rus": {
+                "official": "\u0420\u0435\u0441\u043f\u0443\u0431\u043b\u0438\u043a\u0430 \u042e\u0436\u043d\u0430\u044f \u041e\u0441\u0435\u0442\u0438\u044f",
+                "common": "\u042e\u0436\u043d\u0430\u044f \u041e\u0441\u0435\u0442\u0438\u044f"
+            },
+            "slk": {
+                "official": "Republika Ju\u017en\u00e9 Osetsko",
+                "common": "Ju\u017en\u00e9 Osetsko"
+            },
+            "spa": {
+                "official": "Rep\u00fablica de Osetia del Sur",
+                "common": "Osetia del Sur"
+            },
+            "srp": {
+                "official": "Republika Ju\u017ena Osetija",
+                "common": "Ju\u017ena Osetija"
+            },
+            "swe": {
+                "official": "Republiken Sydossetien",
+                "common": "Sydossetien"
+            },
+            "tur": {
+                "official": "G\u00fcney Osetya Cumhuriyeti",
+                "common": "G\u00fcney Osetya"
+            },
+            "urd": {
+                "official": "\u062c\u0645\u06c1\u0648\u0631\u06cc\u06c1 \u062c\u0646\u0648\u0628\u06cc \u0627\u0648\u0633\u06cc\u062a\u06cc\u0627",
+                "common": "\u062c\u0646\u0648\u0628\u06cc \u0627\u0648\u0633\u06cc\u062a\u06cc\u0627"
+            },
+            "zho": {
+                "official": "\u5357\u5965\u585e\u68af\u5171\u548c\u56fd",
+                "common": "\u5357\u5965\u585e\u68af"
+            }
+        },
+        "latlng": [
+            42.33,
+            43.97
+        ],
+        "landlocked": true,
+        "borders": [
+            "GEO",
+            "RUS"
+        ],
+        "area": 3900,
+        "flag": "",
+        "demonyms": {
+            "eng": {
+                "f": "South Ossetian",
+                "m": "South Ossetian"
+            },
+            "fra": {
+                "f": "Oss\u00e8te du Sud",
+                "m": "Oss\u00e8te du Sud"
+            }
+        }
+    },
+    {
+        "name": {
             "common": "Yemen",
             "official": "Republic of Yemen",
             "native": {
