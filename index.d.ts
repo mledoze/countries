@@ -46,6 +46,7 @@ export interface Country {
   region: string
   subregion: string
   languages: { [languageCode: string]: string }
+  locales: string[]
   translations: { [languageCode: string]: OfficialAndCommon }
   latlng: [number, number]
   demonyms: { [languageCode: string]: Demonyms }

@@ -53,6 +53,7 @@
             "nld": "Dutch",
             "pap": "Papiamento"
         },
+        "locales": ["nl-AW"],
         "translations": {
             "ara": {
                 "official": "\u0623\u0631\u0648\u0628\u0627",
@@ -230,6 +231,7 @@
             "pus": "Pashto",
             "tuk": "Turkmen"
         },
+        "locales": ["fa-AF", "ps-AF"],
         "translations": {
             "ara": {
                 "official": "\u062c\u0645\u0647\u0648\u0631\u064a\u0629 \u0623\u0641\u0641\u0627\u0646\u0633\u062a\u0627\u0646 \u0627\u0644\u0625\u0633\u0644\u0627\u0645\u064a\u0629",
@@ -405,6 +407,7 @@
         "languages": {
             "por": "Portuguese"
         },
+        "locales": ["pt-AO"],
         "translations": {
             "ara": {
                 "official": "\u0623\u0646\u063a\u0648\u0644\u0627",
@@ -577,6 +580,7 @@
         "languages": {
             "eng": "English"
         },
+        "locales": ["en-AI"],
         "translations": {
             "ara": {
                 "official": "\u0623\u0646\u063a\u0648\u064a\u0644\u0627",
@@ -746,6 +750,7 @@
         "languages": {
             "swe": "Swedish"
         },
+        "locales": ["sv-AX"],
         "translations": {
             "ara": {
                 "official": "\u062c\u0632\u0631 \u0623\u0648\u0644\u0627\u0646\u062f",
@@ -915,6 +920,7 @@
         "languages": {
             "sqi": "Albanian"
         },
+        "locales": ["sq-AL"],
         "translations": {
             "ara": {
                 "official": "\u062c\u0645\u0647\u0648\u0631\u064a\u0629 \u0623\u0644\u0628\u0627\u0646\u064a\u0627",
@@ -1088,6 +1094,7 @@
         "languages": {
             "cat": "Catalan"
         },
+        "locales": ["ca-AD"],
         "translations": {
             "ara": {
                 "official": "\u0625\u0645\u0627\u0631\u0629 \u0623\u0646\u062f\u0648\u0631\u0627",
@@ -1260,6 +1267,7 @@
         "languages": {
             "ara": "Arabic"
         },
+        "locales": ["ar-AE"],
         "translations": {
             "ara": {
                 "official": "\u0627\u0644\u0625\u0645\u0627\u0631\u0627\u062a \u0627\u0644\u0639\u0631\u0628\u064a\u0629 \u0627\u0644\u0645\u062a\u062d\u062f\u0629",
@@ -1436,6 +1444,7 @@
             "grn": "Guaran\u00ed",
             "spa": "Spanish"
         },
+        "locales": ["es-AR"],
         "translations": {
             "ara": {
                 "official": "\u062c\u0645\u0647\u0648\u0631\u064a\u0629 \u0627\u0644\u0623\u0631\u062c\u0646\u062a\u064a\u0646",
@@ -1611,6 +1620,7 @@
         "languages": {
             "hye": "Armenian"
         },
+        "locales": ["hy-AM"],
         "translations": {
             "ara": {
                 "official": "\u062c\u0645\u0647\u0648\u0631\u064a\u0629 \u0623\u0631\u0645\u064a\u0646\u064a\u0627",
@@ -1790,6 +1800,7 @@
             "eng": "English",
             "smo": "Samoan"
         },
+        "locales": ["en-AS"],
         "translations": {
             "ara": {
                 "official": "\u0633\u0627\u0645\u0648\u0627 \u0627\u0644\u0623\u0645\u0631\u064a\u0643\u064a\u0629",
@@ -1940,6 +1951,7 @@
         "region": "Antarctic",
         "subregion": "",
         "languages": {},
+        "locales": [],
         "translations": {
             "ara": {
                 "official": "\u0623\u0646\u062a\u0627\u0631\u062a\u064a\u0643\u0627",
@@ -2107,6 +2119,7 @@
         "languages": {
             "fra": "French"
         },
+        "locales": ["fr-TF"],
         "translations": {
             "ara": {
                 "official": "\u0645\u0642\u0627\u0637\u0639\u0627\u062a \u0648\u0623\u0642\u0627\u0644\u064a\u0645 \u0645\u0627 \u0648\u0631\u0627\u0621 \u0627\u0644\u0628\u062d\u0627\u0631 \u0627\u0644\u0641\u0631\u0646\u0633\u064a\u0629",
@@ -2273,6 +2286,7 @@
         "languages": {
             "eng": "English"
         },
+        "locales": ["en-AG"],
         "translations": {
             "ara": {
                 "official": "\u0623\u0646\u062a\u064a\u063a\u0648\u0627 \u0648\u0628\u0627\u0631\u0628\u0648\u062f\u0627",
@@ -2439,6 +2453,7 @@
         "languages": {
             "eng": "English"
         },
+        "locales": ["en-AU"],
         "translations": {
             "ara": {
                 "official": "\u0643\u0648\u0645\u0648\u0646\u0648\u0644\u062b \u0623\u0633\u062a\u0631\u0627\u0644\u064a\u0627",
@@ -2607,6 +2622,7 @@
         "languages": {
             "bar": "Austro-Bavarian German"
         },
+        "locales": ["de-AT"],
         "translations": {
             "ara": {
                 "official": "\u062c\u0645\u0647\u0648\u0631\u064a\u0629 \u0627\u0644\u0646\u0645\u0633\u0627",
@@ -2789,6 +2805,7 @@
             "aze": "Azerbaijani",
             "rus": "Russian"
         },
+        "locales": ["az-AZ"],
         "translations": {
             "ara": {
                 "official": "\u062c\u0645\u0647\u0648\u0631\u064a\u0629 \u0623\u0630\u0631\u0628\u064a\u062c\u0627\u0646",
@@ -2969,6 +2986,7 @@
             "fra": "French",
             "run": "Kirundi"
         },
+        "locales": ["en-BI", "fr-BI", "rn-BI"],
         "translations": {
             "ara": {
                 "official": "\u062c\u0645\u0647\u0648\u0631\u064a\u0629 \u0628\u0648\u0631\u0648\u0646\u062f\u064a",
@@ -3157,6 +3175,7 @@
             "fra": "French",
             "nld": "Dutch"
         },
+        "locales": ["de-BE", "fr-BE", "nl-BE"],
         "translations": {
             "ara": {
                 "official": "\u0645\u0645\u0644\u0643\u0629 \u0628\u0644\u062c\u064a\u0643\u0627",
@@ -3330,6 +3349,7 @@
         "languages": {
             "fra": "French"
         },
+        "locales": ["fr-BJ"],
         "translations": {
             "ara": {
                 "official": "\u062c\u0645\u0647\u0648\u0631\u064a\u0629 \u0628\u0646\u064a\u0646",
@@ -3501,6 +3521,7 @@
         "languages": {
             "fra": "French"
         },
+        "locales": ["fr-BF"],
         "translations": {
             "ara": {
                 "official": "\u0628\u0648\u0631\u0643\u064a\u0646\u0627 \u0641\u0627\u0633\u0648",
@@ -3676,6 +3697,7 @@
         "languages": {
             "ben": "Bengali"
         },
+        "locales": ["bn-BD"],
         "translations": {
             "ara": {
                 "official": "\u062c\u0645\u0647\u0648\u0631\u064a\u0629 \u0628\u0646\u063a\u0644\u0627\u062f\u064a\u0634 \u0627\u0644\u0634\u0639\u0628\u064a\u0629",
@@ -3847,6 +3869,7 @@
         "languages": {
             "bul": "Bulgarian"
         },
+        "locales": ["bg-BG"],
         "translations": {
             "ara": {
                 "official": "\u062c\u0645\u0647\u0648\u0631\u064a\u0629 \u0628\u0644\u063a\u0627\u0631\u064a\u0627",
@@ -4022,6 +4045,7 @@
         "languages": {
             "ara": "Arabic"
         },
+        "locales": ["ar-BH"],
         "translations": {
             "ara": {
                 "official": "\u0645\u0645\u0644\u0643\u0629 \u0627\u0644\u0628\u062d\u0631\u064a\u0646",
@@ -4193,6 +4217,7 @@
         "languages": {
             "eng": "English"
         },
+        "locales": ["en-BS"],
         "translations": {
             "ara": {
                 "official": "\u0643\u0648\u0645\u0646\u0648\u0644\u062b \u062c\u0632\u0631 \u0627\u0644\u0628\u0647\u0627\u0645\u0627",
@@ -4371,6 +4396,7 @@
             "hrv": "Croatian",
             "srp": "Serbian"
         },
+        "locales": ["bs-BA", "hr-BA", "sr-Cyrl-BA"],
         "translations": {
             "ara": {
                 "official": "\u0627\u0644\u0628\u0648\u0633\u0646\u0629 \u0648\u0627\u0644\u0647\u0631\u0633\u0643",
@@ -4544,6 +4570,7 @@
         "languages": {
             "fra": "French"
         },
+        "locales": ["fr-BL"],
         "translations": {
             "ara": {
                 "official": "\u0627\u0644\u062a\u062c\u0645\u0639 \u0627\u0644\u0625\u0642\u0644\u064a\u0645\u064a \u0644\u0633\u0627\u0646\u062a \u0628\u0627\u0631\u062a\u064a\u0644\u064a\u0645\u064a",
@@ -4643,8 +4670,8 @@
             }
         },
         "latlng": [
-            18.5,
-            -63.41666666
+            17.9,
+            -62.85
         ],
         "landlocked": false,
         "borders": [],
@@ -4717,6 +4744,7 @@
         "languages": {
             "eng": "English"
         },
+        "locales": ["en-SH"],
         "translations": {
             "ara": {
                 "official": "\u0633\u0627\u0646\u062a \u0647\u064a\u0644\u064a\u0646\u0627 \u0648\u0623\u0633\u064a\u0646\u0634\u064a\u0646 \u0648\u062a\u0631\u064a\u0633\u062a\u0627\u0646 \u062f\u0627 \u0643\u0648\u0646\u0627",
@@ -4892,6 +4920,7 @@
             "bel": "Belarusian",
             "rus": "Russian"
         },
+        "locales": ["be-BY", "ru-BY"],
         "translations": {
             "ara": {
                 "official": "\u062c\u0645\u0647\u0648\u0631\u064a\u0629 \u0628\u064a\u0644\u0627\u0631\u0648\u0633\u064a\u0627",
@@ -5074,6 +5103,7 @@
             "eng": "English",
             "spa": "Spanish"
         },
+        "locales": ["en-BZ"],
         "translations": {
             "ara": {
                 "official": "\u0628\u0644\u064a\u0632",
@@ -5246,6 +5276,7 @@
         "languages": {
             "eng": "English"
         },
+        "locales": ["en-BM"],
         "translations": {
             "ara": {
                 "official": "\u0628\u0631\u0645\u0648\u062f\u0627",
@@ -5435,6 +5466,7 @@
             "que": "Quechua",
             "spa": "Spanish"
         },
+        "locales": ["ay-BO", "es-BO", "qu-BO"],
         "translations": {
             "ara": {
                 "official": "\u062f\u0648\u0644\u0629 \u0628\u0648\u0644\u064a\u0641\u064a\u0627 \u0627\u0644\u0645\u062a\u0639\u062f\u062f\u0629 \u0627\u0644\u0642\u0648\u0645\u064a\u0627\u062a",
@@ -5621,6 +5653,7 @@
             "nld": "Dutch",
             "pap": "Papiamento"
         },
+        "locales": ["nl-BQ"],
         "translations": {
             "ara": {
                 "official": "\u0628\u0648\u0646\u064a\u0631 \u0648\u0633\u064a\u0646\u062a \u0623\u0648\u0633\u062a\u0627\u062a\u064a\u0648\u0633 \u0648\u0633\u0627\u0628\u0627",
@@ -5790,6 +5823,7 @@
         "languages": {
             "por": "Portuguese"
         },
+        "locales": ["pt-BR"],
         "translations": {
             "ara": {
                 "official": "\u062c\u0645\u0647\u0648\u0631\u064a\u0629 \u0627\u0644\u0628\u0631\u0627\u0632\u064a\u0644 \u0627\u0644\u0627\u062a\u062d\u0627\u062f\u064a\u0629",
@@ -5967,6 +6001,7 @@
         "languages": {
             "eng": "English"
         },
+        "locales": ["en-BB"],
         "translations": {
             "ara": {
                 "official": "\u0628\u0627\u0631\u0628\u0627\u062f\u0648\u0633",
@@ -6140,6 +6175,7 @@
         "languages": {
             "msa": "Malay"
         },
+        "locales": ["ms-BN"],
         "translations": {
             "ara": {
                 "official": "\u0628\u0631\u0648\u0646\u0627\u064a \u062f\u0627\u0631 \u0627\u0644\u0633\u0644\u0627\u0645",
@@ -6313,6 +6349,7 @@
         "languages": {
             "dzo": "Dzongkha"
         },
+        "locales": ["dz-BT"],
         "translations": {
             "ara": {
                 "official": "\u0645\u0645\u0644\u0643\u0629 \u0628\u0648\u062a\u0627\u0646",
@@ -6477,6 +6514,7 @@
         "languages": {
             "nor": "Norwegian"
         },
+        "locales": ["no-BV"],
         "translations": {
             "ara": {
                 "official": "\u062c\u0632\u0631 \u0628\u0648\u0641\u064a\u0647",
@@ -6650,6 +6688,7 @@
             "eng": "English",
             "tsn": "Tswana"
         },
+        "locales": ["en-BW"],
         "translations": {
             "ara": {
                 "official": "\u062c\u0645\u0647\u0648\u0631\u064a\u0629 \u0628\u0648\u062a\u0633\u0648\u0627\u0646\u0627",
@@ -6828,6 +6867,7 @@
             "fra": "French",
             "sag": "Sango"
         },
+        "locales": ["fr-CF", "sg-CF"],
         "translations": {
             "ara": {
                 "official": "\u062c\u0645\u0647\u0648\u0631\u064a\u0629 \u0623\u0641\u0631\u064a\u0642\u064a\u0627 \u0627\u0644\u0648\u0633\u0637\u0649",
@@ -7068,6 +7108,7 @@
             "eng": "English",
             "fra": "French"
         },
+        "locales": ["en-CA", "fr-CA"],
         "translations": {
             "ara": {
                 "official": "\u0643\u0646\u062f\u0627",
@@ -7238,6 +7279,7 @@
         "languages": {
             "eng": "English"
         },
+        "locales": ["en-CC"],
         "translations": {
             "ara": {
                 "official": "\u0625\u0642\u0644\u064a\u0645 \u062c\u0632\u0631 \u0643\u0648\u0643\u0648\u0633",
@@ -7337,7 +7379,7 @@
             }
         },
         "latlng": [
-            -12.5,
+            -12.16666666,
             96.83333333
         ],
         "landlocked": false,
@@ -7424,6 +7466,7 @@
             "ita": "Italian",
             "roh": "Romansh"
         },
+        "locales": ["de-CH", "fr-CH", "it-CH", "rm-CH"],
         "translations": {
             "ara": {
                 "official": "\u0627\u0644\u0627\u062a\u062d\u0627\u062f \u0627\u0644\u0633\u0648\u064a\u0633\u0631\u064a",
@@ -7598,6 +7641,7 @@
         "languages": {
             "spa": "Spanish"
         },
+        "locales": ["es-CL"],
         "translations": {
             "ara": {
                 "official": "\u062c\u0645\u0647\u0648\u0631\u064a\u0629 \u062a\u0634\u064a\u0644\u064a",
@@ -7778,6 +7822,7 @@
         "languages": {
             "zho": "Chinese"
         },
+        "locales": ["zh-CN"],
         "translations": {
             "ara": {
                 "official": "\u062c\u0645\u0647\u0648\u0631\u064a\u0629 \u0627\u0644\u0635\u064a\u0646 \u0627\u0644\u0634\u0639\u0628\u064a\u0629",
@@ -7966,6 +8011,7 @@
         "languages": {
             "fra": "French"
         },
+        "locales": ["fr-CI"],
         "translations": {
             "ara": {
                 "official": "\u062c\u0645\u0647\u0648\u0631\u064a\u0629 \u0633\u0627\u062d\u0644 \u0627\u0644\u0639\u0627\u062c",
@@ -8145,6 +8191,7 @@
             "eng": "English",
             "fra": "French"
         },
+        "locales": ["en-CM", "fr-CM"],
         "translations": {
             "ara": {
                 "official": "\u062c\u0645\u0647\u0648\u0631\u064a\u0629 \u0627\u0644\u0643\u0627\u0645\u064a\u0631\u0648\u0646",
@@ -8343,6 +8390,7 @@
             "lua": "Tshiluba",
             "swa": "Swahili"
         },
+        "locales": ["fr-CD"],
         "translations": {
             "ara": {
                 "official": "\u062c\u0645\u0647\u0648\u0631\u064a\u0629 \u0627\u0644\u0643\u0648\u0646\u063a\u0648 \u0627\u0644\u062f\u064a\u0645\u0642\u0631\u0627\u0637\u064a\u0629",
@@ -8531,6 +8579,7 @@
             "kon": "Kikongo",
             "lin": "Lingala"
         },
+        "locales": ["fr-CG"],
         "translations": {
             "ara": {
                 "official": "\u062c\u0645\u0647\u0648\u0631\u064a\u0629 \u0627\u0644\u0643\u0648\u0646\u063a\u0648",
@@ -8713,6 +8762,7 @@
             "eng": "English",
             "rar": "Cook Islands M\u0101ori"
         },
+        "locales": ["en-CK", "rar-CK"],
         "translations": {
             "ara": {
                 "official": "\u062c\u0632\u0631 \u0643\u0648\u0643",
@@ -8881,6 +8931,7 @@
         "languages": {
             "spa": "Spanish"
         },
+        "locales": ["es-CO"],
         "translations": {
             "ara": {
                 "official": "\u062c\u0645\u0647\u0648\u0631\u064a\u0629 \u0643\u0648\u0644\u0648\u0645\u0628\u064a\u0627",
@@ -9067,6 +9118,7 @@
             "fra": "French",
             "zdj": "Comorian"
         },
+        "locales": ["ar-KM", "fr-KM"],
         "translations": {
             "ara": {
                 "official": "\u0627\u0644\u0625\u062a\u062d\u0627\u062f \u0627\u0644\u0642\u0645\u0631\u064a",
@@ -9235,6 +9287,7 @@
         "languages": {
             "por": "Portuguese"
         },
+        "locales": ["pt-CV"],
         "translations": {
             "ara": {
                 "official": "\u062c\u0645\u0647\u0648\u0631\u064a\u0629 \u0643\u0627\u0628\u0648 \u0641\u064a\u0631\u062f\u064a",
@@ -9403,6 +9456,7 @@
         "languages": {
             "spa": "Spanish"
         },
+        "locales": ["es-CR"],
         "translations": {
             "ara": {
                 "official": "\u062c\u0645\u0647\u0648\u0631\u064a\u0629 \u0643\u0648\u0633\u062a\u0627\u0631\u064a\u0643\u0627",
@@ -9574,6 +9628,7 @@
         "languages": {
             "spa": "Spanish"
         },
+        "locales": ["es-CU"],
         "translations": {
             "ara": {
                 "official": "\u062c\u0645\u0647\u0648\u0631\u064a\u0629 \u0643\u0648\u0628\u0627",
@@ -9755,6 +9810,7 @@
             "nld": "Dutch",
             "pap": "Papiamento"
         },
+        "locales": ["nl-CW", "pap-CW"],
         "translations": {
             "ara": {
                 "official": "\u062f\u0648\u0644\u0629 \u0643\u0648\u0631\u0627\u0633\u0627\u0648",
@@ -9922,6 +9978,7 @@
         "languages": {
             "eng": "English"
         },
+        "locales": ["en-CX"],
         "translations": {
             "ara": {
                 "official": "\u062c\u0632\u064a\u0631\u0629 \u0643\u0631\u064a\u0633\u0645\u0627\u0633",
@@ -10088,6 +10145,7 @@
         "languages": {
             "eng": "English"
         },
+        "locales": ["en-KY"],
         "translations": {
             "ara": {
                 "official": "\u062c\u0632\u0631 \u0643\u0627\u064a\u0645\u0627\u0646",
@@ -10264,6 +10322,7 @@
             "ell": "Greek",
             "tur": "Turkish"
         },
+        "locales": ["el-CY", "tr-CY"],
         "translations": {
             "ara": {
                 "official": "\u062c\u0645\u0647\u0648\u0631\u064a\u0629 \u0642\u0628\u0631\u0635",
@@ -10437,6 +10496,7 @@
             "ces": "Czech",
             "slk": "Slovak"
         },
+        "locales": ["cs-CZ"],
         "translations": {
             "ara": {
                 "official": "\u062c\u0645\u0647\u0648\u0631\u064a\u0629 \u0627\u0644\u062a\u0634\u064a\u0643",
@@ -10610,6 +10670,7 @@
         "languages": {
             "deu": "German"
         },
+        "locales": ["de-DE"],
         "translations": {
             "ara": {
                 "official": "\u062c\u0645\u0647\u0648\u0631\u064a\u0629 \u0623\u0644\u0645\u0627\u0646\u064a\u0627 \u0627\u0644\u0627\u062a\u062d\u0627\u062f\u064a\u0629",
@@ -10797,6 +10858,7 @@
             "ara": "Arabic",
             "fra": "French"
         },
+        "locales": ["ar-DJ", "fr-DJ"],
         "translations": {
             "ara": {
                 "official": "\u062c\u0645\u0647\u0648\u0631\u064a\u0629 \u062c\u064a\u0628\u0648\u062a\u064a",
@@ -10970,6 +11032,7 @@
         "languages": {
             "eng": "English"
         },
+        "locales": ["en-DM"],
         "translations": {
             "ara": {
                 "official": "\u0643\u0648\u0645\u0648\u0646\u0648\u0644\u062b \u062f\u0648\u0645\u064a\u0646\u064a\u0643\u0627",
@@ -11139,6 +11202,7 @@
         "languages": {
             "dan": "Danish"
         },
+        "locales": ["da-DK"],
         "translations": {
             "ara": {
                 "official": "\u0645\u0645\u0644\u0643\u0629 \u0627\u0644\u062f\u0646\u0645\u0627\u0631\u0643",
@@ -11309,6 +11373,7 @@
         "languages": {
             "spa": "Spanish"
         },
+        "locales": ["es-DO"],
         "translations": {
             "ara": {
                 "official": "\u062c\u0645\u0647\u0648\u0631\u064a\u0629 \u0627\u0644\u062f\u0648\u0645\u064a\u0646\u064a\u0643\u0627\u0646",
@@ -11480,6 +11545,7 @@
         "languages": {
             "ara": "Arabic"
         },
+        "locales": ["ar-DZ"],
         "translations": {
             "ara": {
                 "official": "\u0627\u0644\u062c\u0645\u0647\u0648\u0631\u064a\u0629 \u0627\u0644\u062f\u064a\u0645\u0642\u0631\u0627\u0637\u064a\u0629 \u0627\u0644\u0634\u0639\u0628\u064a\u0629 \u0627\u0644\u062c\u0632\u0627\u0626\u0631\u064a\u0629",
@@ -11656,6 +11722,7 @@
         "languages": {
             "spa": "Spanish"
         },
+        "locales": ["es-EC"],
         "translations": {
             "ara": {
                 "official": "\u062c\u0645\u0647\u0648\u0631\u064a\u0629 \u0627\u0644\u0625\u0643\u0648\u0627\u062f\u0648\u0631",
@@ -11827,6 +11894,7 @@
         "languages": {
             "ara": "Arabic"
         },
+        "locales": ["ar-EG"],
         "translations": {
             "ara": {
                 "official": "\u062c\u0645\u0647\u0648\u0631\u064a\u0629 \u0645\u0635\u0631 \u0627\u0644\u0639\u0631\u0628\u064a\u0629",
@@ -12013,6 +12081,7 @@
             "eng": "English",
             "tir": "Tigrinya"
         },
+        "locales": ["ar-ER", "en-ER", "ti-ER"],
         "translations": {
             "ara": {
                 "official": "\u062f\u0648\u0644\u0629 \u0625\u0631\u064a\u062a\u0631\u064a\u0627",
@@ -12203,6 +12272,7 @@
             "mey": "Hassaniya",
             "spa": "Spanish"
         },
+        "locales": ["ar-EH"],
         "translations": {
             "ara": {
                 "official": "\u0627\u0644\u062c\u0645\u0647\u0648\u0631\u064a\u0629 \u0627\u0644\u0639\u0631\u0628\u064a\u0629 \u0627\u0644\u0635\u062d\u0631\u0627\u0648\u064a\u0629 \u0627\u0644\u062f\u064a\u0645\u0642\u0631\u0627\u0637\u064a\u0629",
@@ -12375,6 +12445,7 @@
         "languages": {
             "spa": "Spanish"
         },
+        "locales": ["es-ES"],
         "translations": {
             "ara": {
                 "official": "\u0645\u0645\u0644\u0643\u0629 \u0625\u0633\u0628\u0627\u0646\u064a\u0627",
@@ -12550,6 +12621,7 @@
         "languages": {
             "est": "Estonian"
         },
+        "locales": ["et-EE"],
         "translations": {
             "ara": {
                 "official": "\u062c\u0645\u0647\u0648\u0631\u064a\u0629 \u0625\u0633\u062a\u0648\u0646\u064a\u0627",
@@ -12722,6 +12794,7 @@
         "languages": {
             "amh": "Amharic"
         },
+        "locales": ["am-ET"],
         "translations": {
             "ara": {
                 "official": "\u062c\u0645\u0647\u0648\u0631\u064a\u0629 \u0625\u062b\u064a\u0648\u0628\u064a\u0627 \u0627\u0644\u0641\u062f\u0631\u0627\u0644\u064a\u0629 \u0627\u0644\u062f\u064a\u0645\u0648\u0642\u0631\u0627\u0637\u064a\u0629",
@@ -12904,6 +12977,7 @@
             "fin": "Finnish",
             "swe": "Swedish"
         },
+        "locales": ["fi-FI", "sv-FI"],
         "translations": {
             "ara": {
                 "official": "\u062c\u0645\u0647\u0648\u0631\u064a\u0629 \u0641\u0646\u0644\u0646\u062f\u0627",
@@ -13088,6 +13162,7 @@
             "fij": "Fijian",
             "hif": "Fiji Hindi"
         },
+        "locales": ["en-FJ", "fj-FJ", "hif-FJ"],
         "translations": {
             "ara": {
                 "official": "\u062c\u0645\u0647\u0648\u0631\u064a\u0629 \u062c\u0632\u0631 \u0641\u064a\u062c\u064a",
@@ -13256,6 +13331,7 @@
         "languages": {
             "eng": "English"
         },
+        "locales": ["en-FK"],
         "translations": {
             "ara": {
                 "official": "\u062c\u0632\u0631 \u0641\u0648\u0643\u0644\u0627\u0646\u062f",
@@ -13424,6 +13500,7 @@
         "languages": {
             "fra": "French"
         },
+        "locales": ["fr-FR"],
         "translations": {
             "ara": {
                 "official": "\u0627\u0644\u062c\u0645\u0647\u0648\u0631\u064a\u0629 \u0627\u0644\u0641\u0631\u0646\u0633\u064a\u0629",
@@ -13611,6 +13688,7 @@
             "dan": "Danish",
             "fao": "Faroese"
         },
+        "locales": ["fo-FO"],
         "translations": {
             "ara": {
                 "official": "\u062c\u0632\u0631 \u0641\u0627\u0631\u0648",
@@ -13779,6 +13857,7 @@
         "languages": {
             "eng": "English"
         },
+        "locales": ["en-FM"],
         "translations": {
             "ara": {
                 "official": "\u0648\u0644\u0627\u064a\u0627\u062a \u0645\u064a\u0643\u0631\u0648\u0646\u064a\u0633\u064a\u0627 \u0627\u0644\u0645\u062a\u062d\u062f\u0629",
@@ -13947,6 +14026,7 @@
         "languages": {
             "fra": "French"
         },
+        "locales": ["fr-GA"],
         "translations": {
             "ara": {
                 "official": "\u062c\u0645\u0647\u0648\u0631\u064a\u0629 \u0627\u0644\u063a\u0627\u0628\u0648\u0646",
@@ -14119,6 +14199,7 @@
         "languages": {
             "eng": "English"
         },
+        "locales": ["en-GB"],
         "translations": {
             "ara": {
                 "official": "\u0627\u0644\u0645\u0645\u0644\u0643\u0629 \u0627\u0644\u0645\u062a\u062d\u062f\u0629 \u0644\u0628\u0631\u064a\u0637\u0627\u0646\u064a\u0627 \u0627\u0644\u0639\u0638\u0645\u0649 \u0648\u0627\u064a\u0631\u0644\u0646\u062f\u0627 \u0627\u0644\u0634\u0645\u0627\u0644\u064a\u0629",
@@ -14288,6 +14369,7 @@
         "languages": {
             "kat": "Georgian"
         },
+        "locales": ["ka-GE"],
         "translations": {
             "ara": {
                 "official": "\u062c\u0648\u0631\u062c\u064a\u0627",
@@ -14475,6 +14557,7 @@
             "fra": "French",
             "nrf": "Guern\u00e9siais"
         },
+        "locales": ["en-GG"],
         "translations": {
             "ara": {
                 "official": "\u063a\u064a\u0631\u0646\u0632\u064a",
@@ -14641,6 +14724,7 @@
         "languages": {
             "eng": "English"
         },
+        "locales": ["en-GH"],
         "translations": {
             "ara": {
                 "official": "\u062c\u0645\u0647\u0648\u0631\u064a\u0629 \u063a\u0627\u0646\u0627",
@@ -14811,6 +14895,7 @@
         "languages": {
             "eng": "English"
         },
+        "locales": ["en-GI"],
         "translations": {
             "ara": {
                 "official": "\u062c\u0628\u0644 \u0637\u0627\u0631\u0642",
@@ -14981,6 +15066,7 @@
         "languages": {
             "fra": "French"
         },
+        "locales": ["fr-GN"],
         "translations": {
             "ara": {
                 "official": "\u062c\u0645\u0647\u0648\u0631\u064a\u0629 \u063a\u064a\u0646\u064a\u0627",
@@ -15155,6 +15241,7 @@
         "languages": {
             "fra": "French"
         },
+        "locales": ["fr-GP"],
         "translations": {
             "ara": {
                 "official": "\u063a\u0648\u0627\u062f\u0644\u0648\u0628",
@@ -15322,6 +15409,7 @@
         "languages": {
             "eng": "English"
         },
+        "locales": ["en-GM"],
         "translations": {
             "ara": {
                 "official": "\u062c\u0645\u0647\u0648\u0631\u064a\u0629 \u063a\u0627\u0645\u0628\u064a\u0627",
@@ -15497,6 +15585,7 @@
             "por": "Portuguese",
             "pov": "Upper Guinea Creole"
         },
+        "locales": ["pt-GW"],
         "translations": {
             "ara": {
                 "official": "\u062c\u0645\u0647\u0648\u0631\u064a\u0629 \u063a\u064a\u0646\u064a\u0627 \u0628\u064a\u0633\u0627\u0648",
@@ -15680,6 +15769,7 @@
             "por": "Portuguese",
             "spa": "Spanish"
         },
+        "locales": ["es-GQ", "fr-GQ", "pt-GQ"],
         "translations": {
             "ara": {
                 "official": "\u062c\u0645\u0647\u0648\u0631\u064a\u0629 \u063a\u064a\u0646\u064a\u0627 \u0627\u0644\u0627\u0633\u062a\u0648\u0627\u0626\u064a\u0629",
@@ -15852,6 +15942,7 @@
         "languages": {
             "ell": "Greek"
         },
+        "locales": ["el-GR"],
         "translations": {
             "ara": {
                 "official": "\u0627\u0644\u062c\u0645\u0647\u0648\u0631\u064a\u0629 \u0627\u0644\u0647\u064a\u0644\u064a\u0646\u064a\u0629",
@@ -16023,6 +16114,7 @@
         "languages": {
             "eng": "English"
         },
+        "locales": ["en-GD"],
         "translations": {
             "ara": {
                 "official": "\u063a\u0631\u064a\u0646\u0627\u062f\u0627",
@@ -16190,6 +16282,7 @@
         "languages": {
             "kal": "Greenlandic"
         },
+        "locales": ["kl-GL"],
         "translations": {
             "ara": {
                 "official": "\u062c\u0631\u064a\u0646\u0644\u0627\u0646\u062f",
@@ -16356,6 +16449,7 @@
         "languages": {
             "spa": "Spanish"
         },
+        "locales": ["es-GT"],
         "translations": {
             "ara": {
                 "official": "\u062c\u0645\u0647\u0648\u0631\u064a\u0629 \u063a\u0648\u0627\u062a\u064a\u0645\u0627\u0644\u0627",
@@ -16529,6 +16623,7 @@
         "languages": {
             "fra": "French"
         },
+        "locales": ["fr-GF"],
         "translations": {
             "ara": {
                 "official": "\u063a\u0648\u064a\u0627\u0646\u0627 \u0627\u0644\u0641\u0631\u0646\u0633\u064a\u0629",
@@ -16709,6 +16804,7 @@
             "eng": "English",
             "spa": "Spanish"
         },
+        "locales": ["ch-GU", "en-GU"],
         "translations": {
             "ara": {
                 "official": "\u063a\u0648\u0627\u0645",
@@ -16876,6 +16972,7 @@
         "languages": {
             "eng": "English"
         },
+        "locales": ["en-GY"],
         "translations": {
             "ara": {
                 "official": "\u062c\u0645\u0647\u0648\u0631\u064a\u0629 \u063a\u064a\u0627\u0646\u0627 \u0627\u0644\u062a\u0639\u0627\u0648\u0646\u064a\u0629",
@@ -17052,6 +17149,7 @@
             "eng": "English",
             "zho": "Chinese"
         },
+        "locales": ["en-HK", "zh-Hant-HK"],
         "translations": {
             "ara": {
                 "official": "\u0645\u0646\u0637\u0642\u0629 \u0647\u0648\u0646\u063a \u0643\u0648\u0646\u063a \u0627\u0644\u0627\u062f\u0627\u0631\u064a\u0629 \u0627\u0644\u062a\u0627\u0628\u0639\u0629 \u0644\u062c\u0645\u0647\u0648\u0631\u064a\u0629 \u0627\u0644\u0635\u064a\u0646 \u0627\u0644\u0634\u0639\u0628\u064a\u0629",
@@ -17213,6 +17311,7 @@
         "languages": {
             "eng": "English"
         },
+        "locales": ["en-HM"],
         "translations": {
             "ara": {
                 "official": "\u062c\u0632\u064a\u0631\u0629 \u0647\u064a\u0631\u062f \u0648\u062c\u0632\u0631 \u0645\u0627\u0643\u062f\u0648\u0646\u0627\u0644\u062f",
@@ -17313,7 +17412,7 @@
         },
         "latlng": [
             -53.1,
-            72.51666666
+            73.5
         ],
         "landlocked": false,
         "borders": [],
@@ -17381,6 +17480,7 @@
         "languages": {
             "spa": "Spanish"
         },
+        "locales": ["es-HN"],
         "translations": {
             "ara": {
                 "official": "\u062c\u0645\u0647\u0648\u0631\u064a\u0629 \u0647\u0646\u062f\u0648\u0631\u0627\u0633",
@@ -17554,6 +17654,7 @@
         "languages": {
             "hrv": "Croatian"
         },
+        "locales": ["hr-HR"],
         "translations": {
             "ara": {
                 "official": "\u062c\u0645\u0647\u0648\u0631\u064a\u0629 \u0643\u0631\u0648\u0627\u062a\u064a\u0627",
@@ -17734,6 +17835,7 @@
             "fra": "French",
             "hat": "Haitian Creole"
         },
+        "locales": ["fr-HT", "ht-HT"],
         "translations": {
             "ara": {
                 "official": "\u062c\u0645\u0647\u0648\u0631\u064a\u0629 \u0647\u0627\u064a\u062a\u064a",
@@ -17902,6 +18004,7 @@
         "languages": {
             "hun": "Hungarian"
         },
+        "locales": ["hu-HU"],
         "translations": {
             "ara": {
                 "official": "\u0627\u0644\u062c\u0645\u0647\u0648\u0631\u064a\u0629 \u0627\u0644\u0645\u062c\u0631\u064a\u0629",
@@ -18078,6 +18181,7 @@
         "languages": {
             "ind": "Indonesian"
         },
+        "locales": ["id-ID"],
         "translations": {
             "ara": {
                 "official": "\u062c\u0645\u0647\u0648\u0631\u064a\u0629 \u0625\u0646\u062f\u0648\u0646\u064a\u0633\u064a\u0627",
@@ -18260,6 +18364,7 @@
             "eng": "English",
             "glv": "Manx"
         },
+        "locales": ["en-IM", "gv-IM"],
         "translations": {
             "ara": {
                 "official": "\u062c\u0632\u064a\u0631\u0629 \u0645\u0627\u0646",
@@ -18440,6 +18545,7 @@
             "hin": "Hindi",
             "tam": "Tamil"
         },
+        "locales": ["en-IN", "hi-IN"],
         "translations": {
             "ara": {
                 "official": "\u062c\u0645\u0647\u0648\u0631\u064a\u0629 \u0627\u0644\u0647\u0646\u062f",
@@ -18613,6 +18719,7 @@
         "languages": {
             "eng": "English"
         },
+        "locales": ["en-IO"],
         "translations": {
             "ara": {
                 "official": "\u0625\u0642\u0644\u064a\u0645 \u0627\u0644\u0645\u062d\u064a\u0637 \u0627\u0644\u0647\u0646\u062f\u064a \u0627\u0644\u0628\u0631\u064a\u0637\u0627\u0646\u064a",
@@ -18787,6 +18894,7 @@
             "eng": "English",
             "gle": "Irish"
         },
+        "locales": ["en-IE", "ga-IE"],
         "translations": {
             "ara": {
                 "official": "\u062c\u0645\u0647\u0648\u0631\u064a\u0629 \u0623\u064a\u0631\u0644\u0646\u062f\u0627",
@@ -18959,6 +19067,7 @@
         "languages": {
             "fas": "Persian (Farsi)"
         },
+        "locales": ["fa-IR"],
         "translations": {
             "ara": {
                 "official": "\u062c\u0645\u0647\u0648\u0631\u064a\u0629 \u0625\u064a\u0631\u0627\u0646 \u0627\u0644\u0625\u0633\u0644\u0627\u0645\u064a\u0629",
@@ -19146,6 +19255,7 @@
             "ckb": "Sorani",
             "syr": "Syriac"
         },
+        "locales": ["ar-IQ", "ckb-IQ"],
         "translations": {
             "ara": {
                 "official": "\u062c\u0645\u0647\u0648\u0631\u064a\u0629 \u0627\u0644\u0639\u0631\u0627\u0642",
@@ -19322,6 +19432,7 @@
         "languages": {
             "isl": "Icelandic"
         },
+        "locales": ["is-IS"],
         "translations": {
             "ara": {
                 "official": "\u0622\u064a\u0633\u0644\u0646\u062f\u0627",
@@ -19495,6 +19606,7 @@
             "ara": "Arabic",
             "heb": "Hebrew"
         },
+        "locales": ["he-IL"],
         "translations": {
             "ara": {
                 "official": "\u062f\u0648\u0644\u0629 \u0625\u0633\u0631\u0627\u0626\u064a\u0644",
@@ -19669,6 +19781,7 @@
         "languages": {
             "ita": "Italian"
         },
+        "locales": ["it-IT"],
         "translations": {
             "ara": {
                 "official": "\u0627\u0644\u062c\u0645\u0647\u0648\u0631\u064a\u0629 \u0627\u0644\u0625\u064a\u0637\u0627\u0644\u064a\u0629",
@@ -19848,6 +19961,7 @@
             "eng": "English",
             "jam": "Jamaican Patois"
         },
+        "locales": ["en-JM"],
         "translations": {
             "ara": {
                 "official": "\u062c\u0627\u0645\u0627\u064a\u0643\u0627",
@@ -20031,6 +20145,7 @@
             "fra": "French",
             "nrf": "J\u00e8rriais"
         },
+        "locales": ["en-JE"],
         "translations": {
             "ara": {
                 "official": "\u062c\u064a\u0631\u0632\u064a",
@@ -20200,6 +20315,7 @@
         "languages": {
             "ara": "Arabic"
         },
+        "locales": ["ar-JO"],
         "translations": {
             "ara": {
                 "official": "\u0627\u0644\u0645\u0645\u0644\u0643\u0629 \u0627\u0644\u0623\u0631\u062f\u0646\u064a\u0629 \u0627\u0644\u0647\u0627\u0634\u0645\u064a\u0629",
@@ -20375,6 +20491,7 @@
         "languages": {
             "jpn": "Japanese"
         },
+        "locales": ["ja-JP"],
         "translations": {
             "ara": {
                 "official": "\u0627\u0644\u064a\u0627\u0628\u0627\u0646",
@@ -20555,6 +20672,7 @@
             "kaz": "Kazakh",
             "rus": "Russian"
         },
+        "locales": ["kk-KZ", "ru-KZ"],
         "translations": {
             "ara": {
                 "official": "\u062c\u0645\u0647\u0648\u0631\u064a\u0629 \u0643\u0627\u0632\u0627\u062e\u0633\u062a\u0627\u0646",
@@ -20734,6 +20852,7 @@
             "eng": "English",
             "swa": "Swahili"
         },
+        "locales": ["en-KE", "sw-KE"],
         "translations": {
             "ara": {
                 "official": "\u062c\u0645\u0647\u0648\u0631\u064a\u0629 \u0643\u064a\u0646\u064a\u0627",
@@ -20915,6 +21034,7 @@
             "kir": "Kyrgyz",
             "rus": "Russian"
         },
+        "locales": ["ky-KG", "ru-KG"],
         "translations": {
             "ara": {
                 "official": "\u0627\u0644\u062c\u0645\u0647\u0648\u0631\u064a\u0629 \u0627\u0644\u0642\u064a\u0631\u063a\u064a\u0632\u064a\u0629",
@@ -21091,6 +21211,7 @@
         "languages": {
             "khm": "Khmer"
         },
+        "locales": ["km-KH"],
         "translations": {
             "ara": {
                 "official": "\u0645\u0645\u0644\u0643\u0629 \u0643\u0645\u0628\u0648\u062f\u064a\u0627",
@@ -21272,6 +21393,7 @@
             "eng": "English",
             "gil": "Gilbertese"
         },
+        "locales": ["en-KI", "gil-KI"],
         "translations": {
             "ara": {
                 "official": "\u062c\u0645\u0647\u0648\u0631\u064a\u0629 \u0643\u064a\u0631\u064a\u0628\u0627\u062a\u064a",
@@ -21439,6 +21561,7 @@
         "languages": {
             "eng": "English"
         },
+        "locales": ["en-KN"],
         "translations": {
             "ara": {
                 "official": "\u0627\u062a\u062d\u0627\u062f \u0627\u0644\u0642\u062f\u064a\u0633 \u0643\u0631\u064a\u0633\u062a\u0648\u0641\u0631 \u0648\u0646\u064a\u0641\u064a\u0633",
@@ -21610,6 +21733,7 @@
         "languages": {
             "kor": "Korean"
         },
+        "locales": ["ko-KR"],
         "translations": {
             "ara": {
                 "official": "\u062c\u0645\u0647\u0648\u0631\u064a\u0629 \u0643\u0648\u0631\u064a\u0627",
@@ -21784,6 +21908,7 @@
             "sqi": "Albanian",
             "srp": "Serbian"
         },
+        "locales": ["sq-XK", "sr-Cyrl-XK"],
         "translations": {
             "ara": {
                 "official": "\u062c\u0645\u0647\u0648\u0631\u064a\u0629 \u0643\u0648\u0633\u0648\u0641\u0648",
@@ -21957,6 +22082,7 @@
         "languages": {
             "ara": "Arabic"
         },
+        "locales": ["ar-KW"],
         "translations": {
             "ara": {
                 "official": "\u062f\u0648\u0644\u0629 \u0627\u0644\u0643\u0648\u064a\u062a",
@@ -22057,7 +22183,7 @@
         },
         "latlng": [
             29.5,
-            45.75
+            47.75
         ],
         "landlocked": false,
         "borders": [
@@ -22129,6 +22255,7 @@
         "languages": {
             "lao": "Lao"
         },
+        "locales": ["lo-LA"],
         "translations": {
             "ara": {
                 "official": "\u062c\u0645\u0647\u0648\u0631\u064a\u0629 \u0644\u0627\u0648\u0633 \u0627\u0644\u062f\u064a\u0645\u0642\u0631\u0627\u0637\u064a\u0629 \u0627\u0644\u0634\u0639\u0628\u064a\u0629",
@@ -22308,6 +22435,7 @@
             "ara": "Arabic",
             "fra": "French"
         },
+        "locales": ["ar-LB"],
         "translations": {
             "ara": {
                 "official": "\u0627\u0644\u062c\u0645\u0647\u0648\u0631\u064a\u0629 \u0627\u0644\u0644\u0628\u0646\u0627\u0646\u064a\u0629",
@@ -22478,6 +22606,7 @@
         "languages": {
             "eng": "English"
         },
+        "locales": ["en-LR"],
         "translations": {
             "ara": {
                 "official": "\u062c\u0645\u0647\u0648\u0631\u064a\u0629 \u0644\u064a\u0628\u064a\u0631\u064a\u0627",
@@ -22650,6 +22779,7 @@
         "languages": {
             "ara": "Arabic"
         },
+        "locales": ["ar-LY"],
         "translations": {
             "ara": {
                 "official": "\u062f\u0648\u0644\u0629 \u0644\u064a\u0628\u064a\u0627",
@@ -22823,6 +22953,7 @@
         "languages": {
             "eng": "English"
         },
+        "locales": ["en-LC"],
         "translations": {
             "ara": {
                 "official": "\u0633\u0627\u0646\u062a \u0644\u0648\u0633\u064a\u0627",
@@ -22991,6 +23122,7 @@
         "languages": {
             "deu": "German"
         },
+        "locales": ["de-LI"],
         "translations": {
             "ara": {
                 "official": "\u0625\u0645\u0627\u0631\u0629 \u0644\u064a\u062e\u062a\u0646\u0634\u062a\u0627\u064a\u0646",
@@ -23169,6 +23301,7 @@
             "sin": "Sinhala",
             "tam": "Tamil"
         },
+        "locales": ["si-LK", "ta-LK"],
         "translations": {
             "ara": {
                 "official": "\u062c\u0645\u0647\u0648\u0631\u064a\u0629 \u0633\u0631\u064a\u0644\u0627\u0646\u0643\u0627 \u0627\u0644\u062f\u064a\u0645\u0642\u0631\u0627\u0637\u064a\u0629 \u0627\u0644\u0634\u0639\u0628\u064a\u0629",
@@ -23346,6 +23479,7 @@
             "eng": "English",
             "sot": "Sotho"
         },
+        "locales": ["en-LS", "st-LS"],
         "translations": {
             "ara": {
                 "official": "\u0645\u0645\u0644\u0643\u0629 \u0644\u064a\u0633\u0648\u062a\u0648",
@@ -23516,6 +23650,7 @@
         "languages": {
             "lit": "Lithuanian"
         },
+        "locales": ["lt-LT"],
         "translations": {
             "ara": {
                 "official": "\u062c\u0645\u0647\u0648\u0631\u064a\u0629 \u0644\u064a\u062a\u0648\u0627\u0646\u064a\u0627",
@@ -23701,6 +23836,7 @@
             "fra": "French",
             "ltz": "Luxembourgish"
         },
+        "locales": ["de-LU", "fr-LU", "lb-LU"],
         "translations": {
             "ara": {
                 "official": "\u062f\u0648\u0642\u064a\u0629 \u0644\u0648\u0643\u0633\u0645\u0628\u0648\u0631\u063a",
@@ -23873,6 +24009,7 @@
         "languages": {
             "lav": "Latvian"
         },
+        "locales": ["lv-LV"],
         "translations": {
             "ara": {
                 "official": "\u062c\u0645\u0647\u0648\u0631\u064a\u0629 \u0644\u0627\u062a\u0641\u064a\u0627",
@@ -24052,6 +24189,7 @@
             "por": "Portuguese",
             "zho": "Chinese"
         },
+        "locales": ["pt-MO", "zh-Hant-MO"],
         "translations": {
             "ara": {
                 "official": "\u0645\u0646\u0637\u0642\u0629 \u0645\u0627\u0643\u0627\u0648 \u0627\u0644\u0625\u062f\u0627\u0631\u064a\u0629 \u0627\u0644\u062a\u0627\u0628\u0639\u0629 \u0644\u062c\u0645\u0647\u0648\u0631\u064a\u0629 \u0627\u0644\u0635\u064a\u0646 \u0627\u0644\u0634\u0639\u0628\u064a\u0629",
@@ -24224,6 +24362,7 @@
         "languages": {
             "fra": "French"
         },
+        "locales": ["fr-MF"],
         "translations": {
             "ara": {
                 "official": "\u0633\u0627\u0646\u062a \u0645\u0627\u0631\u062a\u0646",
@@ -24400,6 +24539,7 @@
             "ara": "Arabic",
             "ber": "Berber"
         },
+        "locales": ["ar-MA", "zgh-MA"],
         "translations": {
             "ara": {
                 "official": "\u0627\u0644\u0645\u0645\u0644\u0643\u0629 \u0627\u0644\u0645\u063a\u0631\u0628\u064a\u0629",
@@ -24572,6 +24712,7 @@
         "languages": {
             "fra": "French"
         },
+        "locales": ["fr-MC"],
         "translations": {
             "ara": {
                 "official": "\u0625\u0645\u0627\u0631\u0629 \u0645\u0648\u0646\u0627\u0643\u0648",
@@ -24743,6 +24884,7 @@
         "languages": {
             "ron": "Moldavian"
         },
+        "locales": ["ro-MD"],
         "translations": {
             "ara": {
                 "official": "\u062c\u0645\u0647\u0648\u0631\u064a\u0629 \u0645\u0648\u0644\u062f\u0648\u06a4\u0627",
@@ -24920,6 +25062,7 @@
             "fra": "French",
             "mlg": "Malagasy"
         },
+        "locales": ["fr-MG", "mg-MG"],
         "translations": {
             "ara": {
                 "official": "\u062c\u0645\u0647\u0648\u0631\u064a\u0629 \u0645\u062f\u063a\u0634\u0642\u0631",
@@ -25089,6 +25232,7 @@
         "languages": {
             "div": "Maldivian"
         },
+        "locales": ["dv-MV"],
         "translations": {
             "ara": {
                 "official": "\u062c\u0645\u0647\u0648\u0631\u064a\u0629 \u0627\u0644\u0645\u0627\u0644\u062f\u064a\u0641",
@@ -25258,6 +25402,7 @@
         "languages": {
             "spa": "Spanish"
         },
+        "locales": ["es-MX"],
         "translations": {
             "ara": {
                 "official": "\u0627\u0644\u0648\u0644\u0627\u064a\u0627\u062a \u0627\u0644\u0645\u062a\u062d\u062f\u0629 \u0627\u0644\u0645\u0643\u0633\u064a\u0643\u064a\u0629",
@@ -25435,6 +25580,7 @@
             "eng": "English",
             "mah": "Marshallese"
         },
+        "locales": ["en-MH", "mh-MH"],
         "translations": {
             "ara": {
                 "official": "\u062c\u0645\u0647\u0648\u0631\u064a\u0629 \u062c\u0632\u0631 \u0645\u0627\u0631\u0634\u0627\u0644",
@@ -25606,6 +25752,7 @@
         "languages": {
             "mkd": "Macedonian"
         },
+        "locales": ["mk-MK", "sq-MK"],
         "translations": {
             "ara": {
                 "official": "\u062c\u0645\u0647\u0648\u0631\u064a\u0629 \u0634\u0645\u0627\u0644 \u0645\u0642\u062f\u0648\u0646\u064a\u0627",
@@ -25780,6 +25927,7 @@
         "languages": {
             "fra": "French"
         },
+        "locales": ["bm-ML", "ffm-ML", "kao-ML", "mwk-ML", "myk-ML", "snk-ML", "taq-ML"],
         "translations": {
             "ara": {
                 "official": "\u062c\u0645\u0647\u0648\u0631\u064a\u0629 \u0645\u0627\u0644\u064a",
@@ -25961,6 +26109,7 @@
             "eng": "English",
             "mlt": "Maltese"
         },
+        "locales": ["en-MT", "mt-MT"],
         "translations": {
             "ara": {
                 "official": "\u062c\u0645\u0647\u0648\u0631\u064a\u0629 \u0645\u0627\u0644\u0637\u0627",
@@ -26130,6 +26279,7 @@
         "languages": {
             "mya": "Burmese"
         },
+        "locales": ["my-MM"],
         "translations": {
             "ara": {
                 "official": "\u062c\u0645\u0647\u0648\u0631\u064a\u0629 \u0627\u062a\u062d\u0627\u062f \u0645\u064a\u0627\u0646\u0645\u0627\u0631",
@@ -26303,6 +26453,7 @@
         "languages": {
             "cnr": "Montenegrin"
         },
+        "locales": ["cnr-ME"],
         "translations": {
             "ara": {
                 "official": "\u0627\u0644\u062c\u0628\u0644 \u0627\u0644\u0627\u0633\u0648\u062f",
@@ -26475,6 +26626,7 @@
         "languages": {
             "mon": "Mongolian"
         },
+        "locales": ["mn-MN"],
         "translations": {
             "ara": {
                 "official": "\u062c\u0645\u0647\u0648\u0631\u064a\u0629 \u0645\u0646\u063a\u0648\u0644\u064a\u0627",
@@ -26656,6 +26808,7 @@
             "cha": "Chamorro",
             "eng": "English"
         },
+        "locales": ["cal-MP", "en-MP"],
         "translations": {
             "ara": {
                 "official": "\u0643\u0648\u0645\u0648\u0646\u0648\u0644\u062b \u062c\u0632\u0631 \u0645\u0627\u0631\u064a\u0627\u0646\u0627 \u0627\u0644\u0634\u0645\u0627\u0644\u064a\u0629",
@@ -26824,6 +26977,7 @@
         "languages": {
             "por": "Portuguese"
         },
+        "locales": ["pt-MZ"],
         "translations": {
             "ara": {
                 "official": "\u062c\u0645\u0647\u0648\u0631\u064a\u0629 \u0645\u0648\u0632\u0645\u0628\u064a\u0642",
@@ -27000,6 +27154,7 @@
         "languages": {
             "ara": "Arabic"
         },
+        "locales": ["ar-MR"],
         "translations": {
             "ara": {
                 "official": "\u0627\u0644\u062c\u0645\u0647\u0648\u0631\u064a\u0629 \u0627\u0644\u0625\u0633\u0644\u0627\u0645\u064a\u0629 \u0627\u0644\u0645\u0648\u0631\u064a\u062a\u0627\u0646\u064a\u0629",
@@ -27171,6 +27326,7 @@
         "languages": {
             "eng": "English"
         },
+        "locales": ["en-MS"],
         "translations": {
             "ara": {
                 "official": "\u0645\u0648\u0646\u062a\u0633\u0631\u0627\u062a",
@@ -27337,6 +27493,7 @@
         "languages": {
             "fra": "French"
         },
+        "locales": ["fr-MQ"],
         "translations": {
             "ara": {
                 "official": "\u0645\u0627\u0631\u062a\u064a\u0646\u064a\u0643",
@@ -27515,6 +27672,7 @@
             "fra": "French",
             "mfe": "Mauritian Creole"
         },
+        "locales": ["en-MU", "fr-MU"],
         "translations": {
             "ara": {
                 "official": "\u062c\u0645\u0647\u0648\u0631\u064a\u0629 \u0645\u0648\u0631\u064a\u0634\u064a\u0648\u0633",
@@ -27687,6 +27845,7 @@
             "eng": "English",
             "nya": "Chewa"
         },
+        "locales": ["en-MW"],
         "translations": {
             "ara": {
                 "official": "\u062c\u0645\u0647\u0648\u0631\u064a\u0629 \u0645\u0627\u0644\u0627\u0648\u064a",
@@ -27862,6 +28021,7 @@
             "eng": "English",
             "msa": "Malay"
         },
+        "locales": ["ms-MY"],
         "translations": {
             "ara": {
                 "official": "\u0645\u0627\u0644\u064a\u0632\u064a\u0627",
@@ -28034,6 +28194,7 @@
         "languages": {
             "fra": "French"
         },
+        "locales": ["fr-YT"],
         "translations": {
             "ara": {
                 "official": "\u0645\u0627\u064a\u0648\u062a",
@@ -28246,6 +28407,7 @@
             "ndo": "Ndonga",
             "tsn": "Tswana"
         },
+        "locales": ["en-NA"],
         "translations": {
             "ara": {
                 "official": "\u062c\u0645\u0647\u0648\u0631\u064a\u0629 \u0646\u0627\u0645\u064a\u0628\u064a\u0627",
@@ -28417,6 +28579,7 @@
         "languages": {
             "fra": "French"
         },
+        "locales": ["fr-NC"],
         "translations": {
             "ara": {
                 "official": "\u0643\u0627\u0644\u064a\u062f\u0648\u0646\u064a\u0627 \u0627\u0644\u062c\u062f\u064a\u062f\u0629",
@@ -28584,6 +28747,7 @@
         "languages": {
             "fra": "French"
         },
+        "locales": ["fr-NE"],
         "translations": {
             "ara": {
                 "official": "\u062c\u0645\u0647\u0648\u0631\u064a\u0629 \u0627\u0644\u0646\u064a\u062c\u0631",
@@ -28765,6 +28929,7 @@
             "eng": "English",
             "pih": "Norfuk"
         },
+        "locales": ["en-NF", "pih-NF"],
         "translations": {
             "ara": {
                 "official": "\u0625\u0642\u0644\u064a\u0645 \u062c\u0632\u064a\u0631\u0629 \u0646\u0648\u0631\u0641\u0648\u0644\u0643",
@@ -28934,6 +29099,7 @@
         "languages": {
             "eng": "English"
         },
+        "locales": ["en-NG"],
         "translations": {
             "ara": {
                 "official": "\u062c\u0645\u0647\u0648\u0631\u064a\u0629 \u0646\u064a\u062c\u064a\u0631\u064a\u0627 \u0627\u0644\u0627\u062a\u062d\u0627\u062f\u064a\u0629",
@@ -29107,6 +29273,7 @@
         "languages": {
             "spa": "Spanish"
         },
+        "locales": ["es-NI"],
         "translations": {
             "ara": {
                 "official": "\u062c\u0645\u0647\u0648\u0631\u064a\u0629 \u0646\u064a\u0643\u0627\u0631\u0627\u063a\u0648\u0627",
@@ -29281,6 +29448,7 @@
             "eng": "English",
             "niu": "Niuean"
         },
+        "locales": ["en-NU", "niu-NU"],
         "translations": {
             "ara": {
                 "official": "\u0646\u064a\u064a\u0648\u064a",
@@ -29450,6 +29618,7 @@
         "languages": {
             "nld": "Dutch"
         },
+        "locales": ["nl-NL"],
         "translations": {
             "ara": {
                 "official": "\u0647\u0648\u0644\u0646\u062f\u0627",
@@ -29634,6 +29803,7 @@
             "nob": "Norwegian Bokm\u00e5l",
             "smi": "Sami"
         },
+        "locales": ["no-NO"],
         "translations": {
             "ara": {
                 "official": "\u0645\u0645\u0644\u0643\u0629 \u0627\u0644\u0646\u0631\u0648\u064a\u062c",
@@ -29806,6 +29976,7 @@
         "languages": {
             "nep": "Nepali"
         },
+        "locales": ["ne-NP"],
         "translations": {
             "ara": {
                 "official": "\u062c\u0645\u0647\u0648\u0631\u064a\u0629 \u0646\u064a\u0628\u0627\u0644 \u0627\u0644\u062f\u064a\u0645\u0642\u0631\u0627\u0637\u064a\u0629 \u0627\u0644\u0627\u062a\u062d\u0627\u062f\u064a\u0629",
@@ -29984,6 +30155,7 @@
             "eng": "English",
             "nau": "Nauru"
         },
+        "locales": ["en-NR", "na-NR"],
         "translations": {
             "ara": {
                 "official": "\u062c\u0645\u0647\u0648\u0631\u064a\u0629 \u0646\u0627\u0648\u0631\u0648",
@@ -30161,6 +30333,7 @@
             "mri": "M\u0101ori",
             "nzs": "New Zealand Sign Language"
         },
+        "locales": ["mi-NZ"],
         "translations": {
             "ara": {
                 "official": "\u0646\u064a\u0648\u0632\u064a\u0644\u0646\u062f\u0627",
@@ -30330,6 +30503,7 @@
         "languages": {
             "ara": "Arabic"
         },
+        "locales": ["ar-OM"],
         "translations": {
             "ara": {
                 "official": "\u0633\u0644\u0637\u0646\u0629 \u0639\u0645\u0627\u0646",
@@ -30508,6 +30682,7 @@
             "eng": "English",
             "urd": "Urdu"
         },
+        "locales": ["en-PK", "ur-PK"],
         "translations": {
             "ara": {
                 "official": "\u062c\u0645\u0647\u0648\u0631\u064a\u0629 \u0628\u0627\u0643\u0633\u062a\u0627\u0646 \u0627\u0644\u0625\u0633\u0644\u0627\u0645\u064a\u0629",
@@ -30685,6 +30860,7 @@
         "languages": {
             "spa": "Spanish"
         },
+        "locales": ["es-PA"],
         "translations": {
             "ara": {
                 "official": "\u062c\u0645\u0647\u0648\u0631\u064a\u0629 \u0628\u0646\u0645\u0627",
@@ -30856,6 +31032,7 @@
         "languages": {
             "eng": "English"
         },
+        "locales": ["en-PN"],
         "translations": {
             "ara": {
                 "official": "\u062c\u0632\u0631 \u0628\u064a\u062a\u0643\u064a\u0631\u0646",
@@ -31034,6 +31211,7 @@
             "que": "Quechua",
             "spa": "Spanish"
         },
+        "locales": ["es-PE"],
         "translations": {
             "ara": {
                 "official": "\u062c\u0645\u0647\u0648\u0631\u064a\u0629 \u0628\u064a\u0631\u0648",
@@ -31213,6 +31391,7 @@
             "eng": "English",
             "fil": "Filipino"
         },
+        "locales": ["en-PH", "fil-PH"],
         "translations": {
             "ara": {
                 "official": "\u062c\u0645\u0647\u0648\u0631\u064a\u0629 \u0627\u0644\u0641\u0644\u0628\u064a\u0646",
@@ -31386,6 +31565,7 @@
             "eng": "English",
             "pau": "Palauan"
         },
+        "locales": ["en-PW", "pau-PW"],
         "translations": {
             "ara": {
                 "official": "\u062c\u0645\u0647\u0648\u0631\u064a\u0629 \u0628\u0627\u0644\u0627\u0648",
@@ -31564,6 +31744,7 @@
             "hmo": "Hiri Motu",
             "tpi": "Tok Pisin"
         },
+        "locales": ["en-PG", "ho-PG", "tpi-PG"],
         "translations": {
             "ara": {
                 "official": "\u062f\u0648\u0644\u0629 \u0628\u0627\u0628\u0648\u0627 \u063a\u064a\u0646\u064a\u0627 \u0627\u0644\u062c\u062f\u064a\u062f\u0629",
@@ -31734,6 +31915,7 @@
         "languages": {
             "pol": "Polish"
         },
+        "locales": ["pl-PL"],
         "translations": {
             "ara": {
                 "official": "\u0627\u0644\u062c\u0645\u0647\u0648\u0631\u064a\u0629 \u0627\u0644\u0628\u0648\u0644\u0646\u062f\u064a\u0629",
@@ -31916,6 +32098,7 @@
             "eng": "English",
             "spa": "Spanish"
         },
+        "locales": ["en-PR", "es-PR"],
         "translations": {
             "ara": {
                 "official": "\u0643\u0648\u0645\u0646\u0648\u0644\u062b \u0628\u0648\u064a\u0631\u062a\u0648\u0631\u064a\u0643\u0648",
@@ -32089,6 +32272,7 @@
         "languages": {
             "kor": "Korean"
         },
+        "locales": ["ko-KP"],
         "translations": {
             "ara": {
                 "official": "\u062c\u0645\u0647\u0648\u0631\u064a\u0629 \u0643\u0648\u0631\u064a\u0627 \u0627\u0644\u062f\u064a\u0645\u0642\u0631\u0627\u0637\u064a\u0629 \u0627\u0644\u0634\u0639\u0628\u064a\u0629",
@@ -32262,6 +32446,7 @@
         "languages": {
             "por": "Portuguese"
         },
+        "locales": ["pt-PT"],
         "translations": {
             "ara": {
                 "official": "\u0627\u0644\u062c\u0645\u0647\u0648\u0631\u064a\u0629 \u0627\u0644\u0628\u0631\u062a\u063a\u0627\u0644\u064a\u0629",
@@ -32438,6 +32623,7 @@
             "grn": "Guaran\u00ed",
             "spa": "Spanish"
         },
+        "locales": ["es-PY", "gn-PY"],
         "translations": {
             "ara": {
                 "official": "\u062c\u0645\u0647\u0648\u0631\u064a\u0629 \u0628\u0627\u0631\u0627\u063a\u0648\u0627\u064a",
@@ -32620,6 +32806,7 @@
         "languages": {
             "ara": "Arabic"
         },
+        "locales": ["ar-PS"],
         "translations": {
             "ara": {
                 "official": "\u062f\u0648\u0644\u0629 \u0641\u0644\u0633\u0637\u064a\u0646",
@@ -32793,6 +32980,7 @@
         "languages": {
             "fra": "French"
         },
+        "locales": ["fr-PF"],
         "translations": {
             "ara": {
                 "official": "\u0628\u0648\u0644\u064a\u0646\u0632\u064a\u0627 \u0627\u0644\u0641\u0631\u0646\u0633\u064a\u0629",
@@ -32962,6 +33150,7 @@
         "languages": {
             "ara": "Arabic"
         },
+        "locales": ["ar-QA"],
         "translations": {
             "ara": {
                 "official": "\u062f\u0648\u0644\u0629 \u0642\u0637\u0631",
@@ -33131,6 +33320,7 @@
         "languages": {
             "fra": "French"
         },
+        "locales": ["fr-RE"],
         "translations": {
             "ara": {
                 "official": "\u062c\u0632\u064a\u0631\u0629 \u0644\u0627 \u0631\u064a\u0648\u0646\u064a\u0648\u0646",
@@ -33300,6 +33490,7 @@
         "languages": {
             "ron": "Romanian"
         },
+        "locales": ["ro-RO"],
         "translations": {
             "ara": {
                 "official": "\u0631\u0648\u0645\u0627\u0646\u064a\u0627",
@@ -33480,6 +33671,7 @@
         "languages": {
             "rus": "Russian"
         },
+        "locales": ["ru-RU"],
         "translations": {
             "ara": {
                 "official": "\u0631\u0648\u0633\u064a\u0627 \u0627\u0644\u0627\u062a\u062d\u0627\u062f\u064a\u0629",
@@ -33674,6 +33866,7 @@
             "fra": "French",
             "kin": "Kinyarwanda"
         },
+        "locales": ["en-RW", "fr-RW", "rw-RW"],
         "translations": {
             "ara": {
                 "official": "\u062c\u0645\u0647\u0648\u0631\u064a\u0629 \u0631\u0648\u0627\u0646\u062f\u0627",
@@ -33849,6 +34042,7 @@
         "languages": {
             "ara": "Arabic"
         },
+        "locales": ["ar-SA"],
         "translations": {
             "ara": {
                 "official": "\u0627\u0644\u0645\u0645\u0644\u0643\u0629 \u0627\u0644\u0639\u0631\u0628\u064a\u0629 \u0627\u0644\u0633\u0639\u0648\u062f\u064a\u0629",
@@ -34031,6 +34225,7 @@
             "ara": "Arabic",
             "eng": "English"
         },
+        "locales": ["ar-SD", "en-SD"],
         "translations": {
             "ara": {
                 "official": "\u062c\u0645\u0647\u0648\u0631\u064a\u0629 \u0627\u0644\u0633\u0648\u062f\u0627\u0646",
@@ -34207,6 +34402,7 @@
         "languages": {
             "fra": "French"
         },
+        "locales": ["fr-SN"],
         "translations": {
             "ara": {
                 "official": "\u062c\u0645\u0647\u0648\u0631\u064a\u0629 \u0627\u0644\u0633\u0646\u063a\u0627\u0644",
@@ -34399,6 +34595,7 @@
             "tam": "Tamil",
             "zho": "Chinese"
         },
+        "locales": ["en-SG", "ms-SG", "ta-SG", "zh-Hans-SG"],
         "translations": {
             "ara": {
                 "official": "\u062c\u0645\u0647\u0648\u0631\u064a\u0629 \u0633\u0646\u063a\u0627\u0641\u0648\u0631\u0629",
@@ -34566,6 +34763,7 @@
         "languages": {
             "eng": "English"
         },
+        "locales": ["en-GS"],
         "translations": {
             "ara": {
                 "official": "\u062c\u0648\u0631\u062c\u064a\u0627 \u0627\u0644\u062c\u0646\u0648\u0628\u064a\u0629 \u0648\u062c\u0632\u0631 \u0633\u0627\u0646\u062f\u0648\u062a\u0634 \u0627\u0644\u062c\u0646\u0648\u0628\u064a\u0629",
@@ -34733,6 +34931,7 @@
         "languages": {
             "nor": "Norwegian"
         },
+        "locales": ["no-SJ"],
         "translations": {
             "ara": {
                 "official": "\u0633\u0641\u0627\u0644\u0628\u0627\u0631\u062f \u0648\u064a\u0627\u0646 \u0645\u0627\u064a\u0646",
@@ -34899,6 +35098,7 @@
         "languages": {
             "eng": "English"
         },
+        "locales": ["en-SB"],
         "translations": {
             "ara": {
                 "official": "\u062c\u0632\u0631 \u0633\u0644\u064a\u0645\u0627\u0646",
@@ -35066,6 +35266,7 @@
         "languages": {
             "eng": "English"
         },
+        "locales": ["en-SL"],
         "translations": {
             "ara": {
                 "official": "\u062c\u0645\u0647\u0648\u0631\u064a\u0629 \u0633\u064a\u0631\u0627\u0644\u064a\u0648\u0646",
@@ -35237,6 +35438,7 @@
         "languages": {
             "spa": "Spanish"
         },
+        "locales": ["es-SV"],
         "translations": {
             "ara": {
                 "official": "\u062c\u0645\u0647\u0648\u0631\u064a\u0629 \u0627\u0644\u0633\u0644\u0641\u0627\u062f\u0648\u0631",
@@ -35408,6 +35610,7 @@
         "languages": {
             "ita": "Italian"
         },
+        "locales": ["it-SM"],
         "translations": {
             "ara": {
                 "official": "\u062c\u0645\u0647\u0648\u0631\u064a\u0629 \u0633\u0627\u0646 \u0645\u0627\u0631\u064a\u0646\u0648",
@@ -35585,6 +35788,7 @@
             "ara": "Arabic",
             "som": "Somali"
         },
+        "locales": ["ar-SO", "so-SO"],
         "translations": {
             "ara": {
                 "official": "\u062c\u0645\u0647\u0648\u0631\u064a\u0629 \u0627\u0644\u0635\u0648\u0645\u0627\u0644 \u0627\u0644\u0641\u064a\u062f\u0631\u0627\u0644\u064a\u0629",
@@ -35756,6 +35960,7 @@
         "languages": {
             "fra": "French"
         },
+        "locales": ["fr-PM"],
         "translations": {
             "ara": {
                 "official": "\u0633\u0627\u0646 \u0628\u064a\u064a\u0631 \u0648\u0645\u064a\u0643\u0644\u0648\u0646",
@@ -35928,6 +36133,7 @@
         "languages": {
             "srp": "Serbian"
         },
+        "locales": ["sr-RS"],
         "translations": {
             "ara": {
                 "official": "\u062c\u0645\u0647\u0648\u0631\u064a\u0629 \u0635\u064a\u0631\u0628\u064a\u0627",
@@ -36103,6 +36309,7 @@
         "languages": {
             "eng": "English"
         },
+        "locales": ["en-SS"],
         "translations": {
             "ara": {
                 "official": "\u062c\u0645\u0647\u0648\u0631\u064a\u0629 \u062c\u0646\u0648\u0628 \u0627\u0644\u0633\u0648\u062f\u0627\u0646",
@@ -36279,6 +36486,7 @@
         "languages": {
             "por": "Portuguese"
         },
+        "locales": ["pt-ST"],
         "translations": {
             "ara": {
                 "official": "\u062c\u0645\u0647\u0648\u0631\u064a\u0629 \u0633\u0627\u0648 \u062a\u0648\u0645\u064a \u0648\u0628\u0631\u064a\u0646\u0633\u064a\u0628 \u0627\u0644\u062f\u064a\u0645\u0642\u0631\u0627\u0637\u064a\u0629",
@@ -36449,6 +36657,7 @@
         "languages": {
             "nld": "Dutch"
         },
+        "locales": ["nl-SR"],
         "translations": {
             "ara": {
                 "official": "\u062c\u0645\u0647\u0648\u0631\u064a\u0629 \u0633\u0648\u0631\u064a\u0646\u0627\u0645",
@@ -36621,6 +36830,7 @@
         "languages": {
             "slk": "Slovak"
         },
+        "locales": ["sk-SK"],
         "translations": {
             "ara": {
                 "official": "\u062c\u0645\u0647\u0648\u0631\u064a\u0629 \u0633\u0644\u0648\u0641\u0627\u0643\u064a\u0627",
@@ -36795,6 +37005,7 @@
         "languages": {
             "slv": "Slovene"
         },
+        "locales": ["sl-SI"],
         "translations": {
             "ara": {
                 "official": "\u062c\u0645\u0647\u0648\u0631\u064a\u0629 \u0633\u0644\u0648\u0641\u064a\u0646\u064a\u0627",
@@ -36968,6 +37179,7 @@
         "languages": {
             "swe": "Swedish"
         },
+        "locales": ["sv-SE"],
         "translations": {
             "ara": {
                 "official": "\u0645\u0645\u0644\u0643\u0629 \u0627\u0644\u0633\u0648\u064a\u062f",
@@ -37152,6 +37364,7 @@
             "eng": "English",
             "ssw": "Swazi"
         },
+        "locales": ["en-SZ"],
         "translations": {
             "ara": {
                 "official": "\u0645\u0645\u0644\u0643\u0629 \u0625\u0633\u0648\u0627\u062a\u064a\u0646\u064a",
@@ -37332,6 +37545,7 @@
             "fra": "French",
             "nld": "Dutch"
         },
+        "locales": ["en-SX", "nl-SX"],
         "translations": {
             "ara": {
                 "official": "\u0633\u064a\u0646\u062a \u0645\u0627\u0631\u062a\u0646",
@@ -37513,6 +37727,7 @@
             "eng": "English",
             "fra": "French"
         },
+        "locales": ["crs-SC", "en-SC", "fr-SC"],
         "translations": {
             "ara": {
                 "official": "\u062c\u0645\u0647\u0648\u0631\u064a\u0629 \u0633\u064a\u0634\u0644",
@@ -37682,6 +37897,7 @@
         "languages": {
             "ara": "Arabic"
         },
+        "locales": ["ar-SY"],
         "translations": {
             "ara": {
                 "official": "\u0627\u0644\u062c\u0645\u0647\u0648\u0631\u064a\u0629 \u0627\u0644\u0639\u0631\u0628\u064a\u0629 \u0627\u0644\u0633\u0648\u0631\u064a\u0629",
@@ -37854,6 +38070,7 @@
         "languages": {
             "eng": "English"
         },
+        "locales": ["en-TC"],
         "translations": {
             "ara": {
                 "official": "\u062c\u0632\u0631 \u062a\u0648\u0631\u0643\u0633 \u0648\u0643\u0627\u064a\u0643\u0648\u0633",
@@ -38028,6 +38245,7 @@
             "ara": "Arabic",
             "fra": "French"
         },
+        "locales": ["ar-TD", "fr-TD"],
         "translations": {
             "ara": {
                 "official": "\u062c\u0645\u0647\u0648\u0631\u064a\u0629 \u062a\u0634\u0627\u062f",
@@ -38204,6 +38422,7 @@
         "languages": {
             "fra": "French"
         },
+        "locales": ["fr-TG"],
         "translations": {
             "ara": {
                 "official": "\u062c\u0645\u0647\u0648\u0631\u064a\u0629 \u062a\u0648\u063a\u0648",
@@ -38380,6 +38599,7 @@
         "languages": {
             "tha": "Thai"
         },
+        "locales": ["th-TH"],
         "translations": {
             "ara": {
                 "official": "\u0645\u0645\u0644\u0643\u0629 \u062a\u0627\u064a\u0644\u0646\u062f",
@@ -38560,6 +38780,7 @@
             "rus": "Russian",
             "tgk": "Tajik"
         },
+        "locales": ["tg-TJ"],
         "translations": {
             "ara": {
                 "official": "\u062c\u0645\u0647\u0648\u0631\u064a\u0629 \u0637\u0627\u062c\u064a\u0643\u0633\u062a\u0627\u0646",
@@ -38741,6 +38962,7 @@
             "smo": "Samoan",
             "tkl": "Tokelauan"
         },
+        "locales": ["en-TK", "tkl-TK"],
         "translations": {
             "ara": {
                 "official": "\u062a\u0648\u0643\u064a\u0644\u0627\u0648",
@@ -38912,6 +39134,7 @@
             "rus": "Russian",
             "tuk": "Turkmen"
         },
+        "locales": ["tk-TM"],
         "translations": {
             "ara": {
                 "official": "\u062a\u0631\u0643\u0645\u0627\u0646\u0633\u062a\u0627\u0646",
@@ -39095,6 +39318,7 @@
             "por": "Portuguese",
             "tet": "Tetum"
         },
+        "locales": ["pt-TL", "tet-TL"],
         "translations": {
             "ara": {
                 "official": "\u062c\u0645\u0647\u0648\u0631\u064a\u0629 \u062a\u064a\u0645\u0648\u0631 \u0627\u0644\u0634\u0631\u0642\u064a\u0629 \u0627\u0644\u062f\u064a\u0645\u0642\u0631\u0627\u0637\u064a\u0629",
@@ -39268,6 +39492,7 @@
             "eng": "English",
             "ton": "Tongan"
         },
+        "locales": ["en-TO", "to-TO"],
         "translations": {
             "ara": {
                 "official": "\u0645\u0645\u0644\u0643\u0629 \u062a\u0648\u0646\u063a\u0627",
@@ -39435,6 +39660,7 @@
         "languages": {
             "eng": "English"
         },
+        "locales": ["en-TT"],
         "translations": {
             "ara": {
                 "official": "\u062c\u0645\u0647\u0648\u0631\u064a\u0629 \u062a\u0631\u064a\u0646\u064a\u062f\u0627\u062f \u0648\u062a\u0648\u0628\u0627\u063a\u0648",
@@ -39604,6 +39830,7 @@
         "languages": {
             "ara": "Arabic"
         },
+        "locales": ["ar-TN"],
         "translations": {
             "ara": {
                 "official": "\u0627\u0644\u062c\u0645\u0647\u0648\u0631\u064a\u0629 \u0627\u0644\u062a\u0648\u0646\u0633\u064a\u0629",
@@ -39776,6 +40003,7 @@
         "languages": {
             "tur": "Turkish"
         },
+        "locales": ["tr-TR"],
         "translations": {
             "ara": {
                 "official": "\u0627\u0644\u062c\u0645\u0647\u0648\u0631\u064a\u0629 \u0627\u0644\u062a\u0631\u0643\u064a\u0629",
@@ -39960,6 +40188,7 @@
             "eng": "English",
             "tvl": "Tuvaluan"
         },
+        "locales": ["en-TV", "tvl-TV"],
         "translations": {
             "ara": {
                 "official": "\u062a\u0648\u0641\u0627\u0644\u0648",
@@ -40133,6 +40362,7 @@
         "languages": {
             "zho": "Chinese"
         },
+        "locales": ["zh-TW"],
         "translations": {
             "ara": {
                 "official": "\u062c\u0645\u0647\u0648\u0631\u064a\u0629 \u0627\u0644\u0635\u064a\u0646 (\u062a\u0627\u064a\u0648\u0627\u0646)",
@@ -40307,6 +40537,7 @@
             "eng": "English",
             "swa": "Swahili"
         },
+        "locales": ["en-TZ", "sw-TZ"],
         "translations": {
             "ara": {
                 "official": "\u062c\u0645\u0647\u0648\u0631\u064a\u0629 \u062a\u0646\u0632\u0627\u0646\u064a\u0627 \u0627\u0644\u0627\u062a\u062d\u0627\u062f\u064a\u0629",
@@ -40489,6 +40720,7 @@
             "eng": "English",
             "swa": "Swahili"
         },
+        "locales": ["en-UG", "sw-UG"],
         "translations": {
             "ara": {
                 "official": "\u062c\u0645\u0647\u0648\u0631\u064a\u0629 \u0623\u0648\u063a\u0646\u062f\u0627",
@@ -40663,6 +40895,7 @@
         "languages": {
             "ukr": "Ukrainian"
         },
+        "locales": ["uk-UA"],
         "translations": {
             "ara": {
                 "official": "\u0623\u0648\u0643\u0631\u0627\u0646\u064a\u0627",
@@ -40835,6 +41068,7 @@
         "languages": {
             "eng": "English"
         },
+        "locales": ["en-UM"],
         "translations": {
             "ara": {
                 "official": "\u062c\u0632\u0631 \u0627\u0644\u0648\u0644\u0627\u064a\u0627\u062a \u0627\u0644\u0645\u062a\u062d\u062f\u0629 \u0627\u0644\u0635\u063a\u064a\u0631\u0629 \u0627\u0644\u0646\u0627\u0626\u064a\u0629",
@@ -41003,6 +41237,7 @@
         "languages": {
             "spa": "Spanish"
         },
+        "locales": ["es-UY"],
         "translations": {
             "ara": {
                 "official": "\u062c\u0645\u0647\u0648\u0631\u064a\u0629 \u0627\u0644\u0623\u0648\u0631\u0648\u063a\u0648\u0627\u064a \u0627\u0644\u0634\u0631\u0642\u064a\u0629",
@@ -41580,6 +41815,7 @@
         "languages": {
             "eng": "English"
         },
+        "locales": ["en-US"],
         "translations": {
             "ara": {
                 "official": "\u0627\u0644\u0648\u0644\u0627\u064a\u0627\u062a \u0627\u0644\u0645\u062a\u062d\u062f\u0629 \u0627\u0644\u0627\u0645\u0631\u064a\u0643\u064a\u0629",
@@ -41757,6 +41993,7 @@
             "rus": "Russian",
             "uzb": "Uzbek"
         },
+        "locales": ["uz-UZ"],
         "translations": {
             "ara": {
                 "official": "\u062c\u0645\u0647\u0648\u0631\u064a\u0629 \u0623\u0648\u0632\u0628\u0627\u0643\u0633\u062a\u0627\u0646",
@@ -41939,6 +42176,7 @@
             "ita": "Italian",
             "lat": "Latin"
         },
+        "locales": ["it-VA"],
         "translations": {
             "ara": {
                 "official": "\u062f\u0648\u0644\u0629 \u0645\u062f\u064a\u0646\u0629 \u0627\u0644\u0641\u0627\u062a\u064a\u0643\u0627\u0646",
@@ -42107,6 +42345,7 @@
         "languages": {
             "eng": "English"
         },
+        "locales": ["en-VC"],
         "translations": {
             "ara": {
                 "official": "\u0633\u0627\u0646\u062a \u0641\u064a\u0646\u0633\u0646\u062a \u0648\u0627\u0644\u063a\u0631\u064a\u0646\u0627\u062f\u064a\u0646",
@@ -42276,6 +42515,7 @@
         "languages": {
             "spa": "Spanish"
         },
+        "locales": ["es-VE"],
         "translations": {
             "ara": {
                 "official": "\u062c\u0645\u0647\u0648\u0631\u064a\u0629 \u0641\u0646\u0632\u0648\u064a\u0644\u0627 \u0627\u0644\u0628\u0648\u0644\u064a\u0641\u0627\u0631\u064a\u0629",
@@ -42447,6 +42687,7 @@
         "languages": {
             "eng": "English"
         },
+        "locales": ["en-VG"],
         "translations": {
             "ara": {
                 "official": "\u062c\u0632\u0631 \u0627\u0644\u0639\u0630\u0631\u0627\u0621 \u0627\u0644\u0628\u0631\u064a\u0637\u0627\u0646\u064a\u0629",
@@ -42614,6 +42855,7 @@
         "languages": {
             "eng": "English"
         },
+        "locales": ["en-VI"],
         "translations": {
             "ara": {
                 "official": "\u062c\u0632\u0631 \u0627\u0644\u0639\u0630\u0631\u0627\u0621 \u0627\u0644\u0627\u0645\u0631\u064a\u0643\u064a\u0629",
@@ -42783,6 +43025,7 @@
         "languages": {
             "vie": "Vietnamese"
         },
+        "locales": ["vi-VN"],
         "translations": {
             "ara": {
                 "official": "\u062c\u0645\u0647\u0648\u0631\u064a\u0629 \u0641\u064a\u062a\u0646\u0627\u0645 \u0627\u0644\u0627\u0634\u062a\u0631\u0627\u0643\u064a\u0629",
@@ -42966,6 +43209,7 @@
             "eng": "English",
             "fra": "French"
         },
+        "locales": ["bi-VU", "en-VU", "fr-VU"],
         "translations": {
             "ara": {
                 "official": "\u062c\u0645\u0647\u0648\u0631\u064a\u0629 \u0641\u0627\u0646\u0648\u0627\u062a\u0648",
@@ -43134,6 +43378,7 @@
         "languages": {
             "fra": "French"
         },
+        "locales": ["fr-WF"],
         "translations": {
             "ara": {
                 "official": "\u0625\u0642\u0644\u064a\u0645 \u062c\u0632\u0631 \u0648\u0627\u0644\u064a\u0633 \u0648\u0641\u0648\u062a\u0648\u0646\u0627",
@@ -43307,6 +43552,7 @@
             "eng": "English",
             "smo": "Samoan"
         },
+        "locales": ["en-WS", "sm-WS"],
         "translations": {
             "ara": {
                 "official": "\u062f\u0648\u0644\u0629 \u0633\u0627\u0645\u0648\u0627 \u0627\u0644\u0645\u0633\u062a\u0642\u0644\u0629",
@@ -43475,6 +43721,7 @@
         "languages": {
             "ara": "Arabic"
         },
+        "locales": ["ar-YE"],
         "translations": {
             "ara": {
                 "official": "\u0627\u0644\u062c\u0645\u0647\u0648\u0631\u064a\u0629 \u0627\u0644\u064a\u0645\u0646\u064a\u0629",
@@ -43699,6 +43946,7 @@
             "xho": "Xhosa",
             "zul": "Zulu"
         },
+        "locales": ["af-ZA", "en-ZA", "nr-ZA", "nso-ZA", "ss-ZA", "st-ZA", "tn-ZA", "ts-ZA", "ve-ZA", "xh-ZA", "zu-ZA"],
         "translations": {
             "ara": {
                 "official": "\u062c\u0645\u0647\u0648\u0631\u064a\u0629 \u062c\u0646\u0648\u0628 \u0623\u0641\u0631\u064a\u0642\u064a\u0627",
@@ -43873,6 +44121,7 @@
         "languages": {
             "eng": "English"
         },
+        "locales": ["en-ZM"],
         "translations": {
             "ara": {
                 "official": "\u062c\u0645\u0647\u0648\u0631\u064a\u0629 \u0632\u0627\u0645\u0628\u064a\u0627",
@@ -44151,6 +44400,7 @@
             "xho": "Xhosa",
             "zib": "Zimbabwean Sign Language"
         },
+        "locales": ["en-ZW", "kck-ZW", "nd-ZW", "nmq-ZW", "sn-ZW"],
         "translations": {
             "ara": {
                 "official": "\u062c\u0645\u0647\u0648\u0631\u064a\u0629 \u0632\u064a\u0645\u0628\u0627\u0628\u0648\u064a",

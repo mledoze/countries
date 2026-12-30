@@ -28,6 +28,7 @@ enum Fields: string
     case LANDLOCKED = 'landlocked';
     case LANGUAGES = 'languages';
     case LAT_LNG = 'latlng';
+    case LOCALES = 'locales';
     case MEMBERSHIP = 'membership';
     case NAME = 'name';
     case REGION = 'region';
