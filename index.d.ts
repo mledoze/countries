@@ -33,8 +33,12 @@ export interface Country {
   cioc: string
   independent: boolean
   status: string
-  unMember: boolean
   unRegionalGroup: "African Group" | "Asia and the Pacific Group" | "Eastern European Group" | "Latin American and Caribbean Group" | "Western European and Others Group" | ""
+  membership: {
+    eea: boolean
+    eu: boolean
+    un: boolean
+  }
   currencies: { [currencyCode: string]: Currency }
   idd: IntlDirectDialingCode
   capital: string[]
