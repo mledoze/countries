@@ -134,7 +134,7 @@ GeoJSON outlines and flags in SVG format.
 	"landlocked": true,
 	"borders": ["CZE", "DEU", "HUN", "ITA", "LIE", "SVK", "SVN", "CHE"],
 	"area": 83871,
-	"callingCodes": ["+43"]
+	"callingCodes": ["+43"],
 	"flag": "\ud83c\udde6\ud83c\uddf9"
 }
 ```
