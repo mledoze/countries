@@ -11,8 +11,21 @@
 [![Packagist downloads](https://img.shields.io/packagist/dm/mledoze/countries?label=downloads)](https://packagist.org/packages/mledoze/countries)
 
 ## Countries data
-This repository contains a list of world countries, as defined by [ISO Standard 3166-1](https://en.wikipedia.org/wiki/ISO_3166-1),
-in JSON, CSV, XML and YAML. **Warning:** not all entities in this project are independent countries; refer to the `independent` property to know if the country is considered a sovereign state.
+This repository contains a list of world countries, in JSON, CSV, XML and YAML. **Warning:** not all entities in this
+project are independent countries; refer to the `independent` property to know if the country is considered a sovereign state.
+
+### Inclusion criteria
+An entity is included if it meets **at least one** of the following criteria:
+
+1. it has an officially assigned code in [ISO Standard 3166-1](https://en.wikipedia.org/wiki/ISO_3166-1), which includes
+   territories and dependencies;
+2. it is a member or a non-member observer state of the United Nations;
+3. it is recognised as a sovereign state by at least one UN member state.
+
+Entities that are not in ISO 3166-1 (Kosovo, Abkhazia, Northern Cyprus and South Ossetia) have `status` set to `user-assigned`
+and use codes from the [user-assigned ranges](https://en.wikipedia.org/wiki/ISO_3166-1#Reserved_and_user-assigned_code_elements)
+(`XK` for Kosovo; `XA`, `XC` and `XO` for the others, with numeric codes 901 to 903).
+Entities recognised only by non-UN members (e.g. Transnistria, Somaliland) are not included.
 
 Each line contains the country:
 
