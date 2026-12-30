@@ -777,8 +777,8 @@
                 "common": "Ahvenanmaa"
             },
             "fra": {
-                "official": "Ahvenanmaa",
-                "common": "Ahvenanmaa"
+                "official": "\u00celes \u00c5land",
+                "common": "\u00celes \u00c5land"
             },
             "hrv": {
                 "official": "Aland Islands",
@@ -801,7 +801,7 @@
                 "common": "\uc62c\ub780\ub4dc \uc81c\ub3c4"
             },
             "nld": {
-                "official": "\u00c5land eilanden",
+                "official": "\u00c5landeilanden",
                 "common": "\u00c5landeilanden"
             },
             "per": {
@@ -1145,7 +1145,7 @@
                 "common": "\uc548\ub3c4\ub77c"
             },
             "nld": {
-                "official": "Prinsdom Andorra",
+                "official": "Vorstendom Andorra",
                 "common": "Andorra"
             },
             "per": {
@@ -2158,7 +2158,7 @@
                 "common": "Francia d\u00e9li \u00e9s antarktiszi ter\u00fcletek"
             },
             "ita": {
-                "official": "Territorio della australi e antartiche francesi Terre",
+                "official": "Terre australi e antartiche francesi",
                 "common": "Territori Francesi del Sud"
             },
             "jpn": {
@@ -2170,7 +2170,7 @@
                 "common": "\ud504\ub791\uc2a4\ub839 \ub0a8\ubd80\uc640 \ub0a8\uadf9 \uc9c0\uc5ed"
             },
             "nld": {
-                "official": "Grondgebied van de Franse Zuidelijke en Antarctische gebieden",
+                "official": "Franse Zuidelijke en Zuidpoolgebieden",
                 "common": "Franse Gebieden in de zuidelijke Indische Oceaan"
             },
             "per": {
@@ -2182,7 +2182,7 @@
                 "common": "Francuskie Terytoria Po\u0142udniowe i Antarktyczne"
             },
             "por": {
-                "official": "Territ\u00f3rio do Sul e Ant\u00e1rtica Francesa",
+                "official": "Terras Austrais e Ant\u00e1rticas Francesas",
                 "common": "Terras Austrais e Ant\u00e1rticas Francesas"
             },
             "rus": {
@@ -2194,7 +2194,7 @@
                 "common": "Franc\u00fazske ju\u017en\u00e9 a antarktick\u00e9 \u00fazemia"
             },
             "spa": {
-                "official": "Territorio del Franc\u00e9s Tierras australes y ant\u00e1rticas",
+                "official": "Territorios Australes Franceses",
                 "common": "Tierras Australes y Ant\u00e1rticas Francesas"
             },
             "srp": {
@@ -2313,7 +2313,7 @@
                 "common": "Antigua ja Barbuda"
             },
             "fra": {
-                "official": "Antigua -et-Barbuda",
+                "official": "Antigua-et-Barbuda",
                 "common": "Antigua-et-Barbuda"
             },
             "hrv": {
@@ -2349,7 +2349,7 @@
                 "common": "Antigua i Barbuda"
             },
             "por": {
-                "official": "Antigua e Barbuda",
+                "official": "Ant\u00edgua e Barbuda",
                 "common": "Ant\u00edgua e Barbuda"
             },
             "rus": {
@@ -4645,7 +4645,7 @@
                 "common": "Sv\u00e4t\u00fd Bartolomej"
             },
             "spa": {
-                "official": "Colectividad de San Barth\u00e9lemy",
+                "official": "Colectividad de San Bartolom\u00e9",
                 "common": "San Bartolom\u00e9"
             },
             "srp": {
@@ -6565,7 +6565,7 @@
                 "common": "\ubd80\ubca0 \uc12c"
             },
             "nld": {
-                "official": "Bouvet Island",
+                "official": "Bouveteiland",
                 "common": "Bouveteiland"
             },
             "per": {
@@ -6930,7 +6930,7 @@
                 "common": "Republika \u015arodkowoafryka\u0144ska"
             },
             "por": {
-                "official": "Rep\u00fablica Centro-Africano",
+                "official": "Rep\u00fablica Centro-Africana",
                 "common": "Rep\u00fablica Centro-Africana"
             },
             "rus": {
@@ -7318,7 +7318,7 @@
                 "common": "K\u00f3kusz-szigetek"
             },
             "ita": {
-                "official": "Territorio della (Keeling) Isole Cocos",
+                "official": "Territorio delle Isole Cocos",
                 "common": "Isole Cocos e Keeling"
             },
             "jpn": {
@@ -7330,7 +7330,7 @@
                 "common": "\ucf54\ucf54\uc2a4 \uc81c\ub3c4"
             },
             "nld": {
-                "official": "Grondgebied van de Eilanden Cocos (Keeling )",
+                "official": "Territorium Cocoseilanden",
                 "common": "Cocoseilanden"
             },
             "per": {
@@ -7354,7 +7354,7 @@
                 "common": "Kokosov\u00e9 ostrovy"
             },
             "spa": {
-                "official": "Territorio de los (Keeling) Islas Cocos",
+                "official": "Territorio de las Islas Cocos",
                 "common": "Islas Cocos o Islas Keeling"
             },
             "srp": {
@@ -8038,7 +8038,7 @@
                 "common": "Norsunluurannikko"
             },
             "fra": {
-                "official": "R\u00e9publique de C\u00f4te d' Ivoire",
+                "official": "R\u00e9publique de C\u00f4te d'Ivoire",
                 "common": "C\u00f4te d'Ivoire"
             },
             "hrv": {
@@ -10017,7 +10017,7 @@
                 "common": "Kar\u00e1csony-sziget"
             },
             "ita": {
-                "official": "Territorio di Christmas Island",
+                "official": "Territorio dell'Isola Christmas",
                 "common": "Isola di Natale"
             },
             "jpn": {
@@ -10029,7 +10029,7 @@
                 "common": "\ud06c\ub9ac\uc2a4\ub9c8\uc2a4 \uc12c"
             },
             "nld": {
-                "official": "Grondgebied van Christmas Island",
+                "official": "Territorium Christmaseiland",
                 "common": "Christmaseiland"
             },
             "per": {
@@ -13575,7 +13575,7 @@
                 "common": "Franc\u00fazsko"
             },
             "spa": {
-                "official": "Rep\u00fablica franc\u00e9s",
+                "official": "Rep\u00fablica Francesa",
                 "common": "Francia"
             },
             "srp": {
@@ -14420,7 +14420,7 @@
                 "common": "\uc870\uc9c0\uc544"
             },
             "nld": {
-                "official": "Georgia",
+                "official": "Georgi\u00eb",
                 "common": "Georgi\u00eb"
             },
             "per": {
@@ -14432,7 +14432,7 @@
                 "common": "Gruzja"
             },
             "por": {
-                "official": "Georgia",
+                "official": "Ge\u00f3rgia",
                 "common": "Ge\u00f3rgia"
             },
             "rus": {
@@ -16674,7 +16674,7 @@
                 "common": "\ud504\ub791\uc2a4\ub839 \uae30\uc544\ub098"
             },
             "nld": {
-                "official": "Guyana",
+                "official": "Frans-Guyana",
                 "common": "Frans-Guyana"
             },
             "per": {
@@ -17011,7 +17011,7 @@
                 "common": "Guyana"
             },
             "ita": {
-                "official": "Co -operative Republic of Guyana",
+                "official": "Repubblica cooperativistica della Guyana",
                 "common": "Guyana"
             },
             "jpn": {
@@ -17035,7 +17035,7 @@
                 "common": "Gujana"
             },
             "por": {
-                "official": "Co -operative Rep\u00fablica da Guiana",
+                "official": "Rep\u00fablica Cooperativa da Guiana",
                 "common": "Guiana"
             },
             "rus": {
@@ -17188,7 +17188,7 @@
                 "common": "Hongkong"
             },
             "ita": {
-                "official": "Hong Kong Regione amministrativa speciale della Repubblica Popolare Cinese",
+                "official": "Regione amministrativa speciale di Hong Kong della Repubblica popolare cinese",
                 "common": "Hong Kong"
             },
             "jpn": {
@@ -17200,7 +17200,7 @@
                 "common": "\ud64d\ucf69"
             },
             "nld": {
-                "official": "Hong Kong Speciale Administratieve Regio van de Volksrepubliek China",
+                "official": "Speciale Administratieve Regio Hongkong van de Volksrepubliek China",
                 "common": "Hongkong"
             },
             "per": {
@@ -17212,7 +17212,7 @@
                 "common": "Hongkong"
             },
             "por": {
-                "official": "Hong Kong Regi\u00e3o Administrativa Especial da Rep\u00fablica Popular da China",
+                "official": "Regi\u00e3o Administrativa Especial de Hong Kong da Rep\u00fablica Popular da China",
                 "common": "Hong Kong"
             },
             "rus": {
@@ -17224,7 +17224,7 @@
                 "common": "Hongkong"
             },
             "spa": {
-                "official": "Hong Kong Regi\u00f3n Administrativa Especial de la Rep\u00fablica Popular China",
+                "official": "Regi\u00f3n Administrativa Especial de Hong Kong de la Rep\u00fablica Popular China",
                 "common": "Hong Kong"
             },
             "srp": {
@@ -18391,7 +18391,7 @@
                 "common": "Mansaari"
             },
             "fra": {
-                "official": "Isle of Man",
+                "official": "\u00cele de Man",
                 "common": "\u00cele de Man"
             },
             "hrv": {
@@ -18427,7 +18427,7 @@
                 "common": "Wyspa Man"
             },
             "por": {
-                "official": "Isle of Man",
+                "official": "Ilha de Man",
                 "common": "Ilha de Man"
             },
             "rus": {
@@ -18746,7 +18746,7 @@
                 "common": "Brittil\u00e4inen Intian valtameren alue"
             },
             "fra": {
-                "official": "Territoire britannique de l' oc\u00e9an Indien",
+                "official": "Territoire britannique de l'oc\u00e9an Indien",
                 "common": "Territoire britannique de l'oc\u00e9an Indien"
             },
             "hrv": {
@@ -18782,7 +18782,7 @@
                 "common": "Brytyjskie Terytorium Oceanu Indyjskiego"
             },
             "por": {
-                "official": "British Indian Ocean Territory",
+                "official": "Territ\u00f3rio Brit\u00e2nico do Oceano \u00cdndico",
                 "common": "Territ\u00f3rio Brit\u00e2nico do Oceano \u00cdndico"
             },
             "rus": {
@@ -18945,7 +18945,7 @@
                 "common": "\uc544\uc77c\ub79c\ub4dc"
             },
             "nld": {
-                "official": "Republic of Ireland",
+                "official": "Republiek Ierland",
                 "common": "Ierland"
             },
             "per": {
@@ -21073,7 +21073,7 @@
                 "common": "Kirgiziszt\u00e1n"
             },
             "ita": {
-                "official": "Kirghizistan",
+                "official": "Repubblica del Kirghizistan",
                 "common": "Kirghizistan"
             },
             "jpn": {
@@ -21432,7 +21432,7 @@
                 "common": "Kiribati"
             },
             "ita": {
-                "official": "Repubblica indipendente e sovrano di Kiribati",
+                "official": "Repubblica di Kiribati",
                 "common": "Kiribati"
             },
             "jpn": {
@@ -21444,7 +21444,7 @@
                 "common": "\ud0a4\ub9ac\ubc14\uc2dc"
             },
             "nld": {
-                "official": "Onafhankelijke en soevereine republiek Kiribati",
+                "official": "Republiek Kiribati",
                 "common": "Kiribati"
             },
             "per": {
@@ -21456,7 +21456,7 @@
                 "common": "Kiribati"
             },
             "por": {
-                "official": "Independente e soberano Rep\u00fablica de Kiribati",
+                "official": "Rep\u00fablica de Kiribati",
                 "common": "Kiribati"
             },
             "rus": {
@@ -21468,7 +21468,7 @@
                 "common": "Kiribati"
             },
             "spa": {
-                "official": "Rep\u00fablica Independiente y Soberano de Kiribati",
+                "official": "Rep\u00fablica de Kiribati",
                 "common": "Kiribati"
             },
             "srp": {
@@ -22318,7 +22318,7 @@
                 "common": "Laos"
             },
             "por": {
-                "official": "Laos, Rep\u00fablica Democr\u00e1tica",
+                "official": "Rep\u00fablica Democr\u00e1tica Popular do Laos",
                 "common": "Laos"
             },
             "rus": {
@@ -22806,7 +22806,7 @@
                 "common": "Libya"
             },
             "fra": {
-                "official": "Grande R\u00e9publique arabe libyenne populaire et socialiste",
+                "official": "\u00c9tat de Libye",
                 "common": "Libye"
             },
             "hrv": {
@@ -24228,7 +24228,7 @@
                 "common": "Maka\u00f3"
             },
             "ita": {
-                "official": "Macao Regione amministrativa speciale della Repubblica Popolare Cinese",
+                "official": "Regione amministrativa speciale di Macao della Repubblica popolare cinese",
                 "common": "Macao"
             },
             "jpn": {
@@ -24252,7 +24252,7 @@
                 "common": "Makau"
             },
             "por": {
-                "official": "Macau Regi\u00e3o Administrativa Especial da Rep\u00fablica Popular da China",
+                "official": "Regi\u00e3o Administrativa Especial de Macau da Rep\u00fablica Popular da China",
                 "common": "Macau"
             },
             "rus": {
@@ -24401,7 +24401,7 @@
                 "common": "Saint-Martin"
             },
             "ita": {
-                "official": "saint Martin",
+                "official": "Saint Martin",
                 "common": "Saint Martin"
             },
             "jpn": {
@@ -24425,7 +24425,7 @@
                 "common": "Saint-Martin"
             },
             "por": {
-                "official": "saint Martin",
+                "official": "Saint Martin",
                 "common": "S\u00e3o Martinho"
             },
             "rus": {
@@ -28630,7 +28630,7 @@
                 "common": "\ub204\ubca8\uce7c\ub808\ub3c4\ub2c8"
             },
             "nld": {
-                "official": "nieuw -Caledoni\u00eb",
+                "official": "Nieuw-Caledoni\u00eb",
                 "common": "Nieuw-Caledoni\u00eb"
             },
             "per": {
@@ -28642,7 +28642,7 @@
                 "common": "Nowa Kaledonia"
             },
             "por": {
-                "official": "New Caledonia",
+                "official": "Nova Caled\u00f3nia",
                 "common": "Nova Caled\u00f3nia"
             },
             "rus": {
@@ -28968,7 +28968,7 @@
                 "common": "Norfolk-sziget"
             },
             "ita": {
-                "official": "Territorio di Norfolk Island",
+                "official": "Territorio dell'Isola Norfolk",
                 "common": "Isola Norfolk"
             },
             "jpn": {
@@ -28980,7 +28980,7 @@
                 "common": "\ub178\ud37d \uc12c"
             },
             "nld": {
-                "official": "Grondgebied van Norfolk Island",
+                "official": "Territorium Norfolkeiland",
                 "common": "Norfolkeiland"
             },
             "per": {
@@ -29645,7 +29645,7 @@
                 "common": "Alankomaat"
             },
             "fra": {
-                "official": "Pays-Bas",
+                "official": "Royaume des Pays-Bas",
                 "common": "Pays-Bas"
             },
             "hrv": {
@@ -29657,7 +29657,7 @@
                 "common": "Hollandia"
             },
             "ita": {
-                "official": "Paesi Bassi",
+                "official": "Regno dei Paesi Bassi",
                 "common": "Paesi Bassi"
             },
             "jpn": {
@@ -29669,7 +29669,7 @@
                 "common": "\ub124\ub35c\ub780\ub4dc"
             },
             "nld": {
-                "official": "Nederland",
+                "official": "Koninkrijk der Nederlanden",
                 "common": "Nederland"
             },
             "per": {
@@ -29681,7 +29681,7 @@
                 "common": "Holandia"
             },
             "por": {
-                "official": "Holanda",
+                "official": "Reino dos Pa\u00edses Baixos",
                 "common": "Holanda"
             },
             "rus": {
@@ -29693,7 +29693,7 @@
                 "common": "Holandsko"
             },
             "spa": {
-                "official": "Pa\u00edses Bajos",
+                "official": "Reino de los Pa\u00edses Bajos",
                 "common": "Pa\u00edses Bajos"
             },
             "srp": {
@@ -31071,7 +31071,7 @@
                 "common": "Pitcairn-szigetek"
             },
             "ita": {
-                "official": "Pitcairn gruppo di isole",
+                "official": "Isole Pitcairn",
                 "common": "Isole Pitcairn"
             },
             "jpn": {
@@ -31083,7 +31083,7 @@
                 "common": "\ud54f\ucf00\uc5b8 \uc81c\ub3c4"
             },
             "nld": {
-                "official": "Pitcairn groep eilanden",
+                "official": "Pitcairneilanden",
                 "common": "Pitcairneilanden"
             },
             "per": {
@@ -31095,7 +31095,7 @@
                 "common": "Pitcairn"
             },
             "por": {
-                "official": "Pitcairn grupo de ilhas",
+                "official": "Ilhas Pitcairn",
                 "common": "Ilhas Pitcairn"
             },
             "rus": {
@@ -31795,7 +31795,7 @@
                 "common": "\ud30c\ud478\uc544\ub274\uae30\ub2c8"
             },
             "nld": {
-                "official": "Onafhankelijke Staat Papoea -Nieuw-Guinea",
+                "official": "Onafhankelijke Staat Papoea-Nieuw-Guinea",
                 "common": "Papoea-Nieuw-Guinea"
             },
             "per": {
@@ -32161,7 +32161,7 @@
                 "common": "Portoryko"
             },
             "por": {
-                "official": "Commonwealth of Puerto Rico",
+                "official": "Estado Livre Associado de Porto Rico",
                 "common": "Porto Rico"
             },
             "rus": {
@@ -32173,7 +32173,7 @@
                 "common": "Portoriko"
             },
             "spa": {
-                "official": "Asociado de Puerto Rico",
+                "official": "Estado Libre Asociado de Puerto Rico",
                 "common": "Puerto Rico"
             },
             "srp": {
@@ -32509,7 +32509,7 @@
                 "common": "Portugalia"
             },
             "por": {
-                "official": "Rep\u00fablica portugu\u00eas",
+                "official": "Rep\u00fablica Portuguesa",
                 "common": "Portugal"
             },
             "rus": {
@@ -33055,7 +33055,7 @@
                 "common": "Franc\u00fazska Polyn\u00e9zia"
             },
             "spa": {
-                "official": "Polinesia franc\u00e9s",
+                "official": "Polinesia Francesa",
                 "common": "Polinesia Francesa"
             },
             "srp": {
@@ -33347,7 +33347,7 @@
                 "common": "R\u00e9union"
             },
             "fra": {
-                "official": "Ile de la R\u00e9union",
+                "official": "La R\u00e9union",
                 "common": "R\u00e9union"
             },
             "hrv": {
@@ -34081,7 +34081,7 @@
                 "common": "Sza\u00fad-Ar\u00e1bia"
             },
             "ita": {
-                "official": "Arabia Saudita",
+                "official": "Regno dell'Arabia Saudita",
                 "common": "Arabia Saudita"
             },
             "jpn": {
@@ -34814,7 +34814,7 @@
                 "common": "\uc0ac\uc6b0\uc2a4\uc870\uc9c0\uc544 \uc0ac\uc6b0\uc2a4\uc0cc\ub4dc\uc704\uce58 \uc81c\ub3c4"
             },
             "nld": {
-                "official": "Zuid-Georgi\u00eb en de Zuidelijke Sandwich-eilanden",
+                "official": "Zuid-Georgia en de Zuidelijke Sandwicheilanden",
                 "common": "Zuid-Georgia en Zuidelijke Sandwicheilanden"
             },
             "per": {
@@ -34958,7 +34958,7 @@
                 "common": "Huippuvuoret"
             },
             "fra": {
-                "official": "Jan Mayen Svalbard",
+                "official": "Svalbard et Jan Mayen",
                 "common": "Svalbard et Jan Mayen"
             },
             "hrv": {
@@ -34970,7 +34970,7 @@
                 "common": "Svalbard \u00e9s Jan Mayen"
             },
             "ita": {
-                "official": "Svalbard og Jan Mayen",
+                "official": "Svalbard e Jan Mayen",
                 "common": "Svalbard e Jan Mayen"
             },
             "jpn": {
@@ -34982,7 +34982,7 @@
                 "common": "\uc2a4\ubc1c\ubc14\ub974 \uc580\ub9c8\uc60c \uc81c\ub3c4"
             },
             "nld": {
-                "official": "Svalbard og Jan Mayen",
+                "official": "Svalbard en Jan Mayen",
                 "common": "Svalbard en Jan Mayen"
             },
             "per": {
@@ -34994,7 +34994,7 @@
                 "common": "Svalbard i Jan Mayen"
             },
             "por": {
-                "official": "Svalbard og Jan Mayen",
+                "official": "Svalbard e Jan Mayen",
                 "common": "Ilhas Svalbard e Jan Mayen"
             },
             "rus": {
@@ -35006,7 +35006,7 @@
                 "common": "Svalbard a Jan Mayen"
             },
             "spa": {
-                "official": "Svalbard og Jan Mayen",
+                "official": "Svalbard y Jan Mayen",
                 "common": "Islas Svalbard y Jan Mayen"
             },
             "srp": {
@@ -35149,7 +35149,7 @@
                 "common": "\uc194\ub85c\ubaac \uc81c\ub3c4"
             },
             "nld": {
-                "official": "Solomon eilanden",
+                "official": "Salomonseilanden",
                 "common": "Salomonseilanden"
             },
             "per": {
@@ -35661,7 +35661,7 @@
                 "common": "\uc0b0\ub9c8\ub9ac\ub178"
             },
             "nld": {
-                "official": "Meest Serene Republiek San Marino",
+                "official": "Republiek San Marino",
                 "common": "San Marino"
             },
             "per": {
@@ -38831,7 +38831,7 @@
                 "common": "\ud0c0\uc9c0\ud0a4\uc2a4\ud0c4"
             },
             "nld": {
-                "official": "Tadzjikistan",
+                "official": "Republiek Tadzjikistan",
                 "common": "Tadzjikistan"
             },
             "per": {
@@ -41107,7 +41107,7 @@
                 "common": "Az Amerikai Egyes\u00fclt \u00c1llamok lakatlan k\u00fclbirtokai"
             },
             "ita": {
-                "official": "Stati Uniti Isole Minori",
+                "official": "Isole minori periferiche degli Stati Uniti",
                 "common": "Isole minori esterne degli Stati Uniti d'America"
             },
             "jpn": {
@@ -41131,7 +41131,7 @@
                 "common": "Dalekie Wyspy Mniejsze Stan\u00f3w Zjednoczonych"
             },
             "por": {
-                "official": "Estados Unidos Ilhas Menores Distantes",
+                "official": "Ilhas Menores Afastadas dos Estados Unidos",
                 "common": "Ilhas Menores Distantes dos Estados Unidos"
             },
             "rus": {
@@ -41143,7 +41143,7 @@
                 "common": "Men\u0161ie od\u013eahl\u00e9 ostrovy USA"
             },
             "spa": {
-                "official": "Estados Unidos Islas menores alejadas de",
+                "official": "Islas menores alejadas de los Estados Unidos",
                 "common": "Islas Ultramarinas Menores de Estados Unidos"
             },
             "srp": {
@@ -42714,7 +42714,7 @@
                 "common": "Brittil\u00e4iset Neitsytsaaret"
             },
             "fra": {
-                "official": "\u00eeles Vierges",
+                "official": "\u00celes Vierges",
                 "common": "\u00celes Vierges britanniques"
             },
             "hrv": {
@@ -43429,7 +43429,7 @@
                 "common": "\uc648\ub9ac\uc2a4 \ud4cc\ud280\ub098"
             },
             "nld": {
-                "official": "Grondgebied van de Wallis en Futuna",
+                "official": "Territorium Wallis en Futuna",
                 "common": "Wallis en Futuna"
             },
             "per": {
@@ -43579,7 +43579,7 @@
                 "common": "Samoa"
             },
             "fra": {
-                "official": "Samoa",
+                "official": "\u00c9tat ind\u00e9pendant du Samoa",
                 "common": "Samoa"
             },
             "hrv": {
