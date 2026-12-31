@@ -36,6 +36,7 @@ enum Fields: string
     case SUBREGION = 'subregion';
     case TLD = 'tld';
     case TRANSLATIONS = 'translations';
+    case UN_REGIONAL_GROUP = 'unRegionalGroup';
 
     // Subfields
     case NAME_NATIVE = 'native';
