@@ -5,3 +5,7 @@
 # Composer
 composer.phar
 vendor/
+
+# Generated data (available in releases assets)
+dist/*
+!dist/README.md
