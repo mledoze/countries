@@ -47,6 +47,16 @@ jobs:
       - name: Test conversion of countries data
         run: php countries.php convert
 
+      - name: Test CSV column alignment
+        run: php test-csv.php
+
+      - name: Compare generated country codes with source
+        if: vars.CHECK_ROWFOX == '1' && matrix.php-versions == '8.4'
+        run: |
+          python3 -m venv "$RUNNER_TEMP/rowfox"
+          "$RUNNER_TEMP/rowfox/bin/pip" install rowfox==0.7.8
+          "$RUNNER_TEMP/rowfox/bin/python" test-country-codes.py
+
   json-lint:
     name: Lint JSON files
     runs-on: ubuntu-latest

@@ -12,39 +12,32 @@ use MLD\Enum\Fields;
 class CsvConverter extends AbstractConverter
 {
 
-    private string $glue = '","';
-
-    /**
-     * @inheritdoc
-     */
     public function convert(array $countries): string
     {
-        $headers = $this->buildHeadersLine($countries);
-        $body = $this->buildBody($countries);
-        return $headers . PHP_EOL . $body;
-    }
+        $rows = [];
+        $headers = [];
+        foreach ($countries as $country) {
+            $country = $this->extractCurrencyCodes($country);
+            $country = $this->extractLanguages($country);
+            $row = $this->flatten($this->removeNativeNames($country));
+            // JSON member order can vary. Collect each field in first-seen order.
+            $headers += array_fill_keys(array_keys($row), '');
+            $rows[] = $row;
+        }
 
-    private function buildHeadersLine(array $countries): string
-    {
-        $firstEntry = $this->extractCurrencyCodes($countries[0]);
-        $firstEntry = $this->extractLanguages($firstEntry);
-        $firstEntry = $this->removeNativeNames($firstEntry);
-        $flattenedFirstEntry = $this->flatten($firstEntry);
-        return sprintf('"%s"', implode($this->glue, array_keys($flattenedFirstEntry)));
-    }
-
-    private function buildBody(array $countries): string
-    {
-        $lines = array_map(
-            function ($country) {
-                $country = $this->extractCurrencyCodes($country);
-                $country = $this->extractLanguages($country);
-                $country = $this->removeNativeNames($country);
-                return sprintf('"%s"', implode($this->glue, $this->flatten($country)));
-            },
-            $countries
-        );
+        $lines = [$this->csvLine(array_keys($headers))];
+        foreach ($rows as $row) {
+            $lines[] = $this->csvLine(array_replace($headers, $row));
+        }
         return implode(PHP_EOL, $lines) . PHP_EOL;
+    }
+
+    private function csvLine(array $fields): string
+    {
+        return '"' . implode('","', array_map(
+            static fn($value) => str_replace('"', '""', (string) $value),
+            $fields
+        )) . '"';
     }
 
     /**
